@@ -1,0 +1,11 @@
+name: Archify
+repo: https://github.com/tt-a1i/archify
+homepage: https://archify.si
+tagline: Open-source Agent Skill turning ideas or repos into interactive offline HTML diagrams and explainers
+description: An Apache-2.0 Agent Skill for OpenCode (`--agent opencode`, installing to `~/.config/opencode/skills/` or `.opencode/skills/`) that turns plain language, Mermaid drafts, or local repositories into zero-dependency interactive HTML diagrams across 10 native types, 4-style one-page explainers, offline repository Architecture Diagnosis, and 1080p Story video exports. Native diagrams run schema, deterministic layout/routing, and real-browser checks by default.
+tags:
+  - diagrams
+  - architecture
+  - visualization
+  - skills
+  - opencode
