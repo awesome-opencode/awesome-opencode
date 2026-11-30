@@ -1,0 +1,28 @@
+name: "pstack"
+repo: https://github.com/kyeshmz/opencode-pstack
+tagline: "Rigorous agent workflows you can parallelize with confidence (OpenCode V2)"
+description: >-
+  OpenCode port of poteto's pstack: a set of skills, agents, and commands that
+  turn OpenCode into a rigorous engineering team. Includes /poteto-mode for
+  fearless parallelism with verification, plus playbooks for investigation, bug
+  fixes, perf, hillclimbing, features, and more. Installs globally into
+  ~/.config/opencode via a one-line bootstrap and preserves existing settings.
+  OpenCode V2.
+min_version: "2.0.0"
+scope:
+  - global
+tags:
+  - workflow
+  - subagents
+  - quality
+  - verification
+  - engineering
+homepage: https://github.com/kyeshmz/opencode-pstack
+installation: |
+  Install or update in one line:
+
+  ```sh
+  curl -fsSL https://raw.githubusercontent.com/kyeshmz/opencode-pstack/main/bootstrap.sh | bash
+  ```
+
+  Then run `/setup-pstack` in a new OpenCode session to choose models.
