@@ -1,0 +1,4 @@
+name: Trek
+repo: https://github.com/dokyit/Trek
+tagline: Native desktop app that runs OpenCode beside Claude Code, Codex and other agents
+description: A free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux (preview) that runs OpenCode with the login you already have, side by side with Claude Code, Codex, Cursor and API or local models. Each OpenCode session gets approvals, per-turn diffs with undo, an optional git worktree, and phone notifications when it needs you, and Trek imports your OpenCode history. Works with OpenCode V1 and V2.
