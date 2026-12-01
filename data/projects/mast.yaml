@@ -1,0 +1,12 @@
+name: MAST
+repo: https://github.com/m4stanuj/MAST
+tagline: One-command universal stack of 20 MCP servers, 28 skills, 3-tier memory, and free-first LLM routing for OpenCode and other coding agents.
+description: >-
+  MAST bootstraps 20 local MCP servers (memory, shell, browser, stealth scraping,
+  vision, task routing, and free-first multi-provider LLM fallback) and 28 skills
+  into OpenCode, Antigravity, Claude Code, Gemini CLI, Cursor, and Codex with
+  modular capability profiles and non-destructive config backups.
+homepage: https://github.com/m4stanuj/MAST
+installation: |
+  1. Run `irm https://raw.githubusercontent.com/m4stanuj/MAST/main/install.ps1 | iex` (Windows) or `curl -fsSL https://raw.githubusercontent.com/m4stanuj/MAST/main/install.sh | bash` (macOS/Linux).
+  2. Or clone and run `python bootstrap.py --host opencode --profile core`.
