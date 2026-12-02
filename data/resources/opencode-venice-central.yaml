@@ -1,0 +1,13 @@
+name: OpenCode Venice Central
+repo: https://github.com/svetozar-skalper-corporation/opencode-venice-central
+tagline: One setup that turns every prompt into verified, gated work — squads, routing and a deny-all permission wall.
+description: >
+  A global OpenCode V2 config that makes agent orchestration code rather than vibes: a resolver turns a
+  prompt into a designed squad (or scaffolds a project-local one), permissions are generated as a
+  deny-all wall, and every step stops at a gate. Agents report a denial as an `elevation_request` or a
+  needed reload instead of working around it, and a bundled watchdog plugin stops runaway subagents
+  mid-flight. Ships the spec, a conformance audit and a self-grade. OpenCode V2 only; tuned for
+  Venice.ai models (bring your own key). MIT.
+scope: [global]
+tags: [agents, orchestration, permissions, security, squads, venice]
+homepage: https://svetozar-skalper-corporation.io
