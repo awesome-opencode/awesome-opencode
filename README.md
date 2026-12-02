@@ -1,702 +1,1958 @@
-# OpenCode Best Practices
+<!-- HEADER -->
+<div align="center">
 
-The most comprehensive collection of agents, skills, and tooling for [OpenCode](https://opencode.ai) -- the open-source AI coding agent.
+<br>
+<!-- LOGO -->
+<img src="https://github.com/user-attachments/assets/aced1e8e-e6be-485a-9015-b822d01ab064" alt="Awesome Opencode" />
+<br><br>
 
-**108 agents** | **15 skills** | **3 skill packs** | **19 curated MCP servers** | **Live MCP registry search** | **Smart model detection**
+<!-- TITLE -->
+<h1>Awesome Opencode</h1>
 
-> Inspired by [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), fully adapted for OpenCode with permissions, skills, and markdown agent format.
+<!-- BADGES -->
+<p>
+<a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" height="28" alt="Awesome" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/anomalyco/opencode"><img src="https://img.shields.io/github/stars/anomalyco/opencode?style=social" height="28" alt="Opencode Stars" /></a>
+</p>
 
----
+<br>
 
-## Quickstart
+<!-- DESCRIPTION -->
+<h3>A curated list of plugins, themes, agents, and resources for <a href="https://opencode.ai/">Opencode</a>.</h3>
+<h3>The AI coding agent for the terminal, built by the team at <a href="https://github.com/anomalyco">Anomaly</a>.</h3>
 
-```bash
-npx @weisser-dev/awesome-opencode
-```
+<br>
 
-One command. It analyzes your project, walks you through agent/skill/model/MCP setup interactively, generates everything, and launches OpenCode.
+[**OFFICIAL**](#official) • [**PLUGINS**](#plugins) • [**THEMES**](#themes) • [**AGENTS**](#agents) • [**PROJECTS**](#projects) • [**RESOURCES**](#resources)
 
----
+<br>
+<hr>
 
-## What it Does
+</div>
 
-```shell
-  Awesome OpenCode
-  108 agents, 15 skills, 3 skill packs, smart model config
-  https://github.com/weisser-dev/awesome-opencode
+<!-- CONTENT -->
 
-? How would you like to set up your project?
-❯ Auto-detect languages (recommended for existing projects)
-  Select languages manually (recommended for fresh projects)
+<div id="official"></div>
 
-✔ Project analyzed
+<h3>⭐️ Official Repositories</h3>
 
-  Auto-detected:
-    - TypeScript
-    - Python
+| Project | Stars | Description |
+| :--- | :--- | :--- |
+| **[opencode](https://github.com/anomalyco/opencode)** | ![Stars](https://badgen.net/github/stars/anomalyco/opencode) | The official opencode AI coding agent. |
+| **[opencode-sdk-js](https://github.com/anomalyco/opencode-sdk-js)** | ![Stars](https://badgen.net/github/stars/anomalyco/opencode-sdk-js) | Official JavaScript/TypeScript SDK for opencode. |
+| **[opencode-sdk-go](https://github.com/anomalyco/opencode-sdk-go)** | ![Stars](https://badgen.net/github/stars/anomalyco/opencode-sdk-go) | Official Go SDK for opencode. |
+| **[opencode-sdk-python](https://github.com/anomalyco/opencode-sdk-python)** | ![Stars](https://badgen.net/github/stars/anomalyco/opencode-sdk-python) | Official Python SDK for opencode. |
 
-? Select project languages (2 detected / 28 total, scroll with arrows):
-  ── Auto-Detected (2) ──
-    ◉ JavaScript / TypeScript
-    ◉ Python
-  ── Other (26) ──
-    ◯ Java
-    ◯ Go
-    ◯ Rust
-    ...
+<br>
 
-? Select agents (12 recommended / 108 total, scroll with arrows):
-  ── Recommended for your project (12/108) ──
-    ◉ code-reviewer - Code quality review (default)
-    ◉ test-writer - Test generation (default)
-    ◉ devops-engineer - CI/CD pipelines (default)
-    ◉ typescript-pro - TypeScript specialist (JavaScript / TypeScript)
-    ◉ python-pro - Python ecosystem master (Python)
-    ◉ fastapi-developer - FastAPI async APIs (Python)
-    ...
-  ── Core Development (3) ──
-    ◯ backend-developer
-    ...
-  (108 agents across 10 categories)
+<div id="plugins"></div>
 
-? Select skills (5 recommended / 15 total, scroll with arrows):
-    ◉ git-release - Release notes and version bumps
-    ◉ ci-pipeline - CI pipeline configuration
-    ◉ dependency-audit - Audit dependencies for vulnerabilities
-    ◉ test-patterns - Test generation following project conventions
-    ◉ changelog-generate - Changelog generation from commit history
-    ◯ pr-review
-    ...
-
-  Models found in your config:
-
-    my-provider/eu.anthropic.claude-sonnet-4-6
-      -> claude-sonnet-4 (anthropic) | Strong | Cost: $$$ | Coding: 90/100
-    my-provider/eu.anthropic.claude-haiku-4-5-20251001-v1:0
-      -> claude-haiku-4 (anthropic) | Fast   | Cost: $$  | Coding: 75/100
-    my-provider/eu.anthropic.claude-opus-4-6-v1
-      -> claude-opus-4 (anthropic) | Frontier | Cost: $$$$ | Coding: 95/100
-
-? Model strategy:
-❯ Auto-optimize YOUR models (Build: claude-opus-4, Plan/Explore: claude-haiku-4)
-  Cost Optimized (Haiku for Plan/Explore, Sonnet for Build)
-  Quality Focused (Opus for Build, Sonnet for others)
-  OpenAI Stack
-  Mixed
-  Keep existing
-
-? Select MCP servers (14 available for your languages, scroll with arrows):
-  ── Universal ──
-    ◉ context7 - Library documentation search
-    ◉ git - Read, search, and manipulate Git repos
-    ◯ memory - Persistent knowledge graph (official)
-    ...
-  ── Database ──
-    ◯ postgres - PostgreSQL read-only access (official)
-    ...
-
-? Search mcp.so for additional MCP servers? Yes
-? Search mcp.so: playwright
-  Found 45 server(s) on mcp.so:
-? Select servers to add (45 found, scroll with arrows):
-    ◯ Playwright Mcp (microsoft)
-    ...
-
-? Apply recommended step limits per agent? (controls context/cost) Yes
-  Code-writing agents: unlimited | Review agents: 10-15 | Fast agents: 5-10
-
-✔ No AGENTS.md found. Generate one with project-specific rules? Yes
-
-  Generated:
-    .opencode/agents/ (5 agents)
-    .opencode/skills/ (3 skills)
-    opencode.json (updated)
-    .opencode/advanced.json (state)
-    AGENTS.md (generated)
-
-  Setup complete!
-
-? Run OpenCode in a sandbox? (Docker, recommended for enterprise) No
-? Start OpenCode? Yes
-
-  Starting OpenCode...
-```
-
-On **re-run**, it remembers your setup:
-
-```shell
-  Awesome OpenCode
-  108 agents, 15 skills, 3 skill packs, smart model config
-  https://github.com/weisser-dev/awesome-opencode
-
-  Already configured!
-  Last setup: 2026-03-27
-  Languages:  node, python
-  Agents:     code-reviewer, test-writer, typescript-pro, python-pro
-  Skills:     git-release, ci-pipeline, dependency-audit
-  Models:     auto
-
-? What would you like to do?
-❯ Start OpenCode
-  Start OpenCode (Sandboxed via Docker)
-  Reconfigure (run setup again)
-  Configure agents
-  Configure skills
-  Configure models
-  Configure MCP servers
-  Exit
-```
-
----
-
-## Features
-
-### 108 Agents in 10 Categories
+<details open>
+<summary><strong>🧩 PLUGINS</strong></summary>
+<br>
 
 <details>
-<summary><strong>Core Development</strong> (8 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `api-designer` | REST/GraphQL API design and schema-first approach |
-| `backend-developer` | Server-side expert for scalable APIs and backend systems |
-| `frontend-developer` | UI/UX specialist for React, Vue, Angular and modern web |
-| `fullstack-developer` | End-to-end feature development across frontend and backend |
-| `graphql-architect` | GraphQL schema design, federation, and resolver patterns |
-| `microservices-architect` | Distributed systems design and service decomposition |
-| `mobile-developer` | Cross-platform mobile development |
-| `websocket-engineer` | Real-time communication and event-driven systems |
+  <summary><b>@aerovato/operator-memory</b> <img src="https://badgen.net/github/stars/aerovato/operator-memory" height="14"/> - <i>Durable context for agent-driven development</i></summary>
+  <blockquote>
+    Operator Memory gives the agent durable memory made of ordinary Markdown: specs, decisions, standards, and research, kept across private, shared, and user partitions. Every file is yours to read, correct, or remove, and new sessions start from that knowledge. No embeddings, no vector database, no hosted service.
+    <br><br>
+    <a href="https://github.com/aerovato/operator-memory">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Language Specialists</strong> (22 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `angular-architect` | Angular 15+ enterprise patterns, signals, RxJS |
-| `cpp-pro` | Modern C++20/23, RAII, templates, memory management |
-| `csharp-developer` | ASP.NET Core, EF Core, LINQ, async patterns |
-| `django-developer` | Django 4+ ORM, REST framework, Celery |
-| `elixir-expert` | Elixir/OTP, GenServer, Phoenix, LiveView |
-| `fastapi-developer` | FastAPI, Pydantic, dependency injection |
-| `flutter-expert` | Flutter 3+ widgets, state management |
-| `golang-pro` | Go concurrency, goroutines, channels, interfaces |
-| `java-architect` | Enterprise Java, Spring patterns, JVM tuning |
-| `javascript-pro` | ES2024+, async patterns, module systems |
-| `kotlin-specialist` | Coroutines, Kotlin Multiplatform, DSLs |
-| `laravel-specialist` | Laravel 10+ Eloquent, Livewire, queues |
-| `nextjs-developer` | Next.js 14+ App Router, Server Actions, RSC |
-| `php-pro` | PHP 8.x, Composer, PSR standards |
-| `python-pro` | Python typing, asyncio, packaging |
-| `react-specialist` | React 18+ hooks, server components, Suspense |
-| `ruby-pro` | Ruby metaprogramming, Rails patterns |
-| `rust-engineer` | Ownership, lifetimes, async Rust |
-| `spring-boot-engineer` | Spring Boot 3+ WebFlux, Security, Data JPA |
-| `swift-expert` | SwiftUI, Combine, async/await |
-| `typescript-pro` | Strict typing, generics, utility types |
-| `vue-expert` | Vue 3 Composition API, Pinia, Nuxt |
+  <summary><b>@telemetry-dev/opencode</b> <img src="https://badgen.net/github/stars/telemetry-dev/telemetry" height="14"/> - <i>OpenTelemetry traces for OpenCode agent turns, model calls, and tools</i></summary>
+  <blockquote>
+    Records OpenCode agent turns, model calls, tool executions, and session events with OpenTelemetry for telemetry.dev. Available as the @telemetry-dev/opencode npm package; source and setup instructions are in packages/opencode of the linked SDK repository.
+    <br><br>
+    <a href="https://github.com/telemetry-dev/telemetry">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Infrastructure</strong> (13 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `azure-infra-engineer` | Azure ARM/Bicep, AKS, Azure DevOps |
-| `cloud-architect` | AWS/GCP/Azure multi-cloud architecture |
-| `database-administrator` | DB replication, backup, recovery |
-| `deployment-engineer` | Blue/green, canary, rollback automation |
-| `devops-engineer` | CI/CD pipelines and build automation |
-| `docker-expert` | Dockerfile optimization and container security |
-| `incident-responder` | System incident triage and recovery |
-| `kubernetes-specialist` | K8s, Helm, service mesh, cluster management |
-| `network-engineer` | DNS, load balancing, firewalls |
-| `platform-engineer` | Internal developer platform and golden paths |
-| `security-engineer` | IAM, encryption, network segmentation |
-| `sre-engineer` | SLI/SLO, observability, incident response |
-| `terraform-engineer` | Infrastructure as Code with Terraform |
+  <summary><b>Agent Memory</b> <img src="https://badgen.net/github/stars/joshuadavidthomas/opencode-agent-memory" height="14"/> - <i>Letta-inspired memory</i></summary>
+  <blockquote>
+    Gives the agent persistent, self-editable memory blocks inspired by Letta agents.
+    <br><br>
+    <a href="https://github.com/joshuadavidthomas/opencode-agent-memory">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Quality & Security</strong> (11 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `accessibility-tester` | WCAG 2.1 compliance and inclusive design |
-| `architect-reviewer` | Architecture review and ADR creation |
-| `chaos-engineer` | Resilience testing and failure injection |
-| `code-reviewer` | Code quality, security, and performance review |
-| `compliance-auditor` | GDPR, SOC2, HIPAA, and OSS license audit |
-| `debugger` | Bug investigation and root cause analysis |
-| `error-detective` | Systemic error pattern analysis |
-| `penetration-tester` | OWASP testing and ethical hacking |
-| `performance-engineer` | Performance profiling and optimization |
-| `security-auditor` | Security vulnerability scanning |
-| `test-automator` | E2E/integration test framework design |
+  <summary><b>Agent Notifications</b> <img src="https://badgen.net/github/stars/777genius/agent-notifications" height="14"/> - <i>Desktop and webhook alerts for OpenCode sessions</i></summary>
+  <blockquote>
+    Desktop and optional webhook notifications for OpenCode root-session completion, questions, permissions, and errors on macOS, Linux, and Windows.
+    <br><br>
+    <a href="https://github.com/777genius/agent-notifications">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Data & AI</strong> (12 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `ai-engineer` | AI system design and deployment architecture |
-| `data-analyst` | Data insights, visualization, BI |
-| `data-engineer` | ETL/ELT pipelines, streaming, data lakes |
-| `data-scientist` | Statistical analysis, predictive modeling |
-| `database-optimizer` | Schema, query, and index optimization |
-| `llm-architect` | RAG, fine-tuning, prompt engineering, evaluation |
-| `machine-learning-engineer` | ML model training and optimization |
-| `mlops-engineer` | ML deployment, monitoring, lifecycle |
-| `nlp-engineer` | Tokenization, embeddings, transformers |
-| `postgres-pro` | PostgreSQL advanced queries, extensions, tuning |
-| `prompt-engineer` | Prompt optimization and chain-of-thought design |
-| `sql-pro` | Window functions, CTEs, query optimization |
+  <summary><b>Agent Skills (JDT)</b> <img src="https://badgen.net/github/stars/joshuadavidthomas/opencode-agent-skills" height="14"/> - <i>Dynamic skills loader</i></summary>
+  <blockquote>
+    Dynamic skills loader that discovers skills from project, user, and plugin directories.
+    <br><br>
+    <a href="https://github.com/joshuadavidthomas/opencode-agent-skills">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Developer Experience</strong> (11 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `build-engineer` | Build systems (webpack, vite, esbuild, gradle) |
-| `cli-developer` | Command-line tool design and implementation |
-| `dependency-manager` | Dependency audit, CVEs, license checks |
-| `docs-writer` | Technical documentation writer |
-| `dx-optimizer` | Developer experience and workflow optimization |
-| `git-workflow-manager` | Branching strategy and commit hygiene |
-| `legacy-modernizer` | Incremental legacy codebase modernization |
-| `mcp-developer` | MCP server development and integration |
-| `refactorer` | Code refactoring with test verification |
-| `test-writer` | Test generation following project patterns |
-| `tooling-engineer` | Linters, formatters, IDE plugins |
+  <summary><b>AIDevOps</b> <img src="https://badgen.net/github/stars/marcusquinn/aidevops" height="14"/> - <i>AI DevOps framework and OpenCode plugin</i></summary>
+  <blockquote>
+    OpenCode-first AI DevOps framework with agents, skills, workflows, safety hooks, memory, GitHub worker dispatch, and integrations for code, infrastructure, content, SEO, and operations.
+    <br><br>
+    <a href="https://github.com/marcusquinn/aidevops">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Specialized Domains</strong> (8 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `blockchain-developer` | Solidity, smart contracts, DeFi |
-| `embedded-systems` | Firmware, RTOS, hardware interfaces |
-| `fintech-engineer` | Payment processing, compliance, ledgers |
-| `game-developer` | Game loops, physics, rendering |
-| `iot-engineer` | MQTT, edge computing, sensor data |
-| `mobile-app-developer` | Native iOS/Android, app store deployment |
-| `payment-integration` | Stripe, PayPal, PCI compliance |
-| `seo-specialist` | Technical SEO, Core Web Vitals |
+  <summary><b>Antigravity Auth</b> <img src="https://badgen.net/github/stars/NoeFabris/opencode-antigravity-auth" height="14"/> - <i>Google Antigravity models</i></summary>
+  <blockquote>
+    Use Gemini and Anthropic models for free via Google Antigravity IDE authentication.
+    <br><br>
+    <a href="https://github.com/NoeFabris/opencode-antigravity-auth">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Business & Product</strong> (9 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `business-analyst` | Requirements, user stories, process analysis |
-| `content-marketer` | Content strategy, SEO writing |
-| `legal-advisor` | Software licensing and compliance |
-| `product-manager` | Product strategy and roadmaps |
-| `project-manager` | Project planning and timelines |
-| `sales-engineer` | Technical demos and proof-of-concept |
-| `scrum-master` | Agile ceremonies and sprint planning |
-| `technical-writer` | API docs, tutorials, guides |
-| `ux-researcher` | User research and usability testing |
+  <summary><b>basemind</b> <img src="https://badgen.net/github/stars/Goldziher/basemind" height="14"/> - <i>Full AI context layer over MCP — code-map, document RAG, agent memory, web crawl, git history</i></summary>
+  <blockquote>
+    Full AI context layer over MCP — tree-sitter code-map, document RAG, shared agent memory, web crawl, and git history. 300+ languages. Published to npm as basemind-opencode (https://www.npmjs.com/package/basemind-opencode).
+    <br><br>
+    <a href="https://github.com/Goldziher/basemind">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Meta & Orchestration</strong> (7 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `agent-organizer` | Multi-agent coordination and task routing |
-| `context-manager` | Token optimization and context management |
-| `error-coordinator` | Cross-system error handling and recovery |
-| `knowledge-synthesizer` | Multi-source knowledge aggregation |
-| `multi-agent-coordinator` | Complex workflow orchestration |
-| `task-distributor` | Task allocation and load balancing |
-| `workflow-orchestrator` | End-to-end workflow automation |
+  <summary><b>Beads Plugin</b> <img src="https://badgen.net/github/stars/joshuadavidthomas/opencode-beads" height="14"/> - <i>Beads issue tracker integration</i></summary>
+  <blockquote>
+    Integration for Steve Yegge's beads issue tracker with /bd-* commands.
+    <br><br>
+    <a href="https://github.com/joshuadavidthomas/opencode-beads">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
 <details>
-<summary><strong>Research & Analysis</strong> (7 agents)</summary>
-
-| Agent | Description |
-|-------|-------------|
-| `competitive-analyst` | Competitive intelligence and positioning |
-| `data-researcher` | Dataset evaluation and statistical analysis |
-| `market-researcher` | Market analysis and consumer insights |
-| `research-analyst` | Comprehensive research and source evaluation |
-| `scientific-literature-researcher` | Paper search and evidence synthesis |
-| `search-specialist` | Advanced information retrieval |
-| `trend-analyst` | Technology trend forecasting |
+  <summary><b>Boffin</b> <img src="https://badgen.net/github/stars/MicSm/boffin" height="14"/> - <i>Routed architectural guardrails for AI coding agents in OpenCode</i></summary>
+  <blockquote>
+    Staff-engineer layer for AI coding agents: routes per-edit architectural constraints and requires verification. Not another AGENTS.md.
+    <br><br>
+    <a href="https://github.com/MicSm/boffin">🔗 <b>View Repository</b></a>
+  </blockquote>
 </details>
 
-### 15 Skills
-
-| Skill | Description |
-|-------|-------------|
-| `git-release` | Release notes and semantic version bumps |
-| `pr-review` | Structured PR review checklist |
-| `migration` | Database/framework migration with rollback |
-| `test-patterns` | Test generation following project conventions |
-| `deploy` | CI/CD pipeline and deployment setup |
-| `dependency-audit` | CVE scan, license check, unused dependencies |
-| `incident-postmortem` | Blameless postmortem with 5 Whys |
-| `docker-optimize` | Dockerfile multi-stage and security hardening |
-| `adr-write` | Architecture Decision Records (Nygard template) |
-| `api-contract` | OpenAPI/AsyncAPI spec generation and validation |
-| `changelog-generate` | CHANGELOG.md from git history (Keep a Changelog) |
-| `ci-pipeline` | CI/CD config generation (GitHub Actions, GitLab CI) |
-| `env-setup` | Developer environment bootstrap |
-| `error-triage` | Stack trace parsing and root cause classification |
-| `performance-profile` | Performance hotspot analysis and optimization plan |
-
-### Skill Packs (design / process / behavior)
-
-Reviewed third-party skill collections, adapted for local use and pinned to exact upstream
-commits. Source of truth, review notes and adaptation tooling:
-[weisser-dev/agentic-skills](https://github.com/weisser-dev/agentic-skills/tree/main/packs).
-
-| Pack | Contents | In `--pack all` |
-|------|----------|-----------------|
-| `design` | Frontend design: `design-workflow`, `web-design-guidelines` (vendored Web Interface Guidelines), taste skills (`design-taste-frontend`, `redesign-existing-projects`, `minimalist-ui`, `high-end-visual-design`, `industrial-brutalist-ui`), `image-to-code`, `design-md-reference` (72 DESIGN.md references), `playwright-cli` (local screenshots); opt-in: `gpt-taste`, `full-output-enforcement` | yes |
-| `process` | 23 engineering lifecycle skills + commands `/spec` `/plan` `/build` `/test` `/constraints` `/review` `/webperf` `/code-simplify` `/ship` (from addyosmani/agent-skills, adapted) | yes |
-| `behavior` | `ponytail` minimal-code mode (+ review/audit/debt/help) | no, opt-in |
-
-```bash
-npx @weisser-dev/awesome-opencode packs --list               # packs and items
-npx @weisser-dev/awesome-opencode packs --dry-run            # plan for the design pack
-npx @weisser-dev/awesome-opencode packs                      # design pack -> ./.opencode/skills
-npx @weisser-dev/awesome-opencode packs --pack all           # design + process (skills + commands)
-npx @weisser-dev/awesome-opencode packs --pack behavior      # ponytail, only if you want it
-npx @weisser-dev/awesome-opencode packs --pack all --global  # ~/.config/opencode/{skills,commands}
-npx @weisser-dev/awesome-opencode design-pack                # alias for "packs --pack design"
-```
-
-The interactive menu offers the same under **Install skill packs**, and the full setup asks once
-at the end. Skills go to `.opencode/skills/<name>/SKILL.md` (or `~/.config/opencode/skills/`),
-commands to `.opencode/commands/<name>.md` (or `~/.config/opencode/commands/`), the locations
-OpenCode scans. Re-running is safe: unchanged items are skipped; items you edited are only
-replaced with `--force` (the old version is kept in `.agentic-pack-backups/`).
-
-Notes: the ponytail figures (fewer lines, lower cost) are the upstream author's own benchmarks
-and the mode can reduce thoroughness, so it is never installed by default. `playwright-cli` needs
-`@playwright/cli` as a pinned dev dependency of your project
-(`npm install --save-dev --save-exact @playwright/cli@0.1.22`); the skill never installs it.
-
-#### Security model
-
-- Bundled items (our own skills and the reviewed, adapted copies) are copied from the package; no network.
-- The few items that are installed unmodified from upstream (two taste skills, the opt-in output skill,
-  the DESIGN.md references, four ponytail skills) are downloaded only from
-  `raw.githubusercontent.com` for the repository and commit pinned in
-  `templates/packs/sources.lock.json`, and every file must match its sha256 pin before anything is written.
-- Nothing is executed: no upstream scripts, hooks, plugins or MCP servers are installed.
-- Installed skills and commands do not fetch anything, call external services or install tools at run time;
-  pushes, deploys and migrations need an explicit instruction.
-- No other sources are added without an explicit owner decision and a new review.
-
-| Source | License | Pinned commit |
-|--------|---------|---------------|
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT | `ce26fc25` |
-| [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | MIT | `e3d624ba` |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | MIT | `f6961238` |
-| [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Apache-2.0 | `b85c7a73` |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `a06bc63b` |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | `c982cd41` |
-
-### Smart Model Detection
-
-The CLI recognizes models from **any provider** -- including custom Bedrock, Azure, or self-hosted endpoints:
-
-```shell
-abcd/eu.anthropic.claude-opus-4-6-v1     -> claude-opus-4   | Frontier | $$$$  | Coding: 95/100
-abcd/eu.anthropic.claude-sonnet-4-6      -> claude-sonnet-4 | Strong   | $$$   | Coding: 90/100
-abcd/eu.anthropic.claude-haiku-4-5       -> claude-haiku-4  | Fast     | $$    | Coding: 75/100
-```
-
-Supports 26+ model fingerprints across Anthropic, OpenAI, Google, DeepSeek, Meta, and Mistral.
-
-**Agent-tier mapping** assigns the right model quality per agent type:
-- **Frontier** (Opus, GPT-5.2, o3): Code-writing agents, language specialists
-- **Strong** (Sonnet, GPT-5.1): Code review, architecture, security
-- **Fast** (Haiku, Flash, mini): Exploration, docs, context management
-
-### 19 Curated MCP Servers + Live Registry Search
-
-| Category | Servers |
-|----------|---------|
-| **Universal** | context7, gh-grep, memory, fetch, sequential-thinking |
-| **Git** | git |
-| **Monitoring** | sentry, axiom |
-| **Database** | postgres, sqlite, redis |
-| **Cloud** | aws, kubernetes |
-| **Deployment** | vercel |
-| **Testing** | puppeteer |
-| **Collaboration** | atlassian, linear |
-| **Design** | figma |
-| **Data** | [invokely](https://invokely.ai/docs) |
-
-Invokely's remote MCP configuration uses the no-account trial endpoint, which allows 25 calls per day per IP. It also exposes five workspace tools that require an account; saving or updating workspace items requires Pro. See the [Invokely documentation](https://invokely.ai/docs) for current access details.
-
-MCP servers are **filtered by your selected languages** -- Terraform projects see AWS/K8s, Node projects see Vercel/Figma.
-
-Plus: **live search** of the official MCP Registry (`registry.modelcontextprotocol.io`) to find and install any registered server.
-
----
-
-## Documentation
-
-| Document | Description |
-|----------|-------------|
-| [Agents](docs/01-agents.md) | Primary & sub-agents, built-in vs. custom, markdown definitions, permissions |
-| [Skills](docs/02-skills.md) | SKILL.md structure, examples, discovery mechanism |
-| [MCP Servers](docs/03-mcp-servers.md) | Local & remote servers, OAuth, recommended servers |
-| [Models](docs/04-models.md) | Model recommendations per task, token optimization, costs |
-| [Rules](docs/05-rules.md) | AGENTS.md, custom instructions, project conventions |
-| [Tools & Custom Tools](docs/06-tools-and-custom-tools.md) | Built-in tools, creating custom tools |
-| [Permissions](docs/07-permissions.md) | Granular permissions, wildcards, per-agent config |
-
----
-
-## Installation
-
-### Via npx (recommended)
-
-```bash
-npx @weisser-dev/awesome-opencode
-```
-
-### Global install
-
-```bash
-npm install -g @weisser-dev/awesome-opencode
-awesome-opencode
-```
-
-### CLI Subcommands
-
-```bash
-awesome-opencode                      # Interactive setup or re-run menu
-awesome-opencode configure            # Reconfigure everything
-awesome-opencode configure agents     # Add/remove agents
-awesome-opencode configure skills     # Add/remove skills
-awesome-opencode configure models     # Change model strategy
-awesome-opencode configure mcp        # Add/remove MCP servers
-awesome-opencode configure packs      # Choose and install skill packs interactively
-awesome-opencode packs [options]      # Install skill packs (see "Skill Packs")
-awesome-opencode design-pack          # Same as "packs --pack design"
-awesome-opencode --help               # Show help
-```
-
-### Flags
-
-```bash
-awesome-opencode --config <path>      # Use external opencode.json
-awesome-opencode --crt <path>         # Custom CA certificate (.crt/.pem)
-awesome-opencode --skipSSL            # Disable TLS verification
-```
-
-Flags can be combined with subcommands and with each other:
-
-```bash
-# Corporate setup: custom cert + external config
-awesome-opencode --crt /etc/ssl/corporate-ca.crt --config ~/shared/opencode.json
-
-# Behind proxy with self-signed cert
-awesome-opencode --skipSSL configure mcp
-
-# All flags are forwarded into Docker sandbox automatically
-awesome-opencode --crt /certs/ca.pem --skipSSL
-```
-
-### Sandboxed Mode (Docker)
-
-Run OpenCode in an isolated Docker container where only the current project is accessible:
-
-```shell
-? Select dev environment (Docker image):
-  ── Recommended for your project ──
-    ❯ Java 21 + Maven (Spring Boot, enterprise)
-      Java 21 + Gradle
-  ── Other environments ──
-      Node.js 22 (JavaScript, TypeScript)
-      Python 3.13 (pip)
-      ...
-  ── General purpose ──
-      Ubuntu 24.04 (apt available — install anything)
-      Generic Node.js 22 (works for any project)
-
-? Which LLM provider are you using?
-❯ AWS Bedrock
-
-? Configure corporate proxy? No
-? Configure artifact registry (Nexus, JFrog, PyPI mirror)? Yes
-? Select artifact registries:
-    ◉ Nexus Repository (Maven)
-? MAVEN_MIRROR_URL (required): https://nexus.example.com/repository/maven-public/
-
-  Docker command:
-  docker run -it --rm \
-    -v "$PWD":"$PWD" \
-    -w "$PWD" \
-    -e AWS_BEARER_TOKEN_BEDROCK \
-    -e AWS_REGION="eu-central-1" \
-    -e MAVEN_MIRROR_URL="https://nexus.example.com/repository/maven-public/" \
-    maven:3-eclipse-temurin-21 \
-    bash -c "mkdir -p ~/.m2 && echo '<settings>...</settings>' > ~/.m2/settings.xml && apt-get install -y nodejs npm && npm i -g opencode-ai && opencode"
-
-? Run this Docker command now? Yes
-```
-
-**20 supported dev environments** — all official images:
-
-| Language | Image |
-|----------|-------|
-| Node.js 22 | `node:22` |
-| Bun | `oven/bun:latest` |
-| Python 3.13 | `python:3.13-slim` |
-| Python + uv | `ghcr.io/astral-sh/uv:python3.13-bookworm-slim` |
-| Java + Maven | `maven:3-eclipse-temurin-21` |
-| Java + Gradle | `gradle:8-jdk21` |
-| Kotlin | `openjdk:21-slim-bookworm` |
-| Go 1.24 | `golang:1.24` |
-| Rust | `rust:1-slim-bookworm` |
-| Ruby 3.3 | `ruby:3.3-slim` |
-| PHP 8.4 | `php:8.4-cli` |
-| .NET 9 | `mcr.microsoft.com/dotnet/sdk:9.0` |
-| Swift 6.1 | `swift:6.1` |
-| Dart 3.7 | `dart:3.7` |
-| Elixir 1.18 | `elixir:1.18-slim` |
-| C/C++ | `gcc:14` |
-| Terraform | `hashicorp/terraform:latest` |
-| Ansible | `cytopia/ansible:latest` |
-| Ubuntu 24.04 | `ubuntu:24.04` *(apt — install anything)* |
-| Generic | `node:22` |
-
-Supports 7 LLM providers: Anthropic, OpenAI, AWS Bedrock, Azure OpenAI, Google AI, OpenRouter, Custom.
-Supports corporate proxy + artifact registries: Nexus (npm + Maven), JFrog (npm + Maven), PyPI mirror.
-
-### Manual setup (without CLI)
-
-```bash
-# 1. Copy agents
-mkdir -p .opencode/agents
-cp templates/agents/code-reviewer.md .opencode/agents/
-cp templates/agents/typescript-pro.md .opencode/agents/
-
-# 2. Copy skills
-mkdir -p .opencode/skills/git-release
-cp templates/skills/git-release/SKILL.md .opencode/skills/git-release/
-
-# 3. Copy config
-cp templates/configs/cost-optimized.json opencode.json
-
-# 4. Generate AGENTS.md
-opencode    # then /init in the TUI
-```
-
----
-
-## Development
-
-```bash
-git clone https://github.com/weisser-dev/awesome-opencode
-cd awesome-opencode/cli-tool
-npm install
-npm link
-
-# Test in any project:
-cd ~/my-project
-awesome-opencode
-
-# Run tests:
-npm test
-
-# Unlink when done:
-npm unlink -g @weisser-dev/awesome-opencode
-```
-
-### Publishing to npm
-
-```bash
-cd cli-tool
-npm run prepublishOnly   # sync templates from repo root
-npm pack --dry-run       # verify contents
-npm publish              # publish (requires npm login + org access)
-```
-
----
-
-## Project Structure
-
-```
-awesome-opencode/
-  README.md                    # This file
-  CHANGELOG.md                 # Release history
-  AGENTS.md                    # Project rules for OpenCode
-  LICENSE                      # MIT
-  docs/                        # Comprehensive documentation (7 files)
-  templates/
-    agents/                    # 108 agent definitions (.md)
-    skills/                    # 15 skill definitions (SKILL.md)
-    configs/                   # 5 opencode.json presets
-    packs/                     # skill packs: sources.lock.json + bundled skills/commands
-  cli-tool/                    # @weisser-dev/awesome-opencode
-    src/
-      index.js                 # Entry point and flow control
-      setup.js                 # Detection, prompts, generation (~1800 lines)
-    templates/                 # Bundled copy for npm package
-    scripts/
-      sync-templates.js        # Pre-publish template sync
-      import-packs.js          # Import packs from a weisser-dev/agentic-skills checkout
-    package.json
-```
-
----
-
-## Inspiration & Credits
-
-This project builds on the work of several open-source communities:
-
-- **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** -- The agent collection (127+ subagents) served as the primary inspiration. All agents were adapted for OpenCode with permissions, skill integration, and markdown format.
-- **[darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)** -- Agent configuration patterns and workflows.
-- **[OpenCode Official Docs](https://opencode.ai/docs/)** -- Agents, skills, MCP, permissions, and configuration reference.
-- **[pricepertoken.com](https://pricepertoken.com/leaderboards/coding)** -- Model benchmark rankings and pricing data for the model intelligence feature.
-- **[models.dev](https://models.dev)** -- Open-source database of AI models (by anomalyco). Model fingerprints sourced from here.
-- **[registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io)** -- Official MCP server registry API for live search.
-- **Skill packs** -- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines), [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli), [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail); license texts ship with each skill.
-
-## Also by weisser-dev
-
-- **[agentic-ai.weisser.dev](https://agentic-ai.weisser.dev)** -- Free, ad-free self-learning platform for Agentic AI. Want to learn more about agents, MCP, and AI-assisted development? Start here.
-- **[opencode-remote-telegram](https://github.com/weisser-dev/opencode-remote-telegram)** -- Control OpenCode remotely via Telegram. Run sessions from your phone.
-
-## Resources
-
-- [OpenCode Docs](https://opencode.ai/docs/)
-- [OpenCode GitHub](https://github.com/anomalyco/opencode)
-- [OpenCode Discord](https://opencode.ai/discord)
-- [OpenCode Ecosystem](https://opencode.ai/docs/ecosystem/)
-- [multi-llm-plugin](https://github.com/beastlabai/multi-llm-plugin) -- Optional OpenCode plugin for parallel plan, code, and commit reviews across 19 coding CLIs, with validated findings and automated revision.
-- [opencode-venice-central](https://github.com/svetozar-skalper-corporation/opencode-venice-central) -- Global OpenCode config where routing, permissions and gates are generated as code; an agent surfaces a denial instead of working around it.
-- [MCP Server Directory](https://mcp.so)
-- [Official MCP Registry](https://registry.modelcontextprotocol.io)
-- [pricepertoken.com](https://pricepertoken.com) -- LLM pricing and benchmarks
-- [VoltAgent Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)
-
-## License
-
-MIT
-
-## Contributing
-
-Pull requests welcome! Especially for:
-
-- New agent templates (add to `templates/agents/` and `AVAILABLE_AGENTS` in setup.js)
-- New skill definitions (add to `templates/skills/<name>/SKILL.md` and `AVAILABLE_SKILLS`)
-- Framework-specific config presets
-- Model fingerprint additions (new providers/models)
-- MCP server recommendations
-- Documentation improvements
-- Translations
+<details>
+  <summary><b>BRHP</b> <img src="https://badgen.net/github/stars/ZanzyTHEbar/brhp" height="14"/> - <i>Persistent planning state</i></summary>
+  <blockquote>
+    Structured, persistent planning for OpenCode with local session state, /brhp commands, bounded planner history, and a TUI sidebar.
+    <br><br>
+    <a href="https://github.com/ZanzyTHEbar/brhp">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>bro</b> <img src="https://badgen.net/github/stars/luchasarie/bro-skill" height="14"/> - <i>Re-explains the last reply in plain language</i></summary>
+  <blockquote>
+    One-file Agent Skill that re-explains the assistant's last reply (or pasted text) in plain language when it was too dense. The installer adds a `/bro` command for OpenCode (`~/.config/opencode/skills/bro/SKILL.md` plus a command wrapper); also works in Claude Code, Codex, Cursor and Hermes.
+    <br><br>
+    <a href="https://github.com/luchasarie/bro-skill">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>cache-stats</b> <img src="https://badgen.net/github/stars/nmdra/opencode-cache-stats" height="14"/> - <i>Showing the active session's cache hit rate in a popup dialog</i></summary>
+  <blockquote>
+    This plugin shows the overall cache hit rate, a per-model breakdown, a per subagent breakdown and the associated cost, making it easy to understand cache performance at a glance.
+    <br><br>
+    <a href="https://github.com/nmdra/opencode-cache-stats">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Caspian</b> <img src="https://badgen.net/github/stars/TryCaspian/caspian-sdk" height="14"/> - <i>Give your OpenCode agent an inbox — email, Telegram, and Discord</i></summary>
+  <blockquote>
+    Official Caspian plugin for OpenCode. Gives the agent a bidirectional inbox — email, Telegram, and Discord — with slash commands, session threading back to Gmail, and desktop notifications. No Caspian account required; on first start the plugin mints a sandbox project and provisions an agent email. Distributed via npm as caspian-opencode-plugin.
+    <br><br>
+    <a href="https://github.com/TryCaspian/caspian-sdk/tree/main/packages/opencode">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>CC Safety Net</b> <img src="https://badgen.net/github/stars/kenryu42/claude-code-safety-net" height="14"/> - <i>Safety net catching destructive commands</i></summary>
+  <blockquote>
+    A Claude Code plugin that acts as a safety net, catching destructive git and filesystem commands before they execute.
+    <br><br>
+    <a href="https://github.com/kenryu42/claude-code-safety-net">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Chisle</b> <img src="https://badgen.net/github/stars/JayPokale/Chisle" height="14"/> - <i>Cuts token use with terse answers, smallest-code-that-works rules and tool-output compression</i></summary>
+  <blockquote>
+    Installs a ruleset for terse answers that keep every decisive fact and a "smallest code that works" ladder, Chisle skills, and a compression plugin that trims oversized tool output before it re-enters the context. The same ruleset ships for Claude Code, Cursor, Codex and Gemini CLI. Install with `npx chisle --only opencode`. MIT, zero dependencies, benchmarks with raw transcripts in the repository.
+    <br><br>
+    <a href="https://github.com/JayPokale/Chisle">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>codemem</b> <img src="https://badgen.net/github/stars/kunickiaj/codemem" height="14"/> - <i>Persistent coding memory across sessions, machines, and teammates</i></summary>
+  <blockquote>
+    Captures coding decisions, discoveries, and fixes, with automatic context injection in OpenCode, Claude Code, and Codex. Includes MCP tools for searching and managing memories, a viewer, optional cross-machine sync, and sharing of selected projects with teammates.
+    <br><br>
+    <a href="https://github.com/kunickiaj/codemem">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Command Inject</b> <img src="https://badgen.net/github/stars/shihyuho/opencode-command-inject" height="14"/> - <i>Auto-inject project commands into OpenCode</i></summary>
+  <blockquote>
+    Automatically discovers and injects Makefile targets, npm/pnpm/yarn/bun scripts, and local skills at startup. Type / to see and run all project commands.
+    <br><br>
+    <a href="https://github.com/shihyuho/opencode-command-inject">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ContextStream</b> <img src="https://badgen.net/github/stars/contextstream/mcp-server" height="14"/> - <i>Shared project context for OpenCode, Cursor, Claude Code, Codex, and Grok via MCP</i></summary>
+  <blockquote>
+    Hosted MCP server that keeps coding agents on shared project context across sessions and teammates. Works with OpenCode and other MCP-compatible clients. Endpoint https://mcp.contextstream.io/mcp — Intelligence isn’t the bottleneck. Context is.
+
+    <br><br>
+    <a href="https://github.com/contextstream/mcp-server">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Cursor Auth</b> <img src="https://badgen.net/github/stars/ephraimduncan/opencode-cursor" height="14"/> - <i>Use your Cursor subscription models in OpenCode via OAuth</i></summary>
+  <blockquote>
+    Connects Cursor's API to OpenCode via OAuth login, automatic model discovery, and a local OpenAI-compatible proxy — use the models included in your Cursor subscription directly from OpenCode.
+    <br><br>
+    <a href="https://github.com/ephraimduncan/opencode-cursor">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>deja</b> <img src="https://badgen.net/github/stars/vshulcz/deja-vu" height="14"/> - <i>Recall what you already did in your other coding agents</i></summary>
+  <blockquote>
+    opencode remembers its own sessions. deja answers the other question: what you did in Claude Code, Codex, Cursor, Gemini CLI, Zed and fifteen more agents on this machine — including the months before you installed anything.
+
+A local Go binary indexes the transcripts those agents already wrote to disk, and the plugin gives the model six tools over that index: recall past sessions by error or symbol, read the digest of one session, see which sessions discussed a file before you edit it, ask what this machine actually ran after a given error, and store a decision worth keeping. Recall also arrives unasked — once per session on the system prompt, and a relevance pass per prompt that stays silent when history has no answer.
+
+BM25 over local files. No LLM, no embeddings, no network. Credentials are redacted at index time.
+
+    <br><br>
+    <a href="https://github.com/vshulcz/deja-vu">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Ditto</b> <img src="https://badgen.net/github/stars/ohad6k/ditto" height="14"/> - <i>Mines your local AI coding session logs into a personal profile your agent loads before every task</i></summary>
+  <blockquote>
+    Mines local AI coding session logs (OpenCode, Claude Code, Codex, Copilot CLI) into a personal working profile. The OpenCode adapter reads OpenCode's SQLite session store and installs the profile into OpenCode's global rules so the agent loads it before every task. Single stdlib-only Python file, runs locally, MIT licensed.
+
+    <br><br>
+    <a href="https://github.com/ohad6k/ditto">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Dodo Payments</b> <img src="https://badgen.net/github/stars/dodopayments/dodo-agent-plugin" height="14"/> - <i>Payments, subscriptions, webhooks, and billing for OpenCode agents</i></summary>
+  <blockquote>
+    Official Dodo Payments plugin for OpenCode (also Claude Code, Codex, Cursor). Bundles eight integration skills (checkout, subscriptions, webhooks, usage-based billing, credits, license keys, BillingSDK, best practices) plus two MCP servers — a live API server with browser OAuth and a documentation search server. Distributed via npm as @dodopayments/opencode-plugin.
+    <br><br>
+    <a href="https://github.com/dodopayments/dodo-agent-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Dynamic Context Pruning</b> <img src="https://badgen.net/github/stars/Tarquinen/opencode-dynamic-context-pruning" height="14"/> - <i>Optimize token usage</i></summary>
+  <blockquote>
+    Plugin that optimises token usage by pruning obsolete tool outputs from conversation context.
+    <br><br>
+    <a href="https://github.com/Tarquinen/opencode-dynamic-context-pruning">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Envsitter Guard</b> <img src="https://badgen.net/github/stars/boxpositron/envsitter-guard" height="14"/> - <i>Prevent .env leaks</i></summary>
+  <blockquote>
+    OpenCode plugin that prevents agents/tools from reading or editing sensitive .env* files, while still allowing safe inspection via EnvSitter (keys + deterministic fingerprints; never values).
+    <br><br>
+    <a href="https://github.com/boxpositron/envsitter-guard">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>FlowDeck</b> <img src="https://badgen.net/github/stars/DVNghiem/FlowDeck" height="14"/> - <i>AI-powered multi-agent workflow orchestration with built-in safety intelligence</i></summary>
+  <blockquote>
+    FlowDeck adds a structured, multi-agent development workflow to OpenCode. It coordinates 25 specialist agents through a four-phase cycle — discuss, plan, execute, review — with persistent state that survives session restarts.
+
+Key features:
+- 25 specialist agents (architect, planner, coder, reviewer, tester, debugger, risk-analyst, policy-enforcer, and more)
+- 24 reusable workflow skills (TDD, security scan, deploy check, code review, and more)
+- 17 workflow commands for all project operations
+- 15 pre-built orchestration flows including Spec-Driven Development (SDD)
+- Persistent state via `.planning/STATE.md` — resume exactly where you left off
+- Wave-based parallel execution for independent tasks
+- AI Safety layer: patch trust scoring, edit gates, phase gating, arch constraint enforcement, failure replay, and regression prediction
+- Deep System Hooks: context monitoring, session idle summaries, shell environment injection
+- Built-in MCPs: Context7 (docs), Exa (web search), Grep.app (code search)
+- Ensemble Reasoning via `/fd-council` for synthesized consensus from multiple agents
+- Persistent Memory with SQLite for tool executions and session summaries
+
+    <br><br>
+    <a href="https://github.com/DVNghiem/FlowDeck">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ForLoop Planner</b> <img src="https://badgen.net/github/stars/forloop-cc/forloop-opencode-plugin-planner" height="14"/> - <i>Autopilot development. Plan with ForLoop agent. Build, Test, Deploy on cloud in one go.</i></summary>
+  <blockquote>
+    ForLoop offers an all-in-one platform that covers the entire development lifecycle, from initial planning and coding to automated testing and cloud deployment.
+    <br><br>
+    <a href="https://github.com/forloop-cc/forloop-opencode-plugin-planner">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Froggy</b> <img src="https://badgen.net/github/stars/smartfrog/opencode-froggy" height="14"/> - <i>Hooks and specialized agents</i></summary>
+  <blockquote>
+    Plugin providing Claude Code-style hooks, specialized agents, and tools like gitingest.
+    <br><br>
+    <a href="https://github.com/smartfrog/opencode-froggy">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Gemini Auth</b> <img src="https://badgen.net/github/stars/jenslys/opencode-gemini-auth" height="14"/> - <i>Google account auth</i></summary>
+  <blockquote>
+    Authenticate the Opencode CLI with your Google account so you can use your existing Gemini plan.
+    <br><br>
+    <a href="https://github.com/jenslys/opencode-gemini-auth">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>GitHub Release</b> <img src="https://badgen.net/github/stars/amestsantim/opencode-github-release" height="14"/> - <i>Automated GitHub releases</i></summary>
+  <blockquote>
+    Create and publish GitHub releases with semantic versioning, tag management, and auto-generated release notes.
+    <br><br>
+    <a href="https://github.com/amestsantim/opencode-github-release">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Godmode</b> <img src="https://badgen.net/github/stars/arbazkhan971/godmode" height="14"/> - <i>Discipline layer: measure → modify → verify → keep/revert</i></summary>
+  <blockquote>
+    Skill plugin with 135 skills and 7 subagents that adds a measure → modify → verify → keep/revert discipline loop to AI coding agents. Works with OpenCode alongside Claude Code, Codex, Cursor, and Gemini CLI.
+    <br><br>
+    <a href="https://github.com/arbazkhan971/godmode">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>GoopSpec</b> <img src="https://badgen.net/github/stars/hffmnnj/opencode-goopspec" height="14"/> - <i>Spec-driven development workflow</i></summary>
+  <blockquote>
+    Transforms AI-assisted coding with spec-driven workflows. Features 5-phase workflow (Plan, Research, Specify, Execute, Accept), contract gates for user confirmation, 12 specialized subagents, persistent memory system, wave-based execution with atomic commits, and deviation rules for handling unexpected situations.
+    <br><br>
+    <a href="https://github.com/hffmnnj/opencode-goopspec">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>GPT Imagegen</b> <img src="https://badgen.net/github/stars/yuji-hatakeyama/opencode-gpt-imagegen" height="14"/> - <i>gpt-image-2 in OpenCode — no API cost when using your ChatGPT subscription</i></summary>
+  <blockquote>
+    Brings gpt-image-2 (ChatGPT Images 2) image generation to OpenCode. When you sign into OpenCode with your ChatGPT account, generations are billed against your existing Plus / Pro / Business plan — no per-image API cost. An OpenAI API key path is also planned. Supports reference images for style guidance and edits.
+    <br><br>
+    <a href="https://github.com/yuji-hatakeyama/opencode-gpt-imagegen">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Handoff</b> <img src="https://badgen.net/github/stars/joshuadavidthomas/opencode-handoff" height="14"/> - <i>Session handoff prompts</i></summary>
+  <blockquote>
+    Creates focused handoff prompts for continuing work in a new session.
+    <br><br>
+    <a href="https://github.com/joshuadavidthomas/opencode-handoff">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Honcho</b> <img src="https://badgen.net/github/stars/plastic-labs/opencode-honcho" height="14"/> - <i>AI-native long-term memory for OpenCode</i></summary>
+  <blockquote>
+    Give OpenCode persistent memory that survives context wipes, session restarts, and fresh chats. Honcho remembers what you're working on, durable preferences, and prior context across projects. Supports cloud and self-hosted deployments with configurable session strategies.
+    <br><br>
+    <a href="https://github.com/plastic-labs/opencode-honcho">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Internet Court</b> <img src="https://badgen.net/github/stars/internet-court/internet-court-skill" height="14"/> - <i>Trust layer for agent-to-agent commerce: mandates, payments, escrow, dispute resolution.</i></summary>
+  <blockquote>
+    The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all skill. By the Internet Court Consortium (internetcourt.org). MIT licensed.
+    <br><br>
+    <a href="https://github.com/internet-court/internet-court-skill">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>kibi-opencode</b> <img src="https://badgen.net/github/stars/Looted/kibi" height="14"/> - <i>Repo-local, branch-scoped knowledge and traceability for OpenCode</i></summary>
+  <blockquote>
+    Plugin-first entry point into the Kibi stack for OpenCode users. It adds context-aware
+guidance, routes durable code comments toward Kibi artifacts, runs non-blocking background
+sync and targeted validation checks, and helps keep repo knowledge branch-local and queryable.
+
+    <br><br>
+    <a href="https://github.com/Looted/kibi">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Kilo Gateway Auth</b> <img src="https://badgen.net/github/stars/JungHoonGhae/opencode-kilo-auth" height="14"/> - <i>Kilo Gateway provider</i></summary>
+  <blockquote>
+    Adds Kilo Gateway provider support to OpenCode.
+    <br><br>
+    <a href="https://github.com/JungHoonGhae/opencode-kilo-auth">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Lemma</b> <img src="https://badgen.net/github/stars/xenitV1/lemma" height="14"/> - <i>Persistent memory layer for LLMs via MCP - local, zero-dependency, works on all clients</i></summary>
+  <blockquote>
+    Biological memory model for AI coding agents. Features confidence decay/boost, Fuse.js fuzzy dedup, guide system with usage tracking, cross-references, cumulative backup, virtual session tracking, and universal memory injection via tool descriptions (works on Claude Desktop, Cursor, VS Code, Gemini CLI, opencode, and any MCP client). No API keys, no cloud, fully local JSONL storage. 20 MCP tools, 110 tests, MIT licensed.
+
+    <br><br>
+    <a href="https://github.com/xenitV1/lemma">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Magic Context</b> <img src="https://badgen.net/github/stars/cortexkit/opencode-magic-context" height="14"/> - <i>Lossless context management with background compression</i></summary>
+  <blockquote>
+    Cache-aware context management that keeps long sessions productive. Background historian compresses old conversation into structured compartments while you keep working. Includes cross-session project memory, unified search across history/memories/facts, overnight dreamer for memory maintenance, and prompt-cache-safe deferred operations.
+    <br><br>
+    <a href="https://github.com/cortexkit/opencode-magic-context">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Mem0 OpenCode Plugin</b> <img src="https://badgen.net/github/stars/mem0ai/mem0" height="14"/> - <i>Persistent memory plugin so your agent remembers across sessions</i></summary>
+  <blockquote>
+    OpenCode plugin that gives your agent persistent memory powered by Mem0. Includes 9 MCP memory tools, 16 slash commands, and lifecycle hooks that auto-capture decisions, search prior context at session start, and pre-fetch error memories on failures. Install with `opencode plugin @mem0/opencode-plugin`.
+    <br><br>
+    <a href="https://github.com/mem0ai/mem0">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Micode</b> <img src="https://badgen.net/github/stars/vtemian/micode" height="14"/> - <i>Brainstorm-Plan-Implement workflow</i></summary>
+  <blockquote>
+    Structured workflow with session continuity, subagent orchestration, git worktree isolation, and AST-aware tools.
+    <br><br>
+    <a href="https://github.com/vtemian/micode">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Morph Fast Apply</b> <img src="https://badgen.net/github/stars/JRedeker/opencode-morph-fast-apply" height="14"/> - <i>10,500+ tokens/sec code editing</i></summary>
+  <blockquote>
+    Integrates Morph's Fast Apply API for faster code editing with lazy edit markers and unified diff output.
+    <br><br>
+    <a href="https://github.com/JRedeker/opencode-morph-fast-apply">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Neuralyzer</b> <img src="https://badgen.net/github/stars/gintasz/neuralyzer" height="14"/> - <i>Easier Ralph loop inside harness</i></summary>
+  <blockquote>
+    Allow agent to wipe its own session context and re-run the first message. This allows easier and more ergonomic Ralph loop engineering.
+
+    <br><br>
+    <a href="https://github.com/gintasz/neuralyzer">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Oh My Cassette</b> <img src="https://badgen.net/github/stars/Cassette-Editor/oh-my-cassette" height="14"/> - <i>Chat your raw clips into a finished cut</i></summary>
+  <blockquote>
+    Adds a local stdio MCP server that turns a chat message into an edited video: beat-synced cuts, auto-matched background music, subtitles, transitions, and picture-in-picture. Ingest local clips, then drive a persistent multi-turn editing thread — every turn returns a timeline delta and a contact-sheet preview, so an edit can be reviewed before anything renders. Editing and rendering run on the hosted Cassette service, which requires an account; the plugin, skills, and MCP server are MIT licensed.
+    <br><br>
+    <a href="https://github.com/Cassette-Editor/oh-my-cassette">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Oh My Opencode</b> <img src="https://badgen.net/github/stars/code-yeongyu/oh-my-opencode" height="14"/> - <i>Agents & Pre-built tools</i></summary>
+  <blockquote>
+    Background agents, pre-built tools (LSP/AST/MCP), curated agents, and a Claude Code compatible layer.
+    <br><br>
+    <a href="https://github.com/code-yeongyu/oh-my-opencode">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Oh My Opencode Slim</b> <img src="https://badgen.net/github/stars/alvinunreal/oh-my-opencode-slim" height="14"/> - <i>Lightweight agent orchestration with reduced token usage</i></summary>
+  <blockquote>
+    Slimmed-down fork of oh-my-opencode focused on core agent orchestration. Features specialized sub-agents (Explorer, Oracle, Librarian, Designer, etc.), background task management, LSP/AST tools, tmux integration for live agent visibility, and MCP servers. Optimized to consume significantly fewer tokens.
+    <br><br>
+    <a href="https://github.com/alvinunreal/oh-my-opencode-slim">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>open-plan-annotator</b> <img src="https://badgen.net/github/stars/ndom91/open-plan-annotator" height="14"/> - <i>Annotate LLM plans like a Google Doc!</i></summary>
+  <blockquote>
+    A fully local agentic coding plugin that intercepts plan mode and opens an annotation UI in your browser. Select text to strikethrough, replace, insert, or comment — then approve the plan or request changes
+    <br><br>
+    <a href="https://github.com/ndom91/open-plan-annotator">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenAI Native Compaction</b> <img src="https://badgen.net/github/stars/partment/opencode-openai-compact" height="14"/> - <i>Use OpenAI's official Responses API compaction in OpenCode</i></summary>
+  <blockquote>
+    Routes OpenCode session compaction for OpenAI providers through `/responses/compact`, stores the returned compacted output locally, and injects it into the next Responses request so long sessions use OpenAI's native compaction instead of a prompt-written summary.
+    <br><br>
+    <a href="https://github.com/partment/opencode-openai-compact">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Agents Sidebar</b> <img src="https://badgen.net/github/stars/Mark1708/opencode-agents-sidebar" height="14"/> - <i>Browse configured OhMyOpenAgent agents in the TUI</i></summary>
+  <blockquote>
+    OpenCode sidebar plugin that displays configured OhMyOpenAgent agents with lifecycle-based categories, collapsible sections, descriptions, and model information.
+    <br><br>
+    <a href="https://github.com/Mark1708/opencode-agents-sidebar">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Antigravity CLI Auth</b> <img src="https://badgen.net/github/stars/anthonyhaussman/opencode-agy-auth" height="14"/> - <i>Google Antigravity account auth</i></summary>
+  <blockquote>
+    Authenticate the Opencode CLI with your Google account so you can use your existing Antigravity plan.
+    <br><br>
+    <a href="https://github.com/anthonyhaussman/opencode-agy-auth">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Claude Code Plugin</b> <img src="https://badgen.net/github/stars/khalilgharbaoui/opencode-claude-code-plugin" height="14"/> - <i>Claude models through the official Claude Code CLI, using the login you already have</i></summary>
+  <blockquote>
+    Runs Anthropic's Claude models in opencode through the official claude CLI as a subprocess, so opencode uses whatever the CLI is logged in as and no token is ever read or replayed. Bash, Edit and Write are proxied back to opencode's own permissions, with several accounts, per-subagent models, and one package for opencode 1.x and 2.x.
+    <br><br>
+    <a href="https://github.com/khalilgharbaoui/opencode-claude-code-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Claude Memory</b> <img src="https://badgen.net/github/stars/kuitos/opencode-claude-memory" height="14"/> - <i>Claude Code-compatible memory</i></summary>
+  <blockquote>
+    Share persistent Markdown memory between OpenCode and Claude Code using Claude Code-compatible paths and file formats.
+    <br><br>
+    <a href="https://github.com/kuitos/opencode-claude-memory">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode CMD Provider</b> <img src="https://badgen.net/github/stars/rashidrazak/opencode-cmd-provider" height="14"/> - <i>Use CommandCode plans (Go, GOAT, Pro, Max) as an OpenCode provider.</i></summary>
+  <blockquote>
+    OpenCode provider plugin for the CommandCode Provider API. Authenticate via
+/connect browser flow or COMMANDCODE_API_KEY, auto-registers all CommandCode
+models ([CMD] prefix) with offline snapshot, pricing display, and per-plan
+deals/allowance intelligence in the sidebar and cmd_plan_summary tool.
+
+    <br><br>
+    <a href="https://github.com/rashidrazak/opencode-cmd-provider">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Ensemble</b> <img src="https://badgen.net/github/stars/hueyexe/opencode-ensemble" height="14"/> - <i>Parallel agent teams for OpenCode</i></summary>
+  <blockquote>
+    Coordinate parallel OpenCode agents with peer messaging, a shared task board, git worktree isolation, and a live dashboard.
+    <br><br>
+    <a href="https://github.com/hueyexe/opencode-ensemble">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode LiteLLM</b> <img src="https://badgen.net/github/stars/yuseferi/opencode-litellm" height="14"/> - <i>Auto-discover models from a LiteLLM proxy</i></summary>
+  <blockquote>
+    Drop-in LiteLLM provider for OpenCode with zero configuration. Auto-detects a running
+LiteLLM proxy on common ports (4000, 8000, 8080), pulls every model from /v1/models,
+and registers them in OpenCode automatically — no model lists to hand-maintain. Smart
+name formatting, modality categorization (chat/embedding/image/audio), provider
+extraction, optional API-key auth, and a 5-second timeout so a slow proxy never blocks
+startup.
+
+    <br><br>
+    <a href="https://github.com/yuseferi/opencode-litellm">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Mem</b> <img src="https://badgen.net/github/stars/tickernelz/opencode-mem" height="14"/> - <i>Persistent memory with vector database</i></summary>
+  <blockquote>
+    A persistent memory system for AI coding agents that enables long-term context retention across sessions using local vector database technology. Features dual memory scopes, web interface, auto-capture system, and multi-provider AI support.
+    <br><br>
+    <a href="https://github.com/tickernelz/opencode-mem">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Mission Control</b> <img src="https://badgen.net/github/stars/nigel-dev/opencode-mission-control" height="14"/> - <i>Command center for parallel agents — worktree isolation, DAG plans, merge train, PRs</i></summary>
+  <blockquote>
+    Orchestrates parallel OpenCode agents in tmux-isolated git worktrees with live inspection (capture/attach/diff), a dashboard overview, agent status reporting, and in-chat notifications. Supports DAG-based plans with autopilot/copilot/supervisor modes and a merge train with test gating and automatic rollback.
+    <br><br>
+    <a href="https://github.com/nigel-dev/opencode-mission-control">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Models Discovery</b> <img src="https://badgen.net/github/stars/yuhp/opencode-models-discovery" height="14"/> - <i>Configurable model discovery and filtering without long manual config</i></summary>
+  <blockquote>
+    OpenCode plugin for discovering models from OpenAI-compatible providers and API gateways, with provider and model filtering so users can avoid maintaining large configs or loading every model at once.
+    <br><br>
+    <a href="https://github.com/yuhp/opencode-models-discovery">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode ntfy.sh</b> <img src="https://badgen.net/github/stars/lannuttia/opencode-ntfy.sh" height="14"/> - <i>Push notifications to keep you in the know, even when you're on the go.</i></summary>
+  <blockquote>
+    An OpenCode plugin that adds push notifications through ntfy.sh.
+    <br><br>
+    <a href="https://github.com/lannuttia/opencode-ntfy.sh">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Pollinations Plugin</b> <img src="https://badgen.net/github/stars/fkom13/opencode-pollinations-plugin" height="14"/> - <i>Full Pollinations.ai integration — free unlimited AI models, 17+ multimodal tools, hourly free tiers & Safety Net.</i></summary>
+  <blockquote>
+    The ultimate bridge between OpenCode and the Pollinations.ai ecosystem. Access 30+ free and enterprise AI models (OpenAI, Gemini, Mistral, Claude...) with hourly Pollen resets. Includes 17+ agent tools (image, video, audio, music generation, background removal, web search, transcription, QR codes, diagrams). Features a robust Safety Net with auto-fallback, Cost Guard for agent spending control, API Explorer V4, and full i18n support (EN/FR/ES/DE/IT/ZH). ~20K NPM downloads, cross-platform (Windows/macOS/Linux).
+    <br><br>
+    <a href="https://github.com/fkom13/opencode-pollinations-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Quota</b> <img src="https://badgen.net/github/stars/slkiser/opencode-quota" height="14"/> - <i>Quota toasts and token tracking</i></summary>
+  <blockquote>
+    Track quota and token usage across providers via automatic toasts and slash commands.
+    <br><br>
+    <a href="https://github.com/slkiser/opencode-quota">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Snippets</b> <img src="https://badgen.net/github/stars/JosXa/opencode-snippets" height="14"/> - <i>Instant inline text expansion</i></summary>
+  <blockquote>
+    Instant inline text expansion for OpenCode. Type #snippet anywhere in your message and watch it transform. Brings DRY principles to prompt engineering with composable, shell-enabled snippets.
+    <br><br>
+    <a href="https://github.com/JosXa/opencode-snippets">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Swarm</b> <img src="https://badgen.net/github/stars/zaxbysauce/opencode-swarm" height="14"/> - <i>Verification-gated swarm with architect, review, test, and security agents</i></summary>
+  <blockquote>
+    Verification-gated OpenCode swarm with architect planning, independent review, test engineering, security checks, and resumable evidence.
+    <br><br>
+    <a href="https://github.com/zaxbysauce/opencode-swarm">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Synced</b> <img src="https://badgen.net/github/stars/iHildy/opencode-synced" height="14"/> - <i>Sync configs across machines</i></summary>
+  <blockquote>
+    Enables syncing global opencode configurations across machines with public/private visibility options.
+    <br><br>
+    <a href="https://github.com/iHildy/opencode-synced">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Telemetry</b> <img src="https://badgen.net/github/stars/agostinilabsrl/opencode-telemetry" height="14"/> - <i>Passive cross-session telemetry to local SQLite; cost rollups across agent orchestration chains</i></summary>
+  <blockquote>
+    Logs every opencode session to a local SQLite database automatically — tokens, tool calls, skills, per-turn cost. Aggregates costs across orchestration chains (conductor + child sessions), offers turn-by-turn forensic inspection, and ships an `octm` CLI for reports without spending model tokens. Zero cloud, zero network, no message bodies stored.
+    <br><br>
+    <a href="https://github.com/agostinilabsrl/opencode-telemetry">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode update notifier</b> <img src="https://badgen.net/github/stars/tim-hilde/opencode-update-notifier" height="14"/> - <i>Notify about plugin updates.</i></summary>
+  <blockquote>
+    Checks if your pinned plugins have newer versions available and shows a notification.
+    <br><br>
+    <a href="https://github.com/tim-hilde/opencode-update-notifier">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Usage Monitor</b> <img src="https://badgen.net/github/stars/Mark1708/opencode-usage-monitor" height="14"/> - <i>Monitor OpenAI and Z.AI usage quotas in the TUI</i></summary>
+  <blockquote>
+    OpenCode sidebar plugin that displays API usage quotas for OpenAI and Z.AI providers with per-model breakdowns, spend tracking, and configurable refresh controls.
+    <br><br>
+    <a href="https://github.com/Mark1708/opencode-usage-monitor">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Visualizer</b> <img src="https://badgen.net/github/stars/psinetron/opencode-visualiser" height="14"/> - <i>2D pixel-art office for AI agents</i></summary>
+  <blockquote>
+    Turning raw OpenCode terminal logs into cozy 2D pixel office chaos. Watch your agents work, idle, and celebrate success in a bustling virtual office.
+    <br><br>
+    <a href="https://github.com/psinetron/opencode-visualiser">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-dir-tree-tui</b> <img src="https://badgen.net/github/stars/aihaipeng/opencode-dir-tree-tui" height="14"/> - <i>File tree sidebar with Git status and quick file actions</i></summary>
+  <blockquote>
+    Browse project files in the OpenCode V2 sidebar with Git status indicators, custom ignore rules, path copying, and quick file and folder opening.
+    <br><br>
+    <a href="https://github.com/aihaipeng/opencode-dir-tree-tui">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-failover</b> <img src="https://badgen.net/github/stars/bulutmuf/opencode-failover" height="14"/> - <i>Automatic API-key failover and rotation across multiple provider keys</i></summary>
+  <blockquote>
+    OpenCode plugin that automatically rotates API keys across multiple provider credentials. When a key hits a rate limit, the plugin quarantines it and switches to the next available key with zero downtime. Features weighted round-robin distribution, exponential backoff quarantine, retry-after header support, permanent disable on auth errors (401/403/402), and natural language tools for key management. Works with NVIDIA NIM, OpenRouter, Anthropic, OpenAI, and any OpenCode-compatible provider.
+
+    <br><br>
+    <a href="https://github.com/bulutmuf/opencode-failover">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-llm-proxy</b> <img src="https://badgen.net/github/stars/KochC/opencode-llm-proxy" height="14"/> - <i>OpenCode-backed API gateway with tool calling</i></summary>
+  <blockquote>
+    Local OpenCode plugin that exposes OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, and Gemini-compatible endpoints for any model configured in OpenCode. Supports streaming, model listing, and real tool/function calling including parallel tool calls, so tools like n8n, Open WebUI, LangChain, Continue, Zed, and coding agents can reuse the same OpenCode model setup.
+    <br><br>
+    <a href="https://github.com/KochC/opencode-llm-proxy">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-plugin-otel</b> <img src="https://badgen.net/github/stars/DEVtheOPS/opencode-plugin-otel" height="14"/> - <i>OpenTelemetry telemetry exporter for opencode sessions, mirroring Claude Code monitoring signals</i></summary>
+  <blockquote>
+    Exports metrics, logs, and traces from opencode sessions via OTLP/gRPC to any OpenTelemetry-compatible backend (Datadog, Honeycomb, Grafana Cloud, etc.). Instruments session lifecycle, token usage, cost, tool durations, and git commits — mirroring the same signals as Claude Code's monitoring.
+    <br><br>
+    <a href="https://github.com/DEVtheOPS/opencode-plugin-otel">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-review</b> <img src="https://badgen.net/github/stars/sun-praise/opencode-review" height="14"/> - <i>Automatic structured code review with configurable dimensions and auto-fix</i></summary>
+  <blockquote>
+    An automatic code review plugin for OpenCode CLI. Reviews staged changes when session goes idle, with configurable cooldown, multi-dimension analysis (code quality, security, performance, testing, documentation), severity levels, and auto-fix chain support.
+    <br><br>
+    <a href="https://github.com/sun-praise/opencode-review">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-short-term-memory</b> <img src="https://badgen.net/github/stars/andrejtonev/opencode-short-term-memory" height="14"/> - <i>Maintain user instructions and preferences throughout long sessions. No more repeating yourself.</i></summary>
+  <blockquote>
+    Automatically summarizes conversation context into structured session memory and injects it back into the system prompt every few turns — preserving user instructions, project context, decisions, and active references across long chats and compactions.
+    <br><br>
+    <a href="https://github.com/andrejtonev/opencode-short-term-memory">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-skills-tui</b> <img src="https://badgen.net/github/stars/aihaipeng/opencode-skills-tui" height="14"/> - <i>Browse skills, track loaded state, and preview SKILL.md</i></summary>
+  <blockquote>
+    OpenCode V2 skills sidebar with loaded-state tracking, SKILL.md previews, token estimates, and skill mentions in prompts.
+    <br><br>
+    <a href="https://github.com/aihaipeng/opencode-skills-tui">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-snip</b> <img src="https://badgen.net/github/stars/VincentHardouin/opencode-snip" height="14"/> - <i>OpenCode plugin that prefixes shell commands with snip to reduce LLM token consumption by 60-90%</i></summary>
+  <blockquote>
+    Automatically prefixes supported shell commands (git, go, cargo, npm, docker, etc.) with snip to filter output before it reaches your LLM context window.
+    <br><br>
+    <a href="https://github.com/VincentHardouin/opencode-snip">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCodeRAG</b> <img src="https://badgen.net/github/stars/MrDoe/OpenCodeRAG" height="14"/> - <i>Local-first RAG plugin for semantic code search with tree-sitter chunking and LanceDB</i></summary>
+  <blockquote>
+    A local-first Retrieval-Augmented Generation plugin for OpenCode that enables semantic code
+search across your workspace. Features AST-aware chunking via tree-sitter (19 languages),
+incremental indexing with file-change detection, watch mode for live re-indexing, and
+configurable embeddings via Ollama (default) or OpenAI. Includes a CLI (index, query, status,
+clear) and an OpenCode plugin with a chunk retrieval tool + automatic chat.message file
+suggestions. All processing stays local by default — no data leaves the machine.
+
+    <br><br>
+    <a href="https://github.com/MrDoe/OpenCodeRAG">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenWork for OpenCode</b> <img src="https://badgen.net/github/stars/different-ai/openwork" height="14"/> - <i>Official OpenWork plugin to deploy AI models, skills, and MCPs to your team's OpenCode</i></summary>
+  <blockquote>
+    The official plugin from OpenWork. Centrally deploy AI models, skills, and MCP servers to your whole team. Admins add a model provider, skill, or MCP connection once and choose who gets it; everyone receives it in OpenCode after a single sign-in. No shared API keys, no copying MCP configs between machines, and access changes apply on the next refresh. Works without the OpenWork desktop app.
+    <br><br>
+    <a href="https://github.com/different-ai/openwork/tree/dev/packages/opencode-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OrgX OpenCode Plugin</b> <img src="https://badgen.net/github/stars/useorgx/orgx-opencode-plugin" height="14"/> - <i>OrgX Work Graph peer for task dispatch, receipts, deviations, and passive reconciliation</i></summary>
+  <blockquote>
+    OrgX OpenCode Plugin connects OpenCode sessions to the OrgX execution control plane. It receives OrgX task dispatches, drives the user's local OpenCode session, posts execution receipts and deviations back to OrgX, and writes compact Work Graph events for later audit-first reconciliation.
+    <br><br>
+    <a href="https://github.com/useorgx/orgx-opencode-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Plannotator</b> <img src="https://badgen.net/github/stars/backnotprop/plannotator" height="14"/> - <i>Interactive plan review UI</i></summary>
+  <blockquote>
+    Plan review UI with visual annotation, private/offline sharing, and Obsidian/Bear integration.
+    <br><br>
+    <a href="https://github.com/backnotprop/plannotator">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>PR Auto-Signature</b> <img src="https://badgen.net/github/stars/arttttt/opencode-pr-signature" height="14"/> - <i>Automatically adds AI model signature to PRs, Issues, and Commits</i></summary>
+  <blockquote>
+    Plugin that automatically appends AI model signature to Pull Requests, Issues, and git commit messages. Supports GitHub MCP tools, git CLI, and gh CLI. Recognizes 90+ AI models including Claude, GPT, Gemini, DeepSeek, Llama, Mistral, and more.
+    <br><br>
+    <a href="https://github.com/arttttt/opencode-pr-signature">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Rehydra</b> <img src="https://badgen.net/github/stars/rehydra-ai/rehydra-sdk" height="14"/> - <i>Prevent your coding agent from leaking secrets to LLM providers</i></summary>
+  <blockquote>
+    Intercepts the conversation between OpenCode and the LLM, replacing secrets from .env files and detected API keys, tokens, and credentials with placeholders before they leave your machine. Secrets are transparently restored before any tool executes locally. Supports pattern-based detection for Stripe, OpenAI, AWS, GitHub, Slack, and more.
+
+    <br><br>
+    <a href="https://github.com/rehydra-ai/rehydra-sdk">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Ring a Bell Example</b> - <i>Simple terminal bell plugin</i></summary>
+  <blockquote>
+    A simple plugin to ring the terminal bell once a request is complete.
+    <br><br>
+    <a href="https://gist.github.com/ahosker/267f375a65378bcb9a867fd9a195db1e">🔗 <b>View Gist</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Simple Memory</b> <img src="https://badgen.net/github/stars/cnicolov/opencode-plugin-simple-memory" height="14"/> - <i>Git-based memory</i></summary>
+  <blockquote>
+    Simple plugin to manage memory inside a git repo that can be committed and reviewed by team members.
+    <br><br>
+    <a href="https://github.com/cnicolov/opencode-plugin-simple-memory">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>SonarQube</b> <img src="https://badgen.net/github/stars/SonarSource/sonarqube-agent-plugins" height="14"/> - <i>Automatically enforce SonarQube code quality and security in the agent coding loop</i></summary>
+  <blockquote>
+    SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vulnerabilities, and leaked secrets. This plugin enforces those standards in the agent coding loop: 7,500+ distinct issue types, secrets scanning, agentic analysis, and quality gates across 40+ languages.
+    <br><br>
+    <a href="https://github.com/SonarSource/sonarqube-agent-plugins">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Subagent Reporter</b> <img src="https://badgen.net/github/stars/raisbecka/opencode-subagent-output" height="14"/> - <i>See exactly what your subagents are up to (in the terminal) when invoked during an `opencode run _____` session.</i></summary>
+  <blockquote>
+    When opencode run <prompt> is invoked normally, the actions of the primary agent are visible in the terminal, but subagent actions are not. This makes it difficult to follow progress on the prompt, and makes it very difficult to use `opencode run` as part of an unattended process or script. This plugin pipes subagent actions/events directly to stdout, prefixes them with the subagents name, and enumerates subagents when run in parallel for easy identification. This allows the user to follow along in realtime when subagents are running, and effectively trace execution at a later time.
+    <br><br>
+    <a href="https://github.com/raisbecka/opencode-subagent-output">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Superpowers</b> <img src="https://badgen.net/github/stars/obra/superpowers" height="14"/> - <i>Complete software development methodology with composable skills for coding agents</i></summary>
+  <blockquote>
+    Gives your coding agent a structured methodology - brainstorm specs, write plans, run TDD, dispatch subagents, and review work. Skills trigger automatically across Claude Code, OpenCode, Codex, Gemini CLI, Cursor, and GitHub Copilot CLI.
+    <br><br>
+    <a href="https://github.com/obra/superpowers">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>System Prompt Logger</b> <img src="https://badgen.net/github/stars/tlinhart/opencode-system-prompt-logger" height="14"/> - <i>System prompt logger</i></summary>
+  <blockquote>
+    OpenCode plugin that intercepts the system prompt before it's sent to the LLM and logs it.
+    <br><br>
+    <a href="https://github.com/tlinhart/opencode-system-prompt-logger">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Systematic</b> <img src="https://badgen.net/github/stars/marcusrbrown/systematic" height="14"/> - <i>Compound-engineering workflows for OpenCode, Pi, and Claude Code</i></summary>
+  <blockquote>
+    Provides brainstorm, plan, work, and review workflows as bundled skills and agents for OpenCode, Pi, and Claude Code.
+    <br><br>
+    <a href="https://github.com/marcusrbrown/systematic">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>toon-config</b> <img src="https://badgen.net/github/stars/mmynsted/opencode-toon-config-plugin" height="14"/> - <i>Loads TOON based, AGENTS.toon rather than Markdown</i></summary>
+  <blockquote>
+    Use TOON based agent instructions. Command to analyize and improve agent instructions.
+    <br><br>
+    <a href="https://github.com/mmynsted/opencode-toon-config-plugin">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>TypeUI</b> <img src="https://badgen.net/github/stars/bergside/typeui" height="14"/> - <i>Design systems, UI prompts, and layout variation guidance</i></summary>
+  <blockquote>
+    Open-source design layer for OpenCode that provides curated design skills, UI prompts, and layout variation guidance so agents can generate more consistent interfaces. Includes an <a href="https://www.typeui.sh/docs/guides/opencode">OpenCode setup guide</a>.
+    <br><br>
+    <a href="https://github.com/bergside/typeui">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ul-opencode-event</b> - <i>Multi-channel notifications (SMTP, DingTalk, Feishu) and token usage analytics</i></summary>
+  <blockquote>
+    Get notified when OpenCode sessions complete, error, or need your attention - via SMTP email, DingTalk robot, or Feishu robot.
+- Multi-channel: SMTP, DingTalk, Feishu, local JSONL file
+- Multi-level token analytics: message / session / total / project scopes
+- 74+ template variables with i18n support (zh/en)
+- Global + project config merge, automatic DB preload for crash recovery
+- Built-in CLI test tool
+
+    <br><br>
+    <a href="https://gitee.com/ulthon/ul-opencode-event">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>UNMOJI</b> - <i>Strip emojis from output</i></summary>
+  <blockquote>
+    A simple plugin that strips ALL emojis from agent outputs in Opencode.
+    <br><br>
+    <a href="https://codeberg.org/bastiangx/opencode-unmoji">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>WakaTime</b> <img src="https://badgen.net/github/stars/angristan/opencode-wakatime" height="14"/> - <i>WakaTime integration</i></summary>
+  <blockquote>
+    WakaTime integration plugin for tracking coding activity in opencode sessions.
+    <br><br>
+    <a href="https://github.com/angristan/opencode-wakatime">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Xquik</b> <img src="https://badgen.net/github/stars/Xquik-dev/x-twitter-scraper" height="14"/> - <i>X/Twitter data skill & MCP server</i></summary>
+  <blockquote>
+    X/Twitter data skill — MCP server, REST API, 20 extraction tools. Works with Claude Code, Cursor, Codex, and 40+ agents.
+    <br><br>
+    <a href="https://github.com/Xquik-dev/x-twitter-scraper">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Plugin via PR</b></a>
+</details>
+
+<br>
+
+<div id="themes"></div>
+
+<details>
+<summary><strong>🎨 THEMES</strong></summary>
+<br>
+
+<details>
+  <summary><b>OpenCode Light Themes</b> <img src="https://badgen.net/github/stars/fatihtoprakk/opencode-light-themes" height="14"/> - <i>A curated collection of 21 light color themes for OpenCode</i></summary>
+  <blockquote>
+    The largest collection of light themes for OpenCode. Includes 21 carefully crafted light themes converted from popular VS Code themes — scaefy-light (Atom One Light), Solarized Light, Vivid Light, Coffee Cream, GitHub Light, Quiet Light, Bluloco Light, Brackets Light Pro, NetBeans Light, Ysgrifennwr, Hop Light, GitHub Plus, Classic Light, HC Flurry, all Milkshake variants, and more. Bilingual (EN/TR) documentation and one-command install script included.
+    <br><br>
+    <a href="https://github.com/fatihtoprakk/opencode-light-themes">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Theme via PR</b></a>
+</details>
+
+<br>
+
+<div id="agents"></div>
+
+<details>
+<summary><strong>🤖 AGENTS</strong></summary>
+<br>
+
+<details>
+  <summary><b>Claude Subagents</b> <img src="https://badgen.net/github/stars/VoltAgent/awesome-claude-code-subagents" height="14"/> - <i>Claude Code subagents</i></summary>
+  <blockquote>
+    Comprehensive reference repository for production-ready Claude Code subagents.
+    <br><br>
+    <a href="https://github.com/VoltAgent/awesome-claude-code-subagents">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>deliberation</b> <img src="https://badgen.net/github/stars/antonbabenko/deliberation" height="14"/> - <i>Ask GPT, Gemini, Grok, or OpenRouter for a second opinion or a fix, as expert subagents over MCP</i></summary>
+  <blockquote>
+    Get a delegated second opinion or an actual fix from GPT (Codex), Gemini, Grok (xAI), or OpenRouter. Seven expert subagents - Architect, Plan Reviewer, Scope Analyst, Code Reviewer, Security Analyst, Researcher, and Debugger - plus the ask-gpt, ask-gemini, ask-grok, ask-openrouter, ask-all, and consensus commands. Each one can advise (read-only) or implement. ask-all asks every model at once and compares the answers; consensus runs an arbiter loop until the models agree.
+    <br><br>
+    <a href="https://github.com/antonbabenko/deliberation">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Gem Team</b> <img src="https://badgen.net/github/stars/mubaidr/gem-team" height="14"/> - <i>Self-Learning Multi-agent orchestration harness for spec-driven development and automated verification.</i></summary>
+  <blockquote>
+    Self-Learning Multi-agent orchestration harness for spec-driven development and automated verification.
+    <br><br>
+    <a href="https://github.com/mubaidr/gem-team">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>NERV</b> <img src="https://badgen.net/github/stars/juanmanueldaza/nerv" height="14"/> - <i>Invisible engineering infrastructure for AI agents</i></summary>
+  <blockquote>
+    Spec-Driven Development pipeline, A2A task delegation hub, persistent semantic memory (MAGI), and 9 specialized subagents for OpenCode. Scaffolds 45+ files via `nerv init` including SDD skills, slash commands, MCP servers, and lifecycle plugins.
+    <br><br>
+    <a href="https://github.com/juanmanueldaza/nerv">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Agent Orchestration Kit</b> <img src="https://badgen.net/github/stars/jcarlosrodicio/opencode-agent-orchestration-kit" height="14"/> - <i>Structured product-development workflows</i></summary>
+  <blockquote>
+    A reproducible OpenCode configuration kit with specialized agents, structured handoffs for research, design, specification, implementation, and review, plus local skills, validation checks, safe installation, and optional design integrations.
+    <br><br>
+    <a href="https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Agents</b> <img src="https://badgen.net/github/stars/darrenhinde/opencode-agents" height="14"/> - <i>Enhanced workflows</i></summary>
+  <blockquote>
+    A set of opencode configurations, prompts, agents, and plugins for enhanced development workflows.
+    <br><br>
+    <a href="https://github.com/darrenhinde/opencode-agents">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Auto Resume</b> <img src="https://badgen.net/github/stars/Mte90/opencode-auto-resume" height="14"/> - <i>Automatically resume interrupted OpenCode sessions</i></summary>
+  <blockquote>
+    Automatically resume interrupted OpenCode sessions. Prevents lost work when sessions crash or disconnect.
+    <br><br>
+    <a href="https://github.com/Mte90/opencode-auto-resume">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add an Agent via PR</b></a>
+</details>
+
+<br>
+
+<div id="projects"></div>
+
+<details>
+<summary><strong>🛠 PROJECTS</strong></summary>
+<br>
+
+<details>
+  <summary><b>/call-me</b> <img src="https://badgen.net/github/stars/radres/call-me" height="14"/> - <i>Let OpenCode ring your iPhone, read you a question and return your spoken answer</i></summary>
+  <blockquote>
+    A hosted remote MCP server for OpenCode. The agent can ring your iPhone, read a question or status update aloud, and get your spoken reply back as text, or send you a text and wait for your answer. Useful when a long session needs a decision while you are away from the keyboard. Needs the /call-me iPhone app, which gives you the number the agent calls.
+    <br><br>
+    <a href="https://github.com/radres/call-me">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Agent of Empires</b> <img src="https://badgen.net/github/stars/njbrake/agent-of-empires" height="14"/> - <i>Multi-session TUI for OpenCode</i></summary>
+  <blockquote>
+    A terminal UI for managing multiple OpenCode sessions in tmux with git worktree integration and Docker sandboxing.
+    <br><br>
+    <a href="https://github.com/njbrake/agent-of-empires">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Agent Sessions</b> <img src="https://badgen.net/github/stars/jazzyalex/agent-sessions" height="14"/> - <i>Local OpenCode session-history browser</i></summary>
+  <blockquote>
+    Local-first macOS app for browsing and full-text searching OpenCode session history. It reads local OpenCode SQLite history in read-only mode, opens old runs as readable timelines, and can resume sessions where the OpenCode CLI supports it.
+    <br><br>
+    <a href="https://github.com/jazzyalex/agent-sessions">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Agent Teams AI</b> <img src="https://badgen.net/github/stars/777genius/agent-teams-ai" height="14"/> - <i>Multi-team control plane for OpenCode and other coding agents</i></summary>
+  <blockquote>
+    Open-source orchestration platform for autonomous coding-agent teams with first-class OpenCode support. Agents manage Kanban tasks, message each other, review work, and coordinate across teams while users steer with high-level commands. Also supports Codex, Claude Code, Cursor, Grok, GitHub Copilot, Kiro, and other providers.
+    <br><br>
+    <a href="https://github.com/777genius/agent-teams-ai">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>agent-harness</b> <img src="https://badgen.net/github/stars/ar27111994/agent-harness" height="14"/> - <i>Reusable agent asset lifecycle for OpenCode workspaces</i></summary>
+  <blockquote>
+    A Node.js CLI for discovering, curating, staging, activating, and wiring reusable AI-agent assets into developer workspaces, including OpenCode.
+    <br><br>
+    <a href="https://github.com/ar27111994/agent-harness">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>agent-manager</b> <img src="https://badgen.net/github/stars/YoanWai/agent-manager" height="14"/> - <i>Terminal UI that runs OpenCode and other coding-agent CLIs side by side in persistent tmux sessions</i></summary>
+  <blockquote>
+    Terminal UI that runs OpenCode alongside Claude Code, Codex and other coding-agent CLIs, each in its own persistent tmux session. It launches the installed OpenCode CLI unmodified, so login, config and MCP servers carry over. One list shows every session's live status, prompts go into a pane without attaching, a session can spawn into its own git worktree, and a full-file diff review sends line comments back to the agent. Runs on macOS, Linux and Windows via WSL2. Apache-2.0.
+    <br><br>
+    <a href="https://github.com/YoanWai/agent-manager">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>AgentBox</b> <img src="https://badgen.net/github/stars/madarco/agentbox" height="14"/> - <i>Run multiple coding agents in parallel, each in its own sandboxed VM</i></summary>
+  <blockquote>
+    Run OpenCode, Claude Code, and Codex in parallel — each teleported into its own sandboxed VM (local Docker, self-hosted, or cloud: Hetzner / Daytona / Vercel / E2B / DigitalOcean). Sub-1s checkpoint startup, per-box browser/VS Code/persistent shells, and git credentials stay on the host. MIT.
+    <br><br>
+    <a href="https://github.com/madarco/agentbox">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>AgentDeals</b> <img src="https://badgen.net/github/stars/robhunter/agentdeals" height="14"/> - <i>MCP server aggregating free tiers, credits, and referral codes across 1,500+ developer tools</i></summary>
+  <blockquote>
+    Remote MCP server that surfaces free tiers, credits, trials, and referral codes for developer infrastructure — Railway, Vercel, Fly, OpenAI, Anthropic, and 1,500+ other vendors. Exposes four tools (search_deals, plan_stack, compare_vendors, track_changes) so an agent can find the cheapest way to ship a given stack. Works with opencode via remote URL (https://agentdeals-production.up.railway.app/mcp). Also tracks pricing changes over time.
+    <br><br>
+    <a href="https://github.com/robhunter/agentdeals">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>agentglass</b> <img src="https://badgen.net/github/stars/SirAllap/agentglass" height="14"/> - <i>Linux desktop app showing live cost, tokens and tool calls for OpenCode and other coding agents</i></summary>
+  <blockquote>
+    Desktop app that puts OpenCode, Claude Code, Codex and Gemini CLI sessions on one screen with live cost, tokens and tool calls per session. Holds dangerous tool calls until you approve them. Also has tmux terminal tabs, a built-in browser that agents drive through a CLI and an MCP server, an Android companion app, and sandboxed plugins. MIT.
+    <br><br>
+    <a href="https://github.com/SirAllap/agentglass">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>agenttrace</b> <img src="https://badgen.net/github/stars/luoyuctl/agenttrace" height="14"/> - <i>Local TUI for OpenCode session cost, health, and trace reports</i></summary>
+  <blockquote>
+    Local-first Bubble Tea TUI and report CLI for inspecting OpenCode and other AI coding-agent logs with cost, tokens, latency, tool failures, anomalies, health gates, diffs, and reports.
+    <br><br>
+    <a href="https://github.com/luoyuctl/agenttrace">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>AionUi</b> <img src="https://badgen.net/github/stars/iOfficeAI/AionUi" height="14"/> - <i>Free, open-source multi-agent desktop client that gives OpenCode (and other CLIs) a GUI.</i></summary>
+  <blockquote>
+    Cross-platform (macOS/Windows/Linux) desktop app that wraps OpenCode and other agent CLIs in a chat-based GUI. Supports any API key and multiple LLM providers with API-key polling, multi-session and multi-agent workflows, MCP and ACP protocols, file management and preview, code diff view, scheduled tasks, local data storage, and remote WebUI access.
+    <br><br>
+    <a href="https://github.com/iOfficeAI/AionUi">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Antigravity Local Bridge</b> <img src="https://badgen.net/github/stars/marcodiniz/ag-local-bridge" height="14"/> - <i>Local OpenAI-compatible API bridge for Antigravity</i></summary>
+  <blockquote>
+    An Antigravity extension that exposes a local OpenAI-compatible HTTP server on localhost:11435. Enables any OpenAI-compatible tool (OpenCode, Aider, Cline, Continue.dev) to use Antigravity's Gemini, Claude, and GPT models without additional API keys.
+    <br><br>
+    <a href="https://github.com/marcodiniz/ag-local-bridge">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>assay</b> <img src="https://badgen.net/github/stars/awss1i/assay" height="14"/> - <i>Deterministic QA that drives every control on a web page and reports where it contradicts itself</i></summary>
+  <blockquote>
+    assay opens a web page in Chromium through Playwright, drives every control it finds, and reports where the page contradicts itself. Runs are deterministic and use no LLM, so the same page gives the same result every time. For opencode you install its skill by copying checking-a-page into .opencode/skills/, and it tells the agent to run assay after it changes a page and report the result. MIT licensed, Python 3.10+, installed from PyPI as assay-ui.
+    <br><br>
+    <a href="https://github.com/awss1i/assay">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ax</b> <img src="https://badgen.net/github/stars/Necmttn/ax" height="14"/> - <i>Local telemetry graph for AI coding agents</i></summary>
+  <blockquote>
+    Local-first telemetry and taste graph for AI coding agents. Ingests OpenCode, Claude Code, Codex, Cursor, and Pi session data plus OTLP, then exposes recall, cost, skill/hook usage, churn, and workflow-extraction views through a CLI, dashboard, and MCP server.
+    <br><br>
+    <a href="https://github.com/Necmttn/ax">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Beads</b> <img src="https://badgen.net/github/stars/steveyegge/beads" height="14"/> - <i>Project task management</i></summary>
+  <blockquote>
+    Steve Yegge's project/task management system for agents (with beads_viewer UI).
+    <br><br>
+    <a href="https://github.com/steveyegge/beads">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Bifrost</b> <img src="https://badgen.net/github/stars/maximhq/bifrost" height="14"/> - <i>OpenCode gateway for multi-provider routing</i></summary>
+  <blockquote>
+    Route OpenCode requests through Bifrost's OpenAI-compatible gateway with provider selection, virtual-key controls, and request logging.
+    <br><br>
+    <a href="https://github.com/maximhq/bifrost">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>brood-box</b> <img src="https://badgen.net/github/stars/stacklok/brood-box" height="14"/> - <i>Hardware-isolated microVMs for coding agents</i></summary>
+  <blockquote>
+    Run AI coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation, egress control, and MCP authorization.
+    <br><br>
+    <a href="https://github.com/stacklok/brood-box">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>bx</b> <img src="https://badgen.net/github/stars/holtwick/bx-mac" height="14"/> - <i>macOS file-system sandbox for AI coding agents</i></summary>
+  <blockquote>
+    Launch OpenCode, VSCode, Claude Code, or any command in a macOS sandbox (sandbox-exec). Dynamically blocks access to everything except the project directory — no containers, no VMs, just one command.
+    <br><br>
+    <a href="https://github.com/holtwick/bx-mac">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Calyx</b> <img src="https://badgen.net/github/stars/yuuichieguchi/Calyx" height="14"/> - <i>Native macOS terminal for running and supervising OpenCode and other coding agents in parallel</i></summary>
+  <blockquote>
+    Calyx is an MIT-licensed native macOS terminal built on libghostty. It runs OpenCode alongside Claude Code, Codex, Hermes, Grok, and pi in parallel panes, shows each agent's status and subagents in a sidebar, lets you review diffs and send line comments back to the OpenCode pane, and provides a built-in MCP server for cross-pane messaging.
+    <br><br>
+    <a href="https://github.com/yuuichieguchi/Calyx">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Caprock</b> <img src="https://badgen.net/github/stars/dspv/caprock" height="14"/> - <i>Local dashboard showing OpenCode sessions next to Claude Code and Codex, with cost per repository</i></summary>
+  <blockquote>
+    Reads OpenCode's own database read-only and shows its sessions on the same screens as Claude Code, Codex and DeepSeek Harness, with an all/opencode filter. Costs are shown as OpenCode reports them. Searchable history, single Go binary, no telemetry.
+    <br><br>
+    <a href="https://github.com/dspv/caprock">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Claudexor</b> <img src="https://badgen.net/github/stars/razzant/claudexor" height="14"/> - <i>Run OpenCode alongside Claude Code, Codex, and Cursor in one local-first control plane</i></summary>
+  <blockquote>
+    A local-first control plane that runs OpenCode alongside Claude Code, Codex, and Cursor while keeping one Claudexor thread across harness lanes. Adds isolated workspaces, Best-of-N runs, cross-model review, and typed apply gates; quota-aware multi-subscription rotation is available for Claude Code and Codex.
+    <br><br>
+    <a href="https://github.com/razzant/claudexor">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ClawMetry</b> <img src="https://badgen.net/github/stars/vivekchand/clawmetry" height="14"/> - <i>Zero-config observability dashboard for OpenCode and 20+ agent runtimes</i></summary>
+  <blockquote>
+    Local web dashboard that auto-detects OpenCode session history and shows live sessions, token usage, costs, tool calls, and transcripts alongside 20+ other agent runtimes. One pip install, no configuration.
+    <br><br>
+    <a href="https://github.com/vivekchand/clawmetry">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>CLI Proxy API</b> <img src="https://badgen.net/github/stars/router-for-me/CLIProxyAPI" height="14"/> - <i>Multi-model proxy</i></summary>
+  <blockquote>
+    A proxy server providing compatible API interfaces for multiple model CLIs.
+    <br><br>
+    <a href="https://github.com/router-for-me/CLIProxyAPI">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>CodeNomad</b> <img src="https://badgen.net/github/stars/NeuralNomadsAI/CodeNomad" height="14"/> - <i>Open-source desktop and mobile client for OpenCode V2, with multi-agent Missions and Remote Control</i></summary>
+  <blockquote>
+    A desktop (Windows, macOS, Linux) and mobile client built on the shared OpenCode service, so conversations stay available to the terminal and other clients. Missions coordinate native sessions and subagents toward an objective, including a blind, scored comparison of two models. Remote Control pairs a phone or another desktop over OpenTunnel without opening an inbound port, and agent questions and permissions stay answerable from any device. Native plugins add full-history search and timeline navigation, agents can operate browser previews to check their work, and a Files/Git panel, panel extensions and signed auto-updates complete the workspace.
+    <br><br>
+    <a href="https://github.com/NeuralNomadsAI/CodeNomad">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>CodeWalk</b> <img src="https://badgen.net/github/stars/verseles/codewalk" height="14"/> - <i>Native cross-platform Flutter client for OpenCode server mode</i></summary>
+  <blockquote>
+    A fast, native Flutter client for OpenCode server mode with realtime streaming chat, speech-to-text on all platforms, multi-server profiles, model selection, and a Material 3 responsive UI for Linux, macOS, Windows, Web, and Android.
+    <br><br>
+    <a href="https://github.com/verseles/codewalk">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Crit</b> <img src="https://badgen.net/github/stars/tomasz-tomczyk/crit" height="14"/> - <i>Review OpenCode plans and diffs in a local browser UI and send comments back to the agent.</i></summary>
+  <blockquote>
+    Crit opens agent plans, code diffs, HTML artifacts and a running dev server in a browser review UI. You leave inline comments and they go back to the agent as structured feedback. Ships an OpenCode plugin (v1 and v2) and skills. Runs locally as a single binary.
+    <br><br>
+    <a href="https://github.com/tomasz-tomczyk/crit">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>dotpals</b> <img src="https://badgen.net/github/stars/Rikinshah787/dotpals" height="14"/> - <i>A desktop pal and notch that shows what your OpenCode sessions did, in plain words</i></summary>
+  <blockquote>
+    An open-source desktop companion that follows OpenCode through an OpenCode plugin and integrates with Claude Code, Codex, Cursor, Gemini CLI, and Copilot CLI through their respective hooks or local logs. Each request becomes a few readable with a live view of the file being edited in a notch at the top of the screen, and flags for .env changes, force-pushes and two agents editing the same file. Runs locally, no telemetry.
+    <br><br>
+    <a href="https://github.com/Rikinshah787/dotpals">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>eval-harness</b> <img src="https://badgen.net/github/stars/nano-step/eval-harness" height="14"/> - <i>Behavior-regression testing for OpenCode skills</i></summary>
+  <blockquote>
+    Detects when an OpenCode skill's behavior drifts from a baseline, attributes the cause across 4 classes (skill change / fixture stale / model change / unknown drift), and emits a 6-field FAIL schema with transcript-span and env-delta evidence. Ships a git pre-push hook, a composite GitHub Action, and a $-cost hard ceiling for CI safety. Bash + jq + python3 stdlib only; no daemon, no SaaS. MIT.
+    <br><br>
+    <a href="https://github.com/nano-step/eval-harness">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Foreman</b> <img src="https://badgen.net/github/stars/thruwire/foreman" height="14"/> - <i>Jev-powered agent supervisor for OpenCode workers</i></summary>
+  <blockquote>
+    Runs OpenCode workers through opencode run while TypeSafe AI's Jev independently assesses requirements, implementation completion, tests, progress, and human escalation. Foreman can continue, stop, retry, or launch independent verification workers. The OpenCode backend supports stop/retry interventions.
+    <br><br>
+    <a href="https://github.com/thruwire/foreman">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Forgeo</b> <img src="https://badgen.net/github/stars/lucaGazzola/forgeo" height="14"/> - <i>Scheduled software factory that runs your coding agent on a backlog</i></summary>
+  <blockquote>
+    A scheduled, agent-driven software factory for a repository. Keep a plain JSON backlog of tasks and Forgeo runs your configured coding agent (opencode, Claude Code, Codex, or any CLI) on each one, commits the result to the default branch, and runs a refactoring pass when the backlog is empty. Pauses and writes BLOCKER.md when the agent needs a human decision, with a web dashboard for every instance.
+    <br><br>
+    <a href="https://github.com/lucaGazzola/forgeo">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>GolemBot</b> <img src="https://badgen.net/github/stars/0xranx/golembot" height="14"/> - <i>Unified AI assistant framework for multiple Coding Agent CLIs</i></summary>
+  <blockquote>
+    Wraps Claude Code, Cursor, OpenCode, and Codex behind a single API with a Skill system, IM channel adapters (Feishu/Slack/Telegram/Discord), fleet mode, and an interactive onboard wizard.
+    <br><br>
+    <a href="https://github.com/0xranx/golembot">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Handy</b> <img src="https://badgen.net/github/stars/cjpais/Handy" height="14"/> - <i>Speech to Text</i></summary>
+  <blockquote>
+    Easy Open Source Speech to Text.
+    <br><br>
+    <a href="https://github.com/cjpais/Handy">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Happier</b> <img src="https://badgen.net/github/stars/happier-dev/happier" height="14"/> - <i>Open-source, E2E encrypted cross-device app to orchestrate OpenCode, Claude Code and Codex from desktop, phone and web.</i></summary>
+  <blockquote>
+    Open-source, end-to-end encrypted, cross-device app to orchestrate Claude Code, Codex, OpenCode, Gemini CLI and other coding agents on your own machines from desktop, phone and web.
+    <br><br>
+    <a href="https://github.com/happier-dev/happier">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>hcom</b> <img src="https://badgen.net/github/stars/aannoo/hcom" height="14"/> - <i>Let AI agents message, watch, and spawn each other across terminals</i></summary>
+  <blockquote>
+    Claude Code, Gemini CLI, Codex CLI, and OpenCode agents in separate terminals can message each other, detect file edit collisions, read transcripts, view terminal screens, subscribe to activity, and spawn/fork/resume agents. First-class OpenCode support with native plugin. Includes TUI dashboard, cross-device relay, Python API, and multi-agent workflow scripts. pip installable, MIT licensed.
+    <br><br>
+    <a href="https://github.com/aannoo/hcom">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>herdr-reviewr</b> <img src="https://badgen.net/github/stars/persiyanov/herdr-reviewr" height="14"/> - <i>Review your coding agent's diff in a terminal pane and send line comments back to OpenCode</i></summary>
+  <blockquote>
+    A terminal code-review pane that runs beside OpenCode in herdr. Read the agent's diff, comment on lines or ranges, and send the comments straight back to the agent's input. Also works with Claude Code, Codex and Pi.
+    <br><br>
+    <a href="https://github.com/persiyanov/herdr-reviewr">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Hexis</b> <img src="https://badgen.net/github/stars/Bevel-Software/Hexis" height="14"/> - <i>Git-backed skills, tools, and context for OpenCode</i></summary>
+  <blockquote>
+    Manages shared agent skills, tool access, and context in Git, then makes approved resources available to OpenCode through a remote OAuth MCP connection.
+    <br><br>
+    <a href="https://github.com/Bevel-Software/Hexis">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Heym</b> <img src="https://badgen.net/github/stars/heymrun/heym" height="14"/> - <i>Visual AI workflows with OpenCode coding agents and Go usage tracking</i></summary>
+  <blockquote>
+    Heym is a source available AI workflow platform you can self host. Its OpenCode Go node runs the OpenCode CLI against GitHub repositories and can return patches or open pull requests. It also provides native OpenCode Go credentials, live model selection, and subscription usage tracking.
+    <br><br>
+    <a href="https://github.com/heymrun/heym">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Hipocampo</b> <img src="https://badgen.net/github/stars/carrasquelalex1/hipocampo" height="14"/> - <i>Dual memory system with BIRE search for AI agents</i></summary>
+  <blockquote>
+    A dual-memory system (PostgreSQL + pgvector + Gemini Embeddings) for AI coding agents. Implements the BIRE algorithm (Búsqueda Integrada por Relevancia Expansiva) — unified semantic + lexical search with auto-tagging, hybrid scoring, GIN trigram indexes, and cross-system 768d embeddings. Ships as an opencode skill with SKILL.md, Python scripts, and full DDL schema.
+    <br><br>
+    <a href="https://github.com/carrasquelalex1/hipocampo">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>intentic</b> <img src="https://badgen.net/github/stars/intentic/intentic" height="14"/> - <i>Self-hosted browser workspace that runs OpenCode agents in parallel sandboxes</i></summary>
+  <blockquote>
+    A browser workspace for running coding agents on hardware you own, with OpenCode connected over ACP as a chat provider. Each agent gets its own Docker sandbox and git worktree, terminals survive disconnects, any browser or phone reopens the same fleet, and every change is reviewed as a per-file, per-hunk diff before it lands.
+    <br><br>
+    <a href="https://github.com/intentic/intentic">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Ivy Tendril</b> <img src="https://badgen.net/github/stars/Ivy-Interactive/Ivy-Tendril" height="14"/> - <i>AI coding orchestrator with plan-based lifecycle and verification gates</i></summary>
+  <blockquote>
+    Open-source desktop app that orchestrates OpenCode, Claude Code, Codex, Antigravity, and Copilot through a structured plan-based lifecycle. Features verification gates, self-improving memory, human-in-the-loop checkpoints, and git worktree isolation. Local-first, agent-agnostic, stack-agnostic.
+    <br><br>
+    <a href="https://github.com/Ivy-Interactive/Ivy-Tendril">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>jailoc</b> <img src="https://badgen.net/github/stars/seznam/jailoc" height="14"/> - <i>Sandboxed Docker environments for OpenCode agents</i></summary>
+  <blockquote>
+    CLI tool that wraps OpenCode agents in isolated Docker Compose environments with file isolation (bind-mounted workspaces only), network isolation (private subnets blocked by default with host allowlisting), and a per-workspace DinD sidecar. Zero config to start.
+
+    <br><br>
+    <a href="https://github.com/seznam/jailoc">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Kimaki</b> <img src="https://badgen.net/github/stars/remorses/kimaki" height="14"/> - <i>Discord bot controller</i></summary>
+  <blockquote>
+    A Discord bot to control opencode sessions on any computer via Discord.
+    <br><br>
+    <a href="https://github.com/remorses/kimaki/">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Kranz</b> <img src="https://badgen.net/github/stars/kranz-org/kranz" height="14"/> - <i>Inspect and control live development services from OpenCode over MCP</i></summary>
+  <blockquote>
+    Kranz runs local development stacks with a terminal UI and CLI. Its built-in stdio MCP server lets OpenCode inspect services, readiness, logs, ports, actions, and run history, then perform authorized lifecycle operations against the same live runtime. The companion kranz-services Agent Skill teaches the agent to reuse existing runtimes and preview scoped changes.
+    <br><br>
+    <a href="https://github.com/kranz-org/kranz">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>LoopTroop</b> <img src="https://badgen.net/github/stars/looptroop-ai/LoopTroop" height="14"/> - <i>Local GUI orchestrator for autonomous AI coding using multi-model planning councils and isolated worktrees</i></summary>
+  <blockquote>
+    Local-first, open-source GUI orchestrator that runs long-running AI coding tickets end-to-end. An LLM Council plans the work, tasks are decomposed into atomic units (Beads) executed in isolated git worktrees, and a Ralph Loop recovers from errors with a fresh context. Built on OpenCode.
+    <br><br>
+    <a href="https://github.com/looptroop-ai/LoopTroop">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>NextProb</b> <img src="https://badgen.net/github/stars/NextProb/nextprob" height="14"/> - <i>Desktop notebook for vibe-coded websites, edited by your local AI coding-agent CLI (OpenCode and others)</i></summary>
+  <blockquote>
+    Electron desktop app that turns a workspace folder of plain .html files into an AI-editable notebook. Agent-agnostic — edit notes with OpenCode or any other agent CLI in an embedded terminal. Notes are real HTML pages. Each note is a self-contained folder that can include a SQLite database, key/value store, attached files, and scripts — so it can grow from a static page into a sortable table, interactive dashboard, or research tool.
+    <br><br>
+    <a href="https://github.com/NextProb/nextprob">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OC Monitor Share</b> <img src="https://badgen.net/github/stars/Shlomob/ocmonitor-share" height="14"/> - <i>CLI monitoring tool</i></summary>
+  <blockquote>
+    A CLI tool for monitoring and analysing opencode AI coding usage.
+    <br><br>
+    <a href="https://github.com/Shlomob/ocmonitor-share">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>ocp</b> <img src="https://badgen.net/github/stars/alvarosanchez/ocp" height="14"/> - <i>Manage OpenCode config profiles in Git</i></summary>
+  <blockquote>
+    A CLI for switching OpenCode configuration profiles stored in Git repositories.
+    <br><br>
+    <a href="https://github.com/alvarosanchez/ocp">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Octto</b> <img src="https://badgen.net/github/stars/vtemian/octto" height="14"/> - <i>Interactive browser UI for AI brainstorming</i></summary>
+  <blockquote>
+    Interactive browser UI for AI brainstorming with multi-question forms, parallel exploration branches, and visual feedback.
+    <br><br>
+    <a href="https://github.com/vtemian/octto">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OCX</b> <img src="https://badgen.net/github/stars/kdcokenny/ocx" height="14"/> - <i>OpenCode package manager</i></summary>
+  <blockquote>
+    The missing package manager for OpenCode extensions - ShadCN model with Ghost Mode.
+    <br><br>
+    <a href="https://github.com/kdcokenny/ocx">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Open Agent</b> <img src="https://badgen.net/github/stars/Th0rgal/openagent" height="14"/> - <i>Self-hosted control plane</i></summary>
+  <blockquote>
+    Self-hosted control plane for OpenCode agents with isolated Linux workspaces (systemd-nspawn), git-backed Library configuration, and multi-platform dashboards (Next.js web, SwiftUI iOS).
+    <br><br>
+    <a href="https://github.com/Th0rgal/openagent">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Open Walnut</b> <img src="https://badgen.net/github/stars/EvanZhang008/open-walnut" height="14"/> - <i>Self-hosted web console that runs OpenCode next to Claude Code and Codex, every session in one page</i></summary>
+  <blockquote>
+    A local daemon starts OpenCode over ACP (`opencode acp`) and owns the session, so it keeps going when you close the browser. One page, phone included, shows every OpenCode, Claude Code and Codex session and which ones wait for you, with tasks and notes alongside. Claude Code sessions also get a per-session diff and can run on remote dev boxes over SSH. MIT.
+    <br><br>
+    <a href="https://github.com/EvanZhang008/open-walnut">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenChamber</b> <img src="https://badgen.net/github/stars/btriapitsyn/openchamber" height="14"/> - <i>GUI for OpenCode</i></summary>
+  <blockquote>
+    A fan-made web and desktop interface for OpenCode with VS Code extension, multiple sessions, and git worktrees management.
+    <br><br>
+    <a href="https://github.com/btriapitsyn/openchamber">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenClient</b> <img src="https://badgen.net/github/stars/ntoporcov/openclient" height="14"/> - <i>Native iPhone and iPad companion for self-hosted OpenCode servers</i></summary>
+  <blockquote>
+    Native SwiftUI client for browsing projects, resuming sessions, streaming chat, handling permission and question prompts, and following active work through Live Activities and widgets.
+    <br><br>
+    <a href="https://github.com/ntoporcov/openclient">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode A2A</b> <img src="https://badgen.net/github/stars/Intelligent-Internet/opencode-a2a" height="14"/> - <i>Full A2A Protocol support for OpenCode.</i></summary>
+  <blockquote>
+    A production-ready A2A Protocol implementation that exposes OpenCode as a standardized Agent-to-Agent service, enabling seamless cross-agent collaboration and automated workflows.
+    <br><br>
+    <a href="https://github.com/Intelligent-Internet/opencode-a2a">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Mobile</b> <img src="https://badgen.net/github/stars/dzianisv/opencode-mobile" height="14"/> - <i>Android client for OpenCode — drive your self-hosted agent from your phone</i></summary>
+  <blockquote>
+    Free, open-source (MIT) Android app that connects to an opencode server you run yourself. Stream coding sessions in real time, review file diffs, and approve tool calls from your phone. Install via the F-Droid repo or a signed APK.
+    <br><br>
+    <a href="https://github.com/dzianisv/opencode-mobile">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Neovim</b> <img src="https://badgen.net/github/stars/NickvanDyke/opencode.nvim" height="14"/> - <i>Neovim plugin</i></summary>
+  <blockquote>
+    Neovim plugin for making convenient editor-aware prompts.
+    <br><br>
+    <a href="https://github.com/NickvanDyke/opencode.nvim">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Profile Router</b> <img src="https://badgen.net/github/stars/leolaurindo/opencode-profile-router" height="14"/> - <i>Profile router for auth and selective config isolation</i></summary>
+  <blockquote>
+    Shell wrapper for OpenCode that selects named profiles by path and can isolate provider login state, config directories, and data roots selectively and independently per profile.
+    <br><br>
+    <a href="https://github.com/leolaurindo/opencode-profile-router">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Sidebar</b> <img src="https://badgen.net/github/stars/arnavpisces/opencode-sidebar" height="14"/> - <i>Tmux sidebar for managing OpenCode sessions</i></summary>
+  <blockquote>
+    A tmux-backed sidebar launcher for OpenCode that keeps the session list, preview pane, and OpenCode TUI together in one workspace. It supports session recall, background sessions, search, project folders, deletion, and sound notifications.
+    <br><br>
+    <a href="https://github.com/arnavpisces/opencode-sidebar">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Opencode Telegram Bot</b> <img src="https://badgen.net/github/stars/grinev/opencode-telegram-bot" height="14"/> - <i>Telegram bot client for OpenCode CLI</i></summary>
+  <blockquote>
+    Run and monitor AI coding tasks from your phone while everything runs locally on your machine.
+    <br><br>
+    <a href="https://github.com/grinev/opencode-telegram-bot">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenCode Vim</b> <img src="https://badgen.net/github/stars/leohenon/opencode-vim" height="14"/> - <i>OpenCode fork with built-in Vim mode</i></summary>
+  <blockquote>
+    An unofficial OpenCode fork that adds Vim motions, navigation, and editing directly to the OpenCode TUI.
+    <br><br>
+    <a href="https://github.com/leohenon/opencode-vim">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-handoff-p2p</b> <img src="https://badgen.net/github/stars/Eldorado-ling/opencode-handoff-p2p" height="14"/> - <i>Transfer OpenCode session share URLs P2P via private GitHub inbox repos</i></summary>
+  <blockquote>
+    An OpenCode skill that transfers session share URLs between machines or collaborators peer-to-peer using personal GitHub private inbox repositories. Features a 5-tier verification pipeline (filename regex, trusted-sender allowlist, byte-level content validation, GitHub commit author+committer attribution, GPG signature), transactional fetch-before-delete (URL fetch failure preserves the inbox file for retry), and a Chinese-language trust-boundary preamble that prevents fetched share content from autonomously triggering local actions. Each user owns one private inbox repo; senders push directly into it via collaborator access. Includes a reference Python verification script for deterministic cross-shell behavior.
+    <br><br>
+    <a href="https://github.com/Eldorado-ling/opencode-handoff-p2p">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>opencode-kanban</b> <img src="https://badgen.net/github/stars/qrafty-ai/opencode-kanban" height="14"/> - <i>Kanban-style task management for opencode</i></summary>
+  <blockquote>
+    Kanban tool that allows you to stay in terminal.
+    <br><br>
+    <a href="https://github.com/qrafty-ai/opencode-kanban">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenSpec</b> <img src="https://badgen.net/github/stars/Fission-AI/OpenSpec" height="14"/> - <i>Spec-driven development</i></summary>
+  <blockquote>
+    Spec-driven development with opencode - structured specification management.
+    <br><br>
+    <a href="https://github.com/Fission-AI/OpenSpec">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OpenTab</b> <img src="https://badgen.net/github/stars/hamidi-dev/opentab" height="14"/> - <i>Terminal UI for browsing your OpenCode spend by month, day, project, session, and model</i></summary>
+  <blockquote>
+    A terminal UI that reads OpenCode's local SQLite database (read-only) to show where your tokens and money went — by month, day, project, session, and model, with spend-over-time trends and drill-down into your most expensive sessions (model mix and subagent costs included). Standard-library Python only, offline by default. Also reads Claude Code, Codex, the Copilot CLI, and more.
+    <br><br>
+    <a href="https://github.com/hamidi-dev/opentab">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>OrcaReplay</b> <img src="https://badgen.net/github/stars/Continuum-AI-Corp/OrcaReplay" height="14"/> - <i>Record an OpenCode run, replay it offline with the network off, fork it onto another model</i></summary>
+  <blockquote>
+    Records an OpenCode session without modifying it, then replays that run with the network off and reproduces it with the network off, or forks it from any step so the model is the only thing that changed. Because OpenCode keeps its provider origin in opencode.json rather than an environment variable, there is nothing to redirect: the adapter terminates the TLS OpenCode opened itself using a per-run CA that only the launched process trusts and that is deleted when the run ends, and your config is left untouched. Alongside the model traffic it records shell exit codes and timing, per-turn file changes and MCP calls, all on one timeline. Apache-2.0, Node 20+, and the trace format is a published spec so other readers can be written against it.
+    <br><br>
+    <a href="https://github.com/Continuum-AI-Corp/OrcaReplay">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Orkas</b> <img src="https://badgen.net/github/stars/Orkas-AI/Orkas" height="14"/> - <i>Local-first multi-agent desktop workspace with OpenCode orchestration</i></summary>
+  <blockquote>
+    Orkas is an open-source desktop AI workforce whose Commander coordinates specialist agents and can run OpenCode alongside Claude Code, Codex, and Cline from one chat. Conversations, files, agent configurations, and model keys stay local.
+    <br><br>
+    <a href="https://github.com/Orkas-AI/Orkas">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>P4OC (Pocket for OpenCode)</b> <img src="https://badgen.net/github/stars/theblazehen/P4OC" height="14"/> - <i>Android client for OpenCode</i></summary>
+  <blockquote>
+    Native Android app for controlling OpenCode from your phone. Chat with AI, manage sessions, browse files with syntax highlighting, view diffs, and use an embedded terminal — all styled with a terminal UI aesthetic. Available on Google Play.
+    <br><br>
+    <a href="https://github.com/theblazehen/P4OC">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Parallel Code</b> <img src="https://badgen.net/github/stars/johannesjo/parallel-code" height="14"/> - <i>Orchestrate multiple AI coding agents simultaneously</i></summary>
+  <blockquote>
+    Desktop app for orchestrating multiple AI coding agents (Claude Code, Codex CLI, Gemini CLI) simultaneously in isolated git worktrees. Run agents in parallel, each in their own branch, and merge results when ready.
+    <br><br>
+    <a href="https://github.com/johannesjo/parallel-code">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>PPT Design Skill</b> <img src="https://badgen.net/github/stars/sunchaokun/PPT-Design-Skill" height="14"/> - <i>One-liner PPT generation 鈥?40,000+ styles, AI images, fully editable .pptx</i></summary>
+  <blockquote>
+    AI-powered PPT generation skill for OpenCode, Claude Code, Codex, Cursor, and 13+ AI coding platforms. Three modes: FreeStyle (one-liner quick generation), Build Script (pixel-perfect delivery with python-pptx), and VI Build (enterprise template compliance). Features 40,000+ style combinations via natural language (--style "dark cyberpunk"), 5 AI image engines (Seedream/GPT Image/DALL-E/Wanx/Kimi), 10 diagram types, 28 design quality upgrades, advanced effects (3D shapes, gradient text, frosted glass, morph transitions), and CJK font support. Outputs fully editable .pptx files directly 鈥?356x faster than HTML-to-screenshot approaches. Includes a component library with 5,500+ SmartArt/GroupShape templates and one-command installation for all platforms.
+    <br><br>
+    <a href="https://github.com/sunchaokun/PPT-Design-Skill">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>QualityLayer</b> <img src="https://badgen.net/github/stars/maxritter/qualitylayer" height="14"/> - <i>Puts the engineer back in the loop of your coding agent, OpenCode included. You approve the plan before code exists.</i></summary>
+  <blockquote>
+    Even the best coding models don't build software like an experienced engineer. QualityLayer puts the engineer back in the loop of your coding agent, and it works with OpenCode. Each change goes through Discuss, Research, Plan, Outline, Implement, Verify and Review. You approve the plan before any code exists. The agent builds it in test-first slices. An agent that did not write the code checks the finished change against every agreed point, with evidence. Then you approve the change, and it opens the pull request. Plans and evidence are Markdown files in your repo.
+    <br><br>
+    <a href="https://github.com/maxritter/qualitylayer">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>qwen-audio-agent</b> <img src="https://badgen.net/github/stars/QwenAudio/qwen-audio-agent" height="14"/> - <i>Full-duplex voice runtime for OpenCode and other ACP agents</i></summary>
+  <blockquote>
+    Realtime full-duplex voice interface that connects to OpenCode natively over ACP, with one-click install and DashScope configuration. Conversations keep going while OpenCode runs tasks in the background, and task results flow back into the same voice conversation. Also supports Claude Code, Codex, Kimi Code, and more. Ships a macOS desktop app, terminal TUI, and web UI.
+    <br><br>
+    <a href="https://github.com/QwenAudio/qwen-audio-agent">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>RedCode</b> <img src="https://badgen.net/github/stars/JiaHuiRed/RedCode" height="14"/> - <i>TUI + GUI dual-interface AI coding assistant with MCP ecosystem</i></summary>
+  <blockquote>
+    A feature-rich opencode fork with dual-interface (TUI terminal + GUI desktop), built-in MCP ecosystem (CodeGraph, TypeGraph, jCodeMunch, Browser, Vision, Web Search), automated memory system, AI personality system, skill extensions, and 3-tier permission guardrails. Privacy-first design with personal data fully separated from public templates.
+    <br><br>
+    <a href="https://github.com/JiaHuiRed/RedCode">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>rolecraft</b> <img src="https://badgen.net/github/stars/rolecraft-sh/rolecraft" height="14"/> - <i>The package manager for AI agents — install, test, publish, and manage skills & MCP servers across 86+ agents</i></summary>
+  <blockquote>
+    Zero-dependency CLI for installing AI agent skills as roles & behaviors from any source (local folders, GitHub, GitLab, SSH). Supports 86 agent targets (26 verified), lockfile-based CI re-install with `rolecraft ci`, `rolecraft doctor` for troubleshooting, and bundled team onboarding. Works with opencode, claude-code, cursor, and more.
+    <br><br>
+    <a href="https://github.com/rolecraft-sh/rolecraft">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>SandBase CLI</b> <img src="https://badgen.net/github/stars/sandbaseai/cli" height="14"/> - <i>AI CLI and local MCP server that connects your coding agent to 2,000+ models</i></summary>
+  <blockquote>
+    Open-source AI CLI and local MCP server that connects OpenCode and 25 other clients to 2,000+ models and APIs, with OAuth and rollback.
+    <br><br>
+    <a href="https://github.com/sandbaseai/cli">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>self-host</b> <img src="https://badgen.net/github/stars/ajnart/self-host" height="14"/> - <i>Lets your agent install self-hosted apps and set them up, asking before each step.</i></summary>
+  <blockquote>
+    Lets your agent install self-hosted apps on your own hardware and set them up (admin accounts, API keys, apps connected to each other), asking before each step.
+    <br><br>
+    <a href="https://github.com/ajnart/self-host">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>showagent</b> <img src="https://badgen.net/github/stars/aytzey/showagent" height="14"/> - <i>Browse OpenCode history and copy conversation messages between coding agents.</i></summary>
+  <blockquote>
+    A terminal picker, CLI, and MCP server for local coding-agent sessions. Browse OpenCode sessions alongside Codex, Claude Code, Gemini CLI, jcode, and Pi; preview message transfers and create new native sessions. OpenCode operations use the installed OpenCode CLI. Transfers preserve original sessions and copy extracted user and assistant messages, excluding tool and runtime state.
+    <br><br>
+    <a href="https://github.com/aytzey/showagent">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>squirrelscan</b> <img src="https://badgen.net/github/stars/squirrelscan/squirrelscan" height="14"/> - <i>Website audit CLI, MCP server and skill for coding agents (SEO, performance, security, accessibility)</i></summary>
+  <blockquote>
+    CLI website audit tool built for coding agents. Runs 260+ rules across SEO, performance, security, accessibility and agent experience, and hands the agent exact, source-mapped fixes. Works with OpenCode via MCP (hosted https://mcp.squirrelscan.com/mcp with OAuth, or local `squirrel mcp` over stdio) to run audits, read reports and fix findings, or via the agent-skills format with `npx skills add squirrelscan/squirrelscan`. Free local audits, GitHub Action, MIT CLI and rules.
+    <br><br>
+    <a href="https://github.com/squirrelscan/squirrelscan">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>supamem</b> <img src="https://badgen.net/github/stars/dzmitrys-dev/supamem" height="14"/> - <i>Project-agnostic dual-memory MCP CLI for OpenCode</i></summary>
+  <blockquote>
+    Adds semantic memory (Qdrant tuned hybrid retrieval — RRF fusion of dense MiniLM + sparse BM25) and structural memory hooks to OpenCode via MCP. Ships an installer that wires `qdrant-find` / `qdrant-store` tools and a snapshot hook into your project's OpenCode config. Python 3.12+, MIT, on PyPI as `supamem`.
+    <br><br>
+    <a href="https://github.com/dzmitrys-dev/supamem/">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>SuperLocalMemory</b> <img src="https://badgen.net/github/stars/qualixar/superlocalmemory" height="14"/> - <i>The governed memory brain for every AI agent. It lives on your machine.</i></summary>
+  <blockquote>
+    Local-first memory for AI agents, added to OpenCode as an MCP server in opencode.json. It recalls what was saved, keeps it true over time, and answers that it does not have the answer instead of guessing.
+    <br><br>
+    <a href="https://github.com/qualixar/superlocalmemory">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>swe-mux</b> <img src="https://badgen.net/github/stars/jatoran/swe-mux" height="14"/> - <i>Run OpenCode sessions side by side with a status each, and on your phone over Tailscale</i></summary>
+  <blockquote>
+    Terminal multiplexer for coding agents. Runs OpenCode (plus Claude Code, Codex and pi) in real terminals on your own machine, shows which session is waiting on you, and serves the same live sessions to your phone over your own Tailscale network. Sessions survive app restarts and updates.
+    <br><br>
+    <a href="https://github.com/jatoran/swe-mux">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Tokscale</b> <img src="https://badgen.net/github/stars/junhoyeo/tokscale" height="14"/> - <i>Token usage tracking CLI</i></summary>
+  <blockquote>
+    A CLI tool for tracking token usage from OpenCode and other coding agents (Claude Code, Codex, Gemini CLI, and Cursor IDE).
+    <br><br>
+    <a href="https://github.com/junhoyeo/tokscale">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>UIZZE</b> <img src="https://badgen.net/github/stars/uizze/uizze" height="14"/> - <i>UI quality workflow for OpenCode with an optional authenticated MCP</i></summary>
+  <blockquote>
+    Help OpenCode avoid generic UI with a free anti-UI-slop Agent Skill and an optional authenticated UIZZE MCP for focused UI references from 800,000+ real web and iOS screens.
+    <br><br>
+    <a href="https://github.com/uizze/uizze">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Universal LLM API Proxy</b> <img src="https://badgen.net/github/stars/Mirrowel/LLM-API-Key-Proxy" height="14"/> - <i>Universal multi-model proxy and library - made with Opencode community</i></summary>
+  <blockquote>
+    Universal LLM Gateway: One API, every LLM. OpenAI/Anthropic-compatible endpoints with multi-provider translation and intelligent load-balancing. Works with any application that supports custom OpenAI/Anthropic base URLs—no code changes required in your existing tools. Best support for Antigravity/Gemini CLI out of the competition. Deploy anywhere. <a href='https://discord.com/channels/1391832426048651334/1449788759917858959'>Opencode Discord discussion</a>
+    <br><br>
+    <a href="https://github.com/Mirrowel/LLM-API-Key-Proxy">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Unship</b> <img src="https://badgen.net/github/stars/mbenhard/unship" height="14"/> - <i>Compare AI-made UI variants locally</i></summary>
+  <blockquote>
+    Local CLI and browser picker for comparing temporary UI variants created by coding agents like OpenCode, then keeping one and cleaning up the rest.
+    <br><br>
+    <a href="https://github.com/mbenhard/unship">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Vestige</b> <img src="https://badgen.net/github/stars/samvallad33/vestige" height="14"/> - <i>Local persistent memory for OpenCode agents</i></summary>
+  <blockquote>
+    Adds local and project-scoped MCP memory to OpenCode, so agents can remember decisions, preferences, architecture context, and previous fixes across sessions.
+    <br><br>
+    <a href="https://github.com/samvallad33/vestige">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Vibe Kanban</b> <img src="https://badgen.net/github/stars/BloopAI/vibe-kanban" height="14"/> - <i>Manage AI in parallel</i></summary>
+  <blockquote>
+    A Kanban board to manage and orchestrate AI coding agents in parallel.
+    <br><br>
+    <a href="https://github.com/BloopAI/vibe-kanban">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Project via PR</b></a>
+</details>
+
+<br>
+
+<div id="resources"></div>
+
+<details>
+<summary><strong>📚 RESOURCES</strong></summary>
+<br>
+
+<details>
+  <summary><b>Coding Agent Orchestration</b> <img src="https://badgen.net/github/stars/evermeer/CodingAgentOrchestration" height="14"/> - <i>OpenCode Setup Guide / Orchestration</i></summary>
+  <blockquote>
+    An opinionated but practical handbook that argues for treating AI coding tools as a composable, multi-agent system rather than a single assistant, and then walks through how to implement that mindset using OpenCode's CLI, configuration system, and ecosystem (agents, tools, skills, and plugins).
+    <br><br>
+    <a href="https://github.com/evermeer/CodingAgentOrchestration">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Debug Log to Text File</b> - <i>Troubleshooting guide</i></summary>
+  <blockquote>
+    How to output a debug log from opencode to a text file for troubleshooting.
+    <br><br>
+    <a href="https://github.com/awesome-opencode/awesome-opencode/discussions/19">🔗 <b>View Discussion</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>GoTTY</b> <img src="https://badgen.net/github/stars/sorenisanerd/gotty" height="14"/> - <i>Turn CLI into Web App</i></summary>
+  <blockquote>
+    A simple command-line tool that turns your CLI tools, like opencode, into web applications.
+    <br><br>
+    <a href="https://github.com/sorenisanerd/gotty">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Jev Social</b> <img src="https://badgen.net/github/stars/socai-io/jev-social" height="14"/> - <i>Browser-grounded social research with Jev and the local socai CLI</i></summary>
+  <blockquote>
+    An OpenCode-compatible Agent Skill that routes an Instagram, TikTok, or LinkedIn research goal through Jev, runs read-only searches with the user's local socai CLI and existing browser session, and returns source-linked evidence plus a Markdown report. Requires Node 20+, a current socai CLI, a browser session, and either OpenRouter Jev or a local System One-compatible endpoint.
+    <br><br>
+    <a href="https://github.com/socai-io/jev-social">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>LWC</b> <img src="https://badgen.net/github/stars/JanYork/llm-wiki-cli" height="14"/> - <i>Source-grounded project memory for OpenCode with an Agent Skill, CLI, and read-only MCP server</i></summary>
+  <blockquote>
+    Local-first project memory for coding agents with bounded recall, source citations, provenance, atomic changesets, and optional document and code graphs. Includes the installable using-lwc Agent Skill and a stdio MCP server exposing one bounded, read-only exploration tool.
+    <br><br>
+    <a href="https://github.com/JanYork/llm-wiki-cli">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>my-opencode-deepseek-config</b> <img src="https://badgen.net/github/stars/znlgis/my-opencode-deepseek-config" height="14"/> - <i>Optimal DeepSeek V4 dual-model config — 11 agents, 15 skills, 25 commands</i></summary>
+  <blockquote>
+    A pure-config, zero-dependency OpenCode configuration optimized for DeepSeek V4 dual-model (Pro + Flash). Includes an orchestrator with 17 intent-gate patterns, delegation decision table, and cost-aware routing; 11 specialized subagents (planner, deep-worker, oracle, reviewer, consultant, ui-builder, explore, librarian, light-orchestrator, generalist); 15 on-demand skills (code-review, spec-workflow, deepwork, reflect, and more); and 25 slash commands. Designed for maximum token efficiency with model-isolated routing, background dispatch, read-only isolation for analysis agents, and execution-only discipline for worker agents. Iterated across 14 versions, continuously incorporating best practices from 6 upstream reference projects.
+
+    <br><br>
+    <a href="https://github.com/znlgis/my-opencode-deepseek-config">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Qi Men Dun Jia</b> <img src="https://badgen.net/github/stars/skyfiredao/qmenpowers" height="14"/> - <i>Pure-Bash Qi Men Dun Jia plate engine, installed as OpenCode skills</i></summary>
+  <blockquote>
+    Zero-dependency Bash engine for Qi Men Dun Jia charting and analysis. Installs as sub-skills in the OpenCode skills directory, and lists OpenCode as the recommended agent to run it.
+    <br><br>
+    <a href="https://github.com/skyfiredao/qmenpowers">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>RunAPI MCP</b> <img src="https://badgen.net/github/stars/runapi-ai/mcp" height="14"/> - <i>MCP server for model API jobs</i></summary>
+  <blockquote>
+    RunAPI MCP lets coding agents discover models, check pricing, and create image, video, music/audio, text-to-speech, and LLM tasks through RunAPI.
+    <br><br>
+    <a href="https://github.com/runapi-ai/mcp">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
+  <summary><b>Tapetide MCP</b> <img src="https://badgen.net/github/stars/Tapetide-hq/nse-bse-indian-stock-market-data-mcp" height="14"/> - <i>Indian stock market data (NSE and BSE) for OpenCode agents</i></summary>
+  <blockquote>
+    MCP server that gives OpenCode structured Indian stock market data for about 8,200 NSE and BSE stocks, including quotes, quarterly financials, shareholding, a 326-ratio screener, FII/DII flows, option chains and company filings. Runs locally over stdio via npx with a free personal token, or remotely at https://mcp.tapetide.com/mcp with OAuth. MIT licensed, free plan available.
+    <br><br>
+    <a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>➕ Add a Resource via PR</b></a>
+</details>
+
+<br><br>
+
+<div align="center">
+<h3>🤝 Contributing</h3>
+Found an Awesome Opencode project? <br>
+<a href="https://github.com/awesome-opencode/awesome-opencode/blob/main/contributing.md"><b>Submit a Pull Request</b></a> to add it to the list!
+<br><br>
+<sub>Released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>.</sub>
+</div>
