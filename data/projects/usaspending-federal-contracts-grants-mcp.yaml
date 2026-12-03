@@ -1,0 +1,10 @@
+name: USAspending Federal Contracts and Grants MCP
+repo: https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp
+tagline: Live keyless MCP server for U.S. federal contracts, grants, agency budgets, and NAICS data
+description: Hosted remote MCP server wrapping the official USAspending.gov API v2 over Streamable HTTP with no API key required. Exposes five read-only tools (usaspending_search_awards, usaspending_award_detail, usaspending_agency_spending, usaspending_top_recipients, usaspending_naics_spending) for procurement and public-spending research. Works with OpenCode via remote URL (https://3000-ifn3p4xipduica657cjqb.e2b.app/mcp). MIT licensed.
+tags:
+  - mcp
+  - govtech
+  - procurement
+  - open-data
+  - federal-contracts

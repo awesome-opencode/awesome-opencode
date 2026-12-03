@@ -1,0 +1,10 @@
+name: US Treasury Fiscal Data MCP
+repo: https://github.com/theluckystrike/us-treasury-fiscal-data-mcp
+tagline: Live keyless MCP server for U.S. national debt, Treasury rates, FX, budget, and auctions
+description: Hosted remote MCP server wrapping the official U.S. Treasury Fiscal Data API over Streamable HTTP with no API key required. Exposes five read-only tools (get_national_debt, get_treasury_interest_rates, get_treasury_exchange_rates, get_federal_revenue_spending, get_treasury_securities_auctions) for macro, fixed-income, and fiscal research. Works with OpenCode via remote URL (https://us-treasury-fiscal-data-mcp.lipmichal.workers.dev/mcp). MIT licensed.
+tags:
+  - mcp
+  - finance
+  - macroeconomics
+  - treasury
+  - open-data
