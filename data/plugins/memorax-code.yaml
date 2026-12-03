@@ -1,0 +1,7 @@
+name: MemoraX Work
+repo: https://github.com/memorax-ai/memorax-code
+tagline: Carry project decisions, working preferences, and lessons from one OpenCode session to the next
+description: >-
+  MemoraX Work connects to OpenCode V1 through the memorax-code plugin.
+  A new session can recall why a team chose an approach, apply saved preferences,
+  and reuse lessons from earlier tasks. The repository README covers installation and setup.
