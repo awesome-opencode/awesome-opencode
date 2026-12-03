@@ -1,0 +1,10 @@
+name: Agent Duel
+repo: https://github.com/bottomless/agent-duel
+homepage: https://agentduel.com
+tagline: Blind coding-agent battles on your own repo, built on OpenCode
+description: Free, open-source desktop app for macOS, Windows and Linux that runs blind tests of coding models. Two hidden models work side by side on the same prompt in your project. Each works in its own git worktree on the same OpenCode setup, with the same tools and system prompt, so only the model differs. You vote blind, keep the better result and keep building from it. The votes build a public leaderboard of coding models with cost and time per task at agentduel.com/leaderboard. The models run in the cloud, with inference included after sign-in. It ships its own OpenCode V2 fork, so no separate OpenCode install is needed.
+tags:
+  - desktop
+  - evaluation
+  - worktrees
+  - leaderboard
