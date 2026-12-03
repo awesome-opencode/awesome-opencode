@@ -1,0 +1,10 @@
+name: Crossref DOI Scholarly Metadata MCP
+repo: https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp
+tagline: Live keyless MCP server for Crossref DOI resolution, literature search, journals, and funders
+description: Hosted remote MCP server wrapping the live Crossref REST API over Streamable HTTP with no API key required. Exposes five read-only tools (resolve_doi, search_works, search_journals, search_funders, get_funder_works) for citation verification and scholarly research. Works with OpenCode via remote URL (https://crossref-doi-scholarly-metadata-mcp.lipmichal.workers.dev/mcp). MIT licensed.
+tags:
+  - mcp
+  - academic
+  - research
+  - doi
+  - crossref
