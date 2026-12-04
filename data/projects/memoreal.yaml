@@ -1,0 +1,43 @@
+name: Memoreal
+repo: https://github.com/kolivritech/memoreal-mcp
+tagline: Deterministic long-term memory and 32 AST code-intelligence MCP tools for OpenCode with 12.9 ms recall
+description: >
+  Deterministic long-term memory and 32 AST code-intelligence MCP tools for
+  OpenCode V1 and V2 via opencode.json. Delivers 12.9 ms p50 recall, 0 LLM write
+  fees, free memory uploads, worktree-aware project namespaces, symbol reference
+  and impact analysis, and compaction-resilient session context using
+  npx -y @kolivri/memoreal-mcp.
+homepage: https://memoreal.kolivri.com
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - memory
+  - code-intelligence
+  - ast
+  - context
+installation: |
+  Run the interactive OpenCode setup wizard:
+
+  ```bash
+  npx -y @kolivri/memoreal-mcp setup --tool opencode
+  ```
+
+  Or add the local MCP server to `~/.config/opencode/opencode.json`:
+
+  ```json
+  {
+    "mcp": {
+      "memoreal": {
+        "type": "local",
+        "command": ["npx", "-y", "@kolivri/memoreal-mcp"],
+        "environment": {
+          "MEMOREAL_API_KEY": "your-memoreal-api-key",
+          "MEMOREAL_NAMESPACE": "my-project"
+        },
+        "enabled": true
+      }
+    }
+  }
+  ```
