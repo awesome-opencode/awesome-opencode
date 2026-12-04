@@ -1,0 +1,4 @@
+name: Rastrata
+repo: https://github.com/Gant-Street/rastrata
+tagline: Open-source accounting your own AI agent runs over CLI or MCP
+description: Open-source accounting for US small businesses. Connect OpenCode over the MIT Go CLI or remote MCP with no AI markup. Rastrata splits Stripe payouts into sales, reported sales tax, refunds, disputes, and fees. Posted entries never change. Reconciliations close at $0.00. Self-host free with SQLite. Rastrata Cloud adds live US bank feeds, Stripe OAuth sync, remote MCP, and accountant seats.
