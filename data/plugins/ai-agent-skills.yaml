@@ -1,0 +1,4 @@
+name: Thinking Methods
+repo: https://github.com/ysskrishna/ai-agent-skills
+tagline: 17 structured-thinking skills for OpenCode, including five whys, pre-mortem, trade-off analysis and first principles
+description: Structured thinking skills for decision support, brainstorming and strategy, with a selector skill that picks a method for your situation. Install as an OpenCode plugin with `opencode plugin @ysskrishna/ai-agent-skills --global` or via opencode.json; OpenCode also reads the skills from .agents/skills with no plugin. Supports OpenCode V1 (tested on 1.18.34). OpenCode V2 (2.0.4+, which uses the `plugins` key) has a documented setup that is not yet tested.
