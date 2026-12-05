@@ -1,0 +1,10 @@
+name: GenMagic MCP
+repo: https://github.com/yumaheymans/genmagic-mcp
+tagline: Hosted & stdio MCP server for 450+ AI image, video, speech, and music models
+description: Connects OpenCode and any MCP client to 450+ pay-as-you-go AI media and text models (Veo 3.1, Seedance 2.5, Wan 3.0, FLUX 3, Nano Banana 2.1, Recraft V4.1, ElevenLabs) over Streamable HTTP (https://genmagic.co/api/mcp) or stdio (npx -y genmagic-mcp) from one non-expiring credit balance.
+homepage: https://genmagic.co/mcp
+tags:
+- mcp
+- images
+- video
+- audio
