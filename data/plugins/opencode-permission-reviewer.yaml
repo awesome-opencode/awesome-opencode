@@ -1,0 +1,4 @@
+name: OpenCode Permission Reviewer
+repo: https://github.com/warc0s/opencode-permission-reviewer
+tagline: AI reviewer for ask permission prompts that allows, denies with feedback, or escalates to you
+description: When a permission resolves to ask, a dedicated tool-free reviewer model reads the request, recent session evidence, and a policy you control, then allows it, denies it with feedback for the agent, or leaves the prompt for you. Your allow and deny rules keep working as before. Supports OpenCode V1 and V2.
