@@ -1,0 +1,11 @@
+name: Openbar
+repo: https://github.com/wrr-studio/OpenBar
+tagline: Notch app for macOS (plus Windows and Linux) that lists OpenCode sessions and answers their permission requests
+description: Open-source desktop app that lists OpenCode sessions in the MacBook notch, or in a floating island on Windows and Linux, beside Claude Code, Codex and other agents. It installs its own plugin in ~/.config/opencode/plugins/, so you can allow a permission request once or always, or reject it, from the island, send a reply into the session, and see its tools, model, tokens, cost and last reply. Supports OpenCode V1 (checked with 1.19.5); V2 is not checked yet. Setup docs are in docs/more-session-agents.md.
+tags:
+  - gui
+  - macos
+  - notifications
+  - permissions
+  - desktop
+homepage: https://openbar.run
