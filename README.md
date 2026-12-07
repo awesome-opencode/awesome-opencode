@@ -218,7 +218,6 @@
   <summary><b>ContextStream</b> <img src="https://badgen.net/github/stars/contextstream/mcp-server" height="14"/> - <i>Shared project context for OpenCode, Cursor, Claude Code, Codex, and Grok via MCP</i></summary>
   <blockquote>
     Hosted MCP server that keeps coding agents on shared project context across sessions and teammates. Works with OpenCode and other MCP-compatible clients. Endpoint https://mcp.contextstream.io/mcp — Intelligence isn’t the bottleneck. Context is.
-
     <br><br>
     <a href="https://github.com/contextstream/mcp-server">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -241,7 +240,6 @@
 A local Go binary indexes the transcripts those agents already wrote to disk, and the plugin gives the model six tools over that index: recall past sessions by error or symbol, read the digest of one session, see which sessions discussed a file before you edit it, ask what this machine actually ran after a given error, and store a decision worth keeping. Recall also arrives unasked — once per session on the system prompt, and a relevance pass per prompt that stays silent when history has no answer.
 
 BM25 over local files. No LLM, no embeddings, no network. Credentials are redacted at index time.
-
     <br><br>
     <a href="https://github.com/vshulcz/deja-vu">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -251,7 +249,6 @@ BM25 over local files. No LLM, no embeddings, no network. Credentials are redact
   <summary><b>Ditto</b> <img src="https://badgen.net/github/stars/ohad6k/ditto" height="14"/> - <i>Mines your local AI coding session logs into a personal profile your agent loads before every task</i></summary>
   <blockquote>
     Mines local AI coding session logs (OpenCode, Claude Code, Codex, Copilot CLI) into a personal working profile. The OpenCode adapter reads OpenCode's SQLite session store and installs the profile into OpenCode's global rules so the agent loads it before every task. Single stdlib-only Python file, runs locally, MIT licensed.
-
     <br><br>
     <a href="https://github.com/ohad6k/ditto">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -301,7 +298,6 @@ Key features:
 - Built-in MCPs: Context7 (docs), Exa (web search), Grep.app (code search)
 - Ensemble Reasoning via `/fd-council` for synthesized consensus from multiple agents
 - Persistent Memory with SQLite for tool executions and session summaries
-
     <br><br>
     <a href="https://github.com/DVNghiem/FlowDeck">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -403,7 +399,6 @@ Key features:
     Plugin-first entry point into the Kibi stack for OpenCode users. It adds context-aware
 guidance, routes durable code comments toward Kibi artifacts, runs non-blocking background
 sync and targeted validation checks, and helps keep repo knowledge branch-local and queryable.
-
     <br><br>
     <a href="https://github.com/Looted/kibi">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -422,7 +417,6 @@ sync and targeted validation checks, and helps keep repo knowledge branch-local 
   <summary><b>Lemma</b> <img src="https://badgen.net/github/stars/xenitV1/lemma" height="14"/> - <i>Persistent memory layer for LLMs via MCP - local, zero-dependency, works on all clients</i></summary>
   <blockquote>
     Biological memory model for AI coding agents. Features confidence decay/boost, Fuse.js fuzzy dedup, guide system with usage tracking, cross-references, cumulative backup, virtual session tracking, and universal memory injection via tool descriptions (works on Claude Desktop, Cursor, VS Code, Gemini CLI, opencode, and any MCP client). No API keys, no cloud, fully local JSONL storage. 20 MCP tools, 110 tests, MIT licensed.
-
     <br><br>
     <a href="https://github.com/xenitV1/lemma">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -468,7 +462,6 @@ sync and targeted validation checks, and helps keep repo knowledge branch-local 
   <summary><b>Neuralyzer</b> <img src="https://badgen.net/github/stars/gintasz/neuralyzer" height="14"/> - <i>Easier Ralph loop inside harness</i></summary>
   <blockquote>
     Allow agent to wipe its own session context and re-run the first message. This allows easier and more ergonomic Ralph loop engineering.
-
     <br><br>
     <a href="https://github.com/gintasz/neuralyzer">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -562,7 +555,6 @@ sync and targeted validation checks, and helps keep repo knowledge branch-local 
 /connect browser flow or COMMANDCODE_API_KEY, auto-registers all CommandCode
 models ([CMD] prefix) with offline snapshot, pricing display, and per-plan
 deals/allowance intelligence in the sidebar and cmd_plan_summary tool.
-
     <br><br>
     <a href="https://github.com/rashidrazak/opencode-cmd-provider">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -586,7 +578,6 @@ and registers them in OpenCode automatically — no model lists to hand-maintain
 name formatting, modality categorization (chat/embedding/image/audio), provider
 extraction, optional API-key auth, and a 5-second timeout so a slow proxy never blocks
 startup.
-
     <br><br>
     <a href="https://github.com/yuseferi/opencode-litellm">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -722,7 +713,6 @@ startup.
   <summary><b>opencode-failover</b> <img src="https://badgen.net/github/stars/bulutmuf/opencode-failover" height="14"/> - <i>Automatic API-key failover and rotation across multiple provider keys</i></summary>
   <blockquote>
     OpenCode plugin that automatically rotates API keys across multiple provider credentials. When a key hits a rate limit, the plugin quarantines it and switches to the next available key with zero downtime. Features weighted round-robin distribution, exponential backoff quarantine, retry-after header support, permanent disable on auth errors (401/403/402), and natural language tools for key management. Works with NVIDIA NIM, OpenRouter, Anthropic, OpenAI, and any OpenCode-compatible provider.
-
     <br><br>
     <a href="https://github.com/bulutmuf/opencode-failover">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -791,7 +781,6 @@ incremental indexing with file-change detection, watch mode for live re-indexing
 configurable embeddings via Ollama (default) or OpenAI. Includes a CLI (index, query, status,
 clear) and an OpenCode plugin with a chunk retrieval tool + automatic chat.message file
 suggestions. All processing stays local by default — no data leaves the machine.
-
     <br><br>
     <a href="https://github.com/MrDoe/OpenCodeRAG">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -837,7 +826,6 @@ suggestions. All processing stays local by default — no data leaves the machin
   <summary><b>Rehydra</b> <img src="https://badgen.net/github/stars/rehydra-ai/rehydra-sdk" height="14"/> - <i>Prevent your coding agent from leaking secrets to LLM providers</i></summary>
   <blockquote>
     Intercepts the conversation between OpenCode and the LLM, replacing secrets from .env files and detected API keys, tokens, and credentials with placeholders before they leave your machine. Secrets are transparently restored before any tool executes locally. Supports pattern-based detection for Stripe, OpenAI, AWS, GitHub, Slack, and more.
-
     <br><br>
     <a href="https://github.com/rehydra-ai/rehydra-sdk">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -933,7 +921,6 @@ suggestions. All processing stays local by default — no data leaves the machin
 - 74+ template variables with i18n support (zh/en)
 - Global + project config merge, automatic DB preload for crash recovery
 - Built-in CLI test tool
-
     <br><br>
     <a href="https://gitee.com/ulthon/ul-opencode-event">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -1438,7 +1425,6 @@ suggestions. All processing stays local by default — no data leaves the machin
   <summary><b>jailoc</b> <img src="https://badgen.net/github/stars/seznam/jailoc" height="14"/> - <i>Sandboxed Docker environments for OpenCode agents</i></summary>
   <blockquote>
     CLI tool that wraps OpenCode agents in isolated Docker Compose environments with file isolation (bind-mounted workspaces only), network isolation (private subnets blocked by default with host allowlisting), and a per-workspace DinD sidecar. Zero config to start.
-
     <br><br>
     <a href="https://github.com/seznam/jailoc">🔗 <b>View Repository</b></a>
   </blockquote>
@@ -1910,7 +1896,6 @@ suggestions. All processing stays local by default — no data leaves the machin
   <summary><b>my-opencode-deepseek-config</b> <img src="https://badgen.net/github/stars/znlgis/my-opencode-deepseek-config" height="14"/> - <i>Optimal DeepSeek V4 dual-model config — 11 agents, 15 skills, 25 commands</i></summary>
   <blockquote>
     A pure-config, zero-dependency OpenCode configuration optimized for DeepSeek V4 dual-model (Pro + Flash). Includes an orchestrator with 17 intent-gate patterns, delegation decision table, and cost-aware routing; 11 specialized subagents (planner, deep-worker, oracle, reviewer, consultant, ui-builder, explore, librarian, light-orchestrator, generalist); 15 on-demand skills (code-review, spec-workflow, deepwork, reflect, and more); and 25 slash commands. Designed for maximum token efficiency with model-isolated routing, background dispatch, read-only isolation for analysis agents, and execution-only discipline for worker agents. Iterated across 14 versions, continuously incorporating best practices from 6 upstream reference projects.
-
     <br><br>
     <a href="https://github.com/znlgis/my-opencode-deepseek-config">🔗 <b>View Repository</b></a>
   </blockquote>
