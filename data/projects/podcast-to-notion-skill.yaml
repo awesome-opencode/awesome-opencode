@@ -1,0 +1,21 @@
+name: Podcast to Notion Skill
+repo: https://github.com/JinghaoZhao/podcast-to-notion-skill
+tagline: Local-first Apple Silicon podcast diarization & ASR skill (Senko CoreML + MLX Qwen3-ASR) with bilingual Notion sync.
+description: Local-first Apple Silicon Agent Skill and Python CLI that ingests podcasts (Xiaoyuzhou, Apple Podcasts, RSS, Spotify, YouTube, or local audio), runs on-device speaker diarization (Senko CoreML + MLX Sortformer fallback) and transcription (MLX Qwen3-ASR-1.7B-8bit, ~75x real-time, zero API keys), and syncs Podwise-style structured and EN-ZH bilingual notes to Notion via Notion MCP.
+scope:
+- global
+- project
+tags:
+- skill
+- podcast
+- mlx
+- transcription
+- notion
+- mcp
+- macos
+installation: |
+  Install via the open skills CLI:
+
+  ```bash
+  npx skills add JinghaoZhao/podcast-to-notion-skill -g -a opencode
+  ```
