@@ -1,0 +1,5 @@
+name: Toolport
+repo: https://github.com/btsouth/toolport
+tagline: Checks your coding agents for plaintext API keys, MCP drift, broken skills and startup context
+description: "Checks every coding agent on your machine (Claude Code, Codex, Cursor, OpenCode and more) for plaintext API keys, MCP servers that differ between agents, broken skills and startup context with one command, `npx @toolport/cli`. Also a local MCP gateway and desktop app. Supports OpenCode V1 and V2 config. Free and MIT."
+homepage: https://toolport.app
