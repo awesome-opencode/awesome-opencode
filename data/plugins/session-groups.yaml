@@ -1,0 +1,4 @@
+name: Session Groups
+repo: https://github.com/NivaldoSilveira/opencode-session-groups
+tagline: Organize OpenCode Desktop sessions into per-project groups with colors, descriptions and tags
+description: Organizer dialog and pinned side-panel tab for OpenCode Desktop to group sessions per project, with group colors and descriptions, tags, search and #tag filtering. English and Brazilian Portuguese UI. Installs from npm.
