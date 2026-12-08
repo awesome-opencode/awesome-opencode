@@ -1,0 +1,4 @@
+name: Mint Three.js Skills & MCP
+repo: https://github.com/mintdotgg/mint-threejs-skills
+tagline: MIT Three.js & WebGL 3D agent skills paired with 8,573+ free CC0 GLB models and Mint MCP.
+description: MIT-licensed SKILL.md pack for building interactive Three.js and WebGL 3D scenes, games, and configurators in OpenCode and other coding agents. Pairs with Mint's 8,573+ free CC0 1.0 GLB model library (https://mint.gg/free-3d-models) and hosted Streamable HTTP MCP server (https://mcp.mint.gg/mcp) for browsing assets and generating or revising PBR 3D models.
