@@ -1,0 +1,10 @@
+name: HyperFrames
+repo: https://github.com/heygen-com/hyperframes
+tagline: Open-source AI video editor where agents write HTML that renders to MP4, with skills you can install in OpenCode
+description: HyperFrames lets a coding agent create, edit and remake videos by writing HTML compositions with GSAP animation, then previewing and rendering them to MP4 locally. Its agent skills install as standalone skills for OpenCode (`npx skills add heygen-com/hyperframes`), and the free HyperFrames Studio app can install OpenCode and run it with free models. It is not an OpenCode plugin, so it does not depend on the OpenCode V1 or V2 plugin API. Apache 2.0.
+tags:
+  - video
+  - skills
+  - html-to-video
+  - opencode
+homepage: https://hyperframes.heygen.com/guides/skills
