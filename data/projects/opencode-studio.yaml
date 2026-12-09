@@ -1,0 +1,16 @@
+name: OpenCode Studio
+repo: https://github.com/tymas365-debug/opencode-studio
+tagline: Desktop client for OpenCode with streaming chat, voice and agent questions
+description: >-
+  A Windows desktop client for the local OpenCode service. It shows streaming chat
+  with tool calls and reasoning, renders agent questions as choice cards, keeps the
+  full session history with search, opens attached images full screen, reads answers
+  aloud through Gemini Live with a local Piper fallback, and adds a GitHub panel for
+  pull requests and checks. Built with Electron and React, MIT licensed, covered by
+  38 end-to-end tests.
+tags:
+  - desktop
+  - gui
+  - windows
+  - voice
+  - electron
