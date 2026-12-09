@@ -1,4 +1,4 @@
 name: Tivrin MCP Server
 repo: https://github.com/Tivrin/tivrin-mcp-server
-tagline: Zero-auth MCP server for 600,000+ direct-employer jobs & stated-pay benchmarks
-description: MIT-licensed Streamable HTTP MCP server (https://tivrin.com/mcp/public, Official MCP Registry io.github.Tivrin/tivrin-mcp-server) and CLI configurator connecting OpenCode (V1 and V2) to 600,000+ open roles across 33,000+ direct employer career sites and employer-stated salary benchmarks with zero API key setup.
+tagline: Zero-auth MCP server for 500,000+ direct-employer jobs & stated-pay benchmarks
+description: MIT-licensed Streamable HTTP MCP server (https://tivrin.com/mcp/public, Official MCP Registry io.github.Tivrin/tivrin-mcp-server) and CLI configurator connecting OpenCode (V1 and V2) to 500,000+ open roles across 34,000+ employers across 28 global markets and employer-stated salary benchmarks with zero API key setup.
