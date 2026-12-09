@@ -1,0 +1,31 @@
+name: Membase
+repo: https://github.com/membaseai/membase
+homepage: https://membase.com/blog/opencode-memory
+tagline: Long-term memory for OpenCode over MCP, shared with Claude Code, Cursor, Codex and ChatGPT
+description: >-
+  Membase gives OpenCode long-term memory that lasts across sessions, machines
+  and tools. Memories are stored once and shared over MCP with Claude Code,
+  Cursor, Codex, ChatGPT and your own agents, and every search result returns
+  its source. Runs hosted or locally. MIT-licensed Python and TypeScript SDKs,
+  REST API and CLI. Setup guide: https://membase.com/blog/opencode-memory.
+  Works with OpenCode V1 (1.17.0 or newer) and V2.
+min_version: "1.17.0"
+scope:
+  - global
+  - project
+tags:
+  - memory
+  - mcp
+  - persistence
+  - context
+installation: |
+  Add the Membase MCP server:
+
+  ```bash
+  opencode mcp add membase --url https://api.app.membase.com/mcp-http
+  ```
+
+  Then sign in with `opencode mcp auth membase` (or `/mcps` inside OpenCode)
+  and choose which memories OpenCode may use. To use an API key instead, create
+  one in the Membase web app under Connect > Developer keys and see
+  https://docs.membase.com/connect/clients/membase-mcp/.
