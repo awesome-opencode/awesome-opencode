@@ -1138,6 +1138,15 @@ suggestions. All processing stays local by default — no data leaves the machin
 </details>
 
 <details>
+  <summary><b>OLEG x402 MCP Server</b> <img src="https://badgen.net/github/stars/foredstudio/oleg-x402-tools" height="14"/> - <i>639 MCP tools &amp; 322 pay-per-call Base+Polygon USDC x402 APIs for security, DeFi, DevSecOps &amp; live data</i></summary>
+  <p>
+    Remote Streamable HTTP MCP server (<code>https://x402.fored.id/mcp</code>) exposing 639 tools and 322 pay-per-call x402 v2 endpoints on Base &amp; Polygon USDC ($0.001-$0.10/call, zero API keys, free <code>/api/sample/*</code> previews). Includes live Open-Meteo weather/marine/climate, DeFiLlama TVL/stablecoins, FX/crypto cross-rates, HN keyword news search, DNS/TLS/JWT/OpenAPI/EVM calldata/Solana security auditors, and x402 workflow routing.
+    <br/><br/>
+    <a href="https://github.com/foredstudio/oleg-x402-tools">🔗 <b>View Repository</b></a> · <a href="https://x402.fored.id/">🌐 <b>Live Catalog</b></a>
+  </p>
+</details>
+
+<details>
   <summary><b>AgentDeals</b> <img src="https://badgen.net/github/stars/robhunter/agentdeals" height="14"/> - <i>MCP server aggregating free tiers, credits, and referral codes across 1,500+ developer tools</i></summary>
   <blockquote>
     Remote MCP server that surfaces free tiers, credits, trials, and referral codes for developer infrastructure — Railway, Vercel, Fly, OpenAI, Anthropic, and 1,500+ other vendors. Exposes four tools (search_deals, plan_stack, compare_vendors, track_changes) so an agent can find the cheapest way to ship a given stack. Works with opencode via remote URL (https://agentdeals-production.up.railway.app/mcp). Also tracks pricing changes over time.
