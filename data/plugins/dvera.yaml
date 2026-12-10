@@ -1,0 +1,6 @@
+name: DVERA
+repo: https://github.com/SuresoftTechnologies/dvera-plugin
+tagline: Agent Skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests
+description: DVERA is a set of Agent Skills for C/C++ unit and integration testing with Suresoft CT in functional-safety projects. The Skills capture compiler and build settings, create and analyze the CT project, generate and run tests, read coverage, and re-run affected tests after code changes. For OpenCode V2 you install the Skills by copying the folders under skills/ into ~/.config/opencode/skills/. An optional MCP server exposes the same CT tools. MIT licensed; running tests requires a licensed CT installation.
+scope:
+  - global
