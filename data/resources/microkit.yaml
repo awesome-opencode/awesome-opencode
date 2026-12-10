@@ -1,0 +1,25 @@
+name: MicroKit
+repo: https://github.com/henriquegpb/microkit
+tagline: Agent Skill that finds missing interaction feedback in a React UI and fixes it with shadcn registry components
+description: >-
+  An Agent Skill, microinteraction-polish, for OpenCode. Ask it to polish a
+  screen and it audits the React interface for missing feedback (async buttons
+  with no pending or success state, deletes with no safeguard, tabs that jump,
+  numbers that snap), proposes a fix for each gap, installs the matching
+  component from the open source MicroKit shadcn registry with the shadcn CLI,
+  and wires it to the project's real actions. Installs into the project's
+  .agents/skills/ folder, which OpenCode reads for project skills.
+homepage: https://github.com/henriquegpb/microkit#use-with-your-coding-agent
+scope:
+  - project
+tags:
+  - agent-skill
+  - react
+  - shadcn
+  - ui
+installation: |
+  ```bash
+  npx skills add henriquegpb/microkit -a opencode
+  ```
+
+  Then ask something like "polish the interactions on the settings page".
