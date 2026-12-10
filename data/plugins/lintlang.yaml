@@ -1,0 +1,10 @@
+name: LintLang
+repo: https://github.com/hermes-labs-ai/lintlang
+homepage: https://lintlang.ai/integrations/opencode
+scope: [project]
+tagline: Flag issues in agent instruction files after supported OpenCode edits
+description: >-
+  The project-local OpenCode V2 plugin runs LintLang 0.9.0 and appends advisory
+  findings after a supported direct edit or new-file write. Tested with OpenCode
+  2.4.5. See the <a href="https://lintlang.ai/integrations/opencode">OpenCode
+  installation and verification guide</a>.
