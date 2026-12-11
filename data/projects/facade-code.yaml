@@ -1,0 +1,17 @@
+name: Facade Code
+repo: https://github.com/y5ez3g/facadecode
+tagline: Run OpenCode next to Claude Code, Codex and other CLIs in a VS Code agent panel, with agents messaging each other
+description: Facade Code runs OpenCode and eleven other coding CLIs as agents in their own terminals, from an agent panel in VS Code and its forks or with `facade start opencode`. Facade passes its MCP tools to OpenCode at launch, so an OpenCode agent can start, message and read other agents, take work from a lead agent or hand its output to a reviewer, on one machine or across machines linked over SSH. Tested with OpenCode V2 (2.1.4 and 2.2.4).
+homepage: https://facadecode.com/docs/supported-clis/
+tags:
+  - orchestration
+  - multi-agent
+  - vscode
+  - mcp
+  - worktree
+  - ssh
+installation: |
+  Install the Facade Extension from the
+  [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=facade.facadecode) or
+  [Open VSX](https://open-vsx.org/extension/facade/facadecode); it installs Facade Framework automatically.
+  Then start OpenCode from the Agent Panel, or run `facade start opencode`.
