@@ -1,0 +1,11 @@
+name: Suprsonic
+repo: https://github.com/founden-bot/suprsonic-skills
+homepage: https://suprsonic.ai/mcp?utm_source=awesome-opencode&utm_medium=directory
+tagline: Unified web search, scraping, Maps, email verification & enrichment MCP and skill
+description: One API key and hosted remote MCP server (https://suprsonic.ai/v1/mcp) plus portable Agent Skill giving OpenCode agents Google SERP/Maps search, clean Markdown web scraping, email finding/verification, and company enrichment. Starts with 25 free credits and $25 non-expiring prepaid balances (product-embedded use only, no raw access resale).
+tags:
+  - mcp
+  - web-search
+  - scraping
+  - enrichment
+  - agent-skill
