@@ -1,0 +1,14 @@
+name: Taskade MCP
+repo: https://github.com/taskade/mcp
+tagline: Official Taskade MCP server and agent plugin for projects, AI agents and automations
+description: The official Taskade MCP server and agent plugin. Taskade is a workspace for projects, AI agents and automations, and Taskade Genesis builds a running app from one prompt. OpenCode connects to the hosted server at https://www.taskade.com/mcp over streamable HTTP, with OAuth sign-in to a Taskade account and no API key. The hosted server works on every Taskade plan, Free included. A client that runs only local servers can use `npx -y @taskade/mcp-server` with a personal access token in `TASKADE_API_KEY`. The agent skills install with `npx skills add taskade/skills`. Works with OpenCode V1 and V2. MIT licensed.
+tags:
+  - mcp
+  - skills
+  - project-management
+  - productivity
+homepage: https://www.taskade.com/docs/mcp
+installation: |
+  Add to opencode.json:
+  { "mcp": { "taskade": { "type": "remote", "url": "https://www.taskade.com/mcp" } } }
+  Then run `opencode mcp auth taskade` and sign in to Taskade.
