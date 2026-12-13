@@ -1,0 +1,15 @@
+name: Muart API MCP
+repo: https://github.com/Stark-Will/muart-mcp
+tagline: Unified multimodal AI media API gateway and Remote Streamable HTTP MCP server for image, video, 3D, and audio generation
+description: Official Remote Streamable HTTP MCP server for Muart API (https://muart.ai/). Connect OpenCode directly to https://muart.ai/mcp to generate images, videos, 3D meshes, and audio across leading multimodal models through a single pay-as-you-go API key. MIT-licensed server manifest and setup instructions.
+tags:
+  - mcp
+  - multimodal
+  - image-generation
+  - video-generation
+  - 3d
+homepage: https://muart.ai/docs
+installation: |
+  Add to opencode.json:
+  { "mcp": { "muart": { "type": "remote", "url": "https://muart.ai/mcp" } } }
+  Authenticate with your Muart API key from https://muart.ai/.
