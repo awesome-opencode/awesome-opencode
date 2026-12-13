@@ -1,0 +1,19 @@
+name: ClawGuard
+repo: https://github.com/ApatheticMioz/clawguard
+tagline: Zero-dependency security scanner for agent configs, MCP servers, and skills - 26 rules, SARIF output.
+description: >
+  ClawGuard audits the AI agent infrastructure on disk: harness configs
+  (including OpenCode's opencode.json/c and ~/.config/opencode), MCP server
+  definitions, and SKILL.md skills. It flags plaintext credentials, unpinned or
+  typosquatted packages, curl-piped installs, permission wildcards, and risky
+  hooks against 26 rules mapped to the 2026 incident record. Runs as a CLI, an
+  MCP server (so your agent can audit itself), a GitHub Action, or Docker.
+  Works with OpenCode V1 and V2.
+scope:
+  - global
+  - project
+tags:
+  - security
+  - audit
+  - mcp
+  - ci
