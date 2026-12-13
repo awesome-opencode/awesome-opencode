@@ -1,0 +1,10 @@
+name: RuleForge MCP
+repo: https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp
+tagline: Local stdio MCP server and CI CLI that audits AGENTS.md, CLAUDE.md, .cursor/rules, and mcp.json for rule conflicts, token bloat, and secret leaks.
+description: Zero-telemetry MIT-licensed MCP server and zero-config CI linter that scans AGENTS.md, CLAUDE.md, .cursor/rules/*.mdc, and mcp.json across OpenCode, Claude Code, Cursor, and Windsurf projects to catch contradictory rules, broken frontmatter, missing security guardrails, and accidental secret exposure.
+tags:
+- mcp
+- linter
+- agents-md
+- security
+- cli
