@@ -1,0 +1,11 @@
+name: Tuist Sandboxes
+repo: https://github.com/tuist/tuist
+tagline: Run OpenCode's coding tools in Tuist sandboxes on Linux or on macOS with Xcode
+description: Keeps OpenCode's interface, conversations and model credentials on your machine while its tools read, edit and search files and run commands in a Tuist sandbox. Use Linux for most projects and macOS, with Xcode and simulators, to build and test Apple-platform apps from any machine. Supports OpenCode V1 and V2. The plugin is the @tuist/opencode-sandbox package in the opencode-sandbox directory.
+homepage: https://tuist.dev/en/docs/guides/features/sandboxes/opencode?utm_source=awesome-opencode&utm_medium=referral&utm_campaign=sandbox-integrations
+min_version: "1.18.29"
+tags:
+- sandbox
+- remote
+- macos
+- xcode
