@@ -1,0 +1,9 @@
+name: Business Agent Skills
+repo: https://github.com/incredible-one/business-agent-skills
+tagline: 50 MIT-licensed SKILL.md workflows for inbox, finance, sales, ops, HR, and founder tasks
+description: 50 standalone MIT-licensed SKILL.md workflows for running daily business work (inbox triage, supplier invoices, CRM research, proposals, CV shortlisting, board packs, and local Markdown workspaces). Built with real operational edge cases (credit notes, EU reverse-charge VAT, changed vendor IBAN warnings, DST timezones, GDPR PII redaction, and prompt-injection guards) and explicit human approval gates before external sends, payments, or deletions. Plain Markdown skills compatible with OpenCode, Claude Code, Codex, Cursor, and Incredible.
+tags:
+  - skills
+  - workflows
+  - business
+  - productivity
