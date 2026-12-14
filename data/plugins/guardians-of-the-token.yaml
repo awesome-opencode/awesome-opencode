@@ -1,0 +1,4 @@
+name: Guardians of the Token
+repo: https://github.com/tonylee2016/guardians_of_the_token
+tagline: Blocks huge reads and fetches before they flood context, and summarizes oversized tool output
+description: Local guard for OpenCode V2 (also Claude Code and Codex). Before a big read, webfetch or shell file dump, it shows the token and cost estimate and offers a bounded read instead. After a tool runs, output over the limit is replaced by a summary, with the full text saved to a file the agent can grep. Also adds MCP size tools. Install with `pip install guardians-of-the-token && guardians opencode-install`.
