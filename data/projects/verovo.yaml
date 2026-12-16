@@ -1,0 +1,4 @@
+name: Verovo
+repo: https://github.com/roy-tong/Verovo
+tagline: Local-first AI agent spend verifier and session cost auditor for OpenCode and coding agents
+description: Open-source CLI and browser report tool that audits local OpenCode (V1 and V2), Claude Code, Codex, and Cursor session traces offline. Breaks down token, cache-read/write, and tool-call costs per task, detects retry/cache-miss burn, and reconciles local usage against provider invoices without uploading source code.
