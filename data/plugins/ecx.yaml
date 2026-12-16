@@ -1,0 +1,4 @@
+name: ECX
+repo: https://github.com/saksham10arora-dotcom/everything-claude-codex
+tagline: Shared memory with Claude Code and Codex, injected before every message
+description: An OpenCode plugin that adds the newest Claude Code and Codex turns and any unread agent mail to the system prompt before every message, so a task started in another agent continues in OpenCode without re-explaining. Installed with install.py --with-opencode, which also links the ECX skills. Works with OpenCode V1.
