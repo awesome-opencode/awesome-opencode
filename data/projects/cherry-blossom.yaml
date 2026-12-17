@@ -1,0 +1,10 @@
+name: Cherry Blossom
+repo: https://github.com/cherryblossomhq/pcb-editor
+tagline: AI-native PCB design (EDA) desktop app that runs OpenCode in its AI panel to design circuit boards
+description: Open-source (AGPL-3.0) schematic and PCB editor for macOS, Windows and Linux. OpenCode (or Claude Code, Codex, Gemini CLI) runs in the app's AI panel on your own plan, with no Cherry Blossom account or API key, and gets Cherry Blossom's tools on the open project. It picks parts, wires the schematic, places and routes the board and runs the design checks while you watch every change. Opens KiCad, Altium and EAGLE designs. OpenCode setup is in the README.
+homepage: https://www.trycherryblossom.com
+tags:
+  - pcb
+  - eda
+  - hardware
+  - mcp
