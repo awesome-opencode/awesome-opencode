@@ -1,0 +1,4 @@
+name: Computer Use Mini
+repo: https://github.com/joenayer/computer-use-mini
+tagline: Single ~8 MB Rust MCP server for signed-in Chrome, desktop GUI, PTY shells, and filesystem control
+description: Computer Use Mini (mini-mcpd) gives OpenCode (V1 and V2 via Streamable HTTP MCP) full control over your real signed-in Chrome browser (MV3 extension + CDP fallback), background desktop GUI, persistent PTY shells, and local files with per-agent capability URLs, live human takeover for 2FA/CAPTCHAs, and audit.jsonl logging.
