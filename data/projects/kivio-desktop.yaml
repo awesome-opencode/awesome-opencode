@@ -1,0 +1,10 @@
+name: Kivio Desktop
+repo: https://github.com/kivio-app/kivio
+homepage: https://kivio-desktop.xyz
+tagline: Open-source desktop workspace for OpenCode and other local coding CLIs, with cross-agent handoffs.
+description: Native macOS and Windows desktop app built with Tauri 2 and Rust. It auto-detects locally installed OpenCode, Claude Code, Codex CLI, Gemini CLI and other coding CLIs, can import their existing sessions, and lets one agent hand work to another (for example asking a second CLI to review code), with sub-conversations grouped under the parent thread. Supports per-project and isolated Git worktree sessions, and each reply can produce changed-file cards linked to a file tree and line-level diff review. GPL-3.0.
+tags:
+  - gui
+  - desktop
+  - client
+  - multi-agent
