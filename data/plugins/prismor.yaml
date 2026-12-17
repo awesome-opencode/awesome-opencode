@@ -1,0 +1,7 @@
+name: Prismor
+repo: https://github.com/PrismorSec/prismor
+tagline: Checks each tool call against your policy before it runs and keeps secrets out of the model
+description: >-
+  Apache-2.0 runtime security for coding agents. For OpenCode it installs a plugin into .opencode/plugins/
+  that checks tool calls against a policy file, can block destructive commands and keeps a local audit trail.
+  An optional mirror mode screens calls even when plugins are not loaded. Tested on OpenCode 1.19.2 (V1).
