@@ -1,0 +1,11 @@
+name: Lusor
+repo: https://github.com/lusor-ai/lusor
+tagline: Give OpenCode your own iPhone or Android through the Lusor MCP server, and run agents in real phone apps.
+description: "Lusor's remote MCP server (https://mcp.lusor.ai/mcp) gives OpenCode 17 lusor_* tools after a Lusor sign-in. They read app pages as Markdown or JSON, run AI agent tasks, and tap, type and swipe on your own iPhone or Android or a Lusor Phone in the cloud. Add it with `opencode mcp add lusor --global --url https://mcp.lusor.ai/mcp`, then `opencode mcp auth lusor`. Works with OpenCode V1 and V2. Setup guide for OpenCode: https://docs.lusor.ai/connect/opencode"
+homepage: https://docs.lusor.ai/connect/opencode
+scope:
+- global
+- project
+tags:
+- mcp
+- mobile
