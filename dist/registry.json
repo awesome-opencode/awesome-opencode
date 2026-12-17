@@ -1823,6 +1823,19 @@
     "tags": []
   },
   {
+    "productId": "feega",
+    "type": "projects",
+    "displayName": "Feega",
+    "repoUrl": "https://github.com/andreabuttarelli/feega",
+    "tagline": "Visual editor for your running web app that writes every edit to your source as a diff.",
+    "description": "Select an element in the running app, edit it like in Figma, and the change is written to the source as a Tailwind class or a CSS rule. The opencode-feega plugin lets OpenCode start and stop the editor from a prompt, and an optional Feega MCP server gives the agent the editor's tools. Supports OpenCode V1 and V2. Apache-2.0.",
+    "scope": [
+      "global"
+    ],
+    "tags": [],
+    "homepageUrl": "https://www.feega.app"
+  },
+  {
     "productId": "foreman",
     "type": "projects",
     "displayName": "Foreman",

@@ -1327,6 +1327,15 @@ suggestions. All processing stays local by default — no data leaves the machin
 </details>
 
 <details>
+  <summary><b>Feega</b> <img src="https://badgen.net/github/stars/andreabuttarelli/feega" height="14"/> - <i>Visual editor for your running web app that writes every edit to your source as a diff.</i></summary>
+  <blockquote>
+    Select an element in the running app, edit it like in Figma, and the change is written to the source as a Tailwind class or a CSS rule. The opencode-feega plugin lets OpenCode start and stop the editor from a prompt, and an optional Feega MCP server gives the agent the editor's tools. Supports OpenCode V1 and V2. Apache-2.0.
+    <br><br>
+    <a href="https://github.com/andreabuttarelli/feega">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
   <summary><b>Foreman</b> <img src="https://badgen.net/github/stars/thruwire/foreman" height="14"/> - <i>Jev-powered agent supervisor for OpenCode workers</i></summary>
   <blockquote>
     Runs OpenCode workers through opencode run while TypeSafe AI's Jev independently assesses requirements, implementation completion, tests, progress, and human escalation. Foreman can continue, stop, retry, or launch independent verification workers. The OpenCode backend supports stop/retry interventions.
