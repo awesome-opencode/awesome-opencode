@@ -1,0 +1,42 @@
+name: cocoindex-code
+repo: https://github.com/cocoindex-io/cocoindex-code
+tagline: AST-based semantic code search for coding agents, as a CLI, an agent skill and a local MCP server
+description: Semantic code search over a local repository for coding agents. The ccc CLI chunks code by syntax with tree-sitter, embeds the chunks into sqlite-vec with a local model or a cloud model through LiteLLM, and re-indexes incrementally; it also finds similar code across a repository (ccc duplicates). OpenCode runs it as a local stdio MCP server (opencode mcp add, or an mcp entry in opencode.json that runs ccc mcp); the same server works with Claude Code, Codex, Cursor and other MCP clients, and an agent skill ships in the repository. Works with OpenCode V1 and V2 through the MCP configuration (an MCP server, not a plugin, so it does not depend on the plugin API). Python 3.11+, Apache-2.0, on PyPI as cocoindex-code.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - code-search
+  - semantic-search
+  - tree-sitter
+  - skills
+  - cli
+  - python
+installation: |
+  Install the CLI (Python 3.11+), then register it as a local MCP server:
+
+  ```bash
+  uv tool install --upgrade 'cocoindex-code[full]'   # or: pipx install 'cocoindex-code[full]'
+  opencode mcp add cocoindex-code -- ccc mcp         # add --global to use it in every project
+  ```
+
+  Or in opencode.json(c), global (~/.config/opencode/) or project. OpenCode V2 (servers under mcp.servers):
+  ```json
+  {
+    "mcp": {
+      "servers": {
+        "cocoindex-code": { "type": "local", "command": ["ccc", "mcp"] }
+      }
+    }
+  }
+  ```
+  OpenCode V1, as documented in the project README:
+  ```json
+  {
+    "mcp": {
+      "cocoindex-code": { "type": "local", "command": ["ccc", "mcp"] }
+    }
+  }
+  ```
+  Drop [full] to use a cloud embedding model through LiteLLM instead of local embeddings.
