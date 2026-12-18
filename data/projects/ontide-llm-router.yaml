@@ -1,0 +1,4 @@
+name: ontide-llm-router
+repo: https://github.com/ontide-dev/ontide-llm-router
+tagline: Zero-dependency local OpenAI/Anthropic failover router with circuit breaker
+description: Transparent local HTTP proxy (Node 20+ stdlib only, zero dependencies) that sits in front of multiple OpenAI- and Anthropic-compatible LLM providers for OpenCode V1 and V2. Relays SSE streams byte-for-byte, fails over before the first byte on 402/429/5xx or TTFB timeouts, and enforces per-provider circuit-breaker cooldowns honoring Retry-After.
