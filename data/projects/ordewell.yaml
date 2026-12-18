@@ -1,0 +1,23 @@
+name: Ordewell
+repo: https://github.com/ordewell/ordewell
+tagline: Turns one goal into an editable plan of tasks that OpenCode and other agents run in parallel git worktrees
+homepage: https://github.com/ordewell/ordewell/blob/main/docs/planners-and-runners.md#who-runs-tasks
+description: >-
+  Open-source (Apache-2.0) orchestrator for coding agents. A planner, which can itself
+  run on OpenCode, reads the repository and writes a plan of tasks with dependencies.
+  You edit the plan, then each task runs on the agent and model you pick, independent
+  tasks side by side, each on its own branch in its own git worktree. A task passes only
+  on evidence, and you review the diff and merge. Works with OpenCode V1 and V2, using
+  your own OpenCode login. Desktop app, terminal UI, VS Code extension and CLI.
+installation: |-
+  Install OpenCode and sign in with its own CLI, then install Ordewell and open your project.
+  `npx ordewell demo` plays a scripted run first, with no agent or sign-in.
+
+  ```bash
+  npm install -g ordewell
+  ordewell
+  ```
+tags:
+  - orchestration
+  - planning
+  - worktrees
