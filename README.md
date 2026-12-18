@@ -1472,6 +1472,15 @@ suggestions. All processing stays local by default — no data leaves the machin
 </details>
 
 <details>
+  <summary><b>LiteLLM</b> <img src="https://badgen.net/github/stars/BerriAI/litellm" height="14"/> - <i>Open-source (MIT) AI Gateway with a Rust core for OpenCode multi-provider routing, company SSO, and budgets</i></summary>
+  <blockquote>
+    Self-hosted AI Gateway unifying 140+ LLM providers for OpenCode with built-in company SSO, virtual keys, fallbacks, and spend tracking. Docs: <a href="https://docs.litellm.ai/blog/opencode-company-sso?utm_source=awesome-list&utm_medium=curated-list&utm_campaign=bucket4-awesome-lists">OpenCode + LiteLLM SSO</a>.
+    <br><br>
+    <a href="https://github.com/BerriAI/litellm">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
   <summary><b>LoopTroop</b> <img src="https://badgen.net/github/stars/looptroop-ai/LoopTroop" height="14"/> - <i>Local GUI orchestrator for autonomous AI coding using multi-model planning councils and isolated worktrees</i></summary>
   <blockquote>
     Local-first, open-source GUI orchestrator that runs long-running AI coding tickets end-to-end. An LLM Council plans the work, tasks are decomposed into atomic units (Beads) executed in isolated git worktrees, and a Ralph Loop recovers from errors with a fresh context. Built on OpenCode.
