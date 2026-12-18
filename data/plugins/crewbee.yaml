@@ -1,0 +1,24 @@
+name: CrewBee
+repo: https://github.com/CrewBeeLab/CrewBee
+tagline: Agent Team definition and multi-context parallel task execution system
+description: >-
+  Defines, manages, and reuses multi-agent collaboration topologies as 4-file Team
+  assets (shipping a built-in 8-role Coding Team with partial overrides). Runs isolated
+  agent contexts in parallel across exploration, research, build, and multi-angle review
+  constraints to trade tokens for higher project quality. Supports OpenCode V1 and V2.
+scope:
+  - global
+  - project
+tags:
+  - agents
+  - multi-agent
+  - workflow
+  - code-review
+min_version: "1.18.29"
+homepage: https://www.crewbee.art
+installation: |
+  Install and configure for OpenCode:
+
+  ```sh
+  npx crewbee@latest setup --with-opencode
+  ```
