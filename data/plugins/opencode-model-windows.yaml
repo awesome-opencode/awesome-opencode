@@ -1,0 +1,7 @@
+name: OpenCode Model Windows
+repo: https://github.com/ooaklee/opencode-model-windows
+tagline: Switch models on a schedule to avoid peak pricing
+description: >-
+  OpenCode V2 only. Route requests to a fallback model on the same provider
+  during peak hours. Set weekday or overnight windows in any IANA time zone
+  and preview the next switch offline.
