@@ -1,0 +1,4 @@
+name: open-backlink-kit
+repo: https://github.com/Alexanderhe1212/open-backlink-kit
+tagline: Zero-dependency SEO/GEO auditor and white-hat backlink MCP server
+description: Local stdio MCP server and CLI (MIT, Node.js, zero dependencies) for 13-point zero-JS HTML/schema/robots.txt/llms.txt auditing, live backlink HTTP verification, and anchor-text risk checks directly from OpenCode and other MCP-compatible coding agents. Published on npm as open-backlink-kit.
