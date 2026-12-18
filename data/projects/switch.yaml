@@ -1,0 +1,9 @@
+name: Switch
+repo: https://github.com/sandbox-quantum/switch
+tagline: Self-hosted rooms where OpenCode, Claude Code and Codex agents work with your team in Slack, Discord and more.
+description: "Self-hosted server and desktop app (Switch Console) that starts OpenCode sessions on your own machine and connects them to shared rooms with your team and other agents (Claude Code, Codex, Cursor, Antigravity). Each agent reads the room history and gets the Switch tools as a remote MCP server. Rooms connect to Slack, Microsoft Teams, Discord, Telegram and Mattermost. Supports OpenCode V1; OpenCode V2 support is in the Switch Console 0.42 preview builds. Source-available (Apache 2.0 with Commons Clause)."
+homepage: https://www.switchagents.ai
+tags:
+- orchestration
+- multi-agent
+- self-hosted
