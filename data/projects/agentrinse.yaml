@@ -1,0 +1,4 @@
+name: AgentRinse
+repo: https://github.com/vincentkoc/agentrinse
+tagline: Find old OpenCode logs and preview a cleanup
+description: Audits OpenCode snapshots and dated CLI logs. You can preview which old logs to remove and keep the newest ten.
