@@ -1,0 +1,4 @@
+name: Spaces
+repo: https://github.com/spacesOS-com/spaces-mcp
+tagline: Hosted remote MCP server connecting OpenCode to WhatsApp, Instagram, LinkedIn, and Messenger
+description: Hosted remote MCP server (https://api.spacesos.com/mcp) and REST API that connects OpenCode and other MCP clients to WhatsApp, Instagram, LinkedIn, and Messenger with OAuth 2.1 authentication. Free plan for one account, no card, then $19 per connected account a month. LinkedIn requires the paid plan.
