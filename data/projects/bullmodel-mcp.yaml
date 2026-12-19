@@ -1,0 +1,26 @@
+name: BullModel MCP
+repo: https://github.com/BullModel/bullmodel-mcp
+homepage: https://www.bullmodel.com/?utm_source=awesome&utm_medium=opencode
+tagline: Zero-key MCP server for live LLM pricing (240+ models), throughput benchmarks, and OpenCode provider setup
+description: Read-only stdio MCP server for comparing real-time input, output, and prefix-cache pricing plus measured throughput (tok/s) across 240+ LLMs, estimating $1 token budgets, and generating provider configs compatible with OpenCode V1 and V2. Zero dependencies and zero telemetry.
+scope:
+  - global
+tags:
+  - mcp
+  - opencode
+  - llm-pricing
+  - ai-gateway
+  - models
+installation: |
+  Register via npm (`npx -y bullmodel-mcp`) in your OpenCode config (`opencode.json`):
+
+  ```json
+  {
+    "mcp": {
+      "bullmodel": {
+        "type": "local",
+        "command": ["npx", "-y", "bullmodel-mcp"]
+      }
+    }
+  }
+  ```
