@@ -1,0 +1,5 @@
+name: reevesagents
+repo: https://github.com/EschatiaLabs/reevesagents
+homepage: https://reevesagents.com
+tagline: Runs OpenCode beside Claude Code, Codex and other coding CLIs in tmux and lets one agent steer the rest over MCP
+description: Starts OpenCode, Claude Code, Codex, Kimi and other coding CLIs side by side, each in its own tmux window and on its own login, from a TUI, a local web UI or the CLI. `reevesagents attach opencode` adds its MCP server to OpenCode, so an OpenCode session can spawn, read and steer the other agents. It stores no API keys and adds no proxy. Supports OpenCode 1.x (tested with 1.19). Apache-2.0.
