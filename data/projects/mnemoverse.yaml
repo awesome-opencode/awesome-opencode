@@ -1,0 +1,11 @@
+name: Mnemoverse Memory
+repo: https://github.com/mnemoverse/mcp-memory-server
+tagline: Save project decisions in OpenCode and recall them in later sessions or other MCP clients.
+description: OpenCode V2 connects to this hosted memory service over remote MCP. Save a project brief, recall decisions across sessions, or share context with invited collaborators in a room. Requires a Mnemoverse account and browser sign-in.
+homepage: https://mnemoverse.com/docs/api/install-by-host#opencode
+scope: [global]
+tags: [memory, mcp]
+installation: |
+  Run `opencode mcp add mnemoverse --global --url https://mcp.mnemoverse.com/mcp`.
+  In your global configuration, set `mcp.servers.mnemoverse.oauth.scope` to `memory:read memory:write offline_access`.
+  Open `/mcps` in OpenCode, choose `mnemoverse` and sign in. Check the connection with `opencode mcp list`.
