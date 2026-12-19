@@ -1,0 +1,11 @@
+name: LiteLLM
+repo: https://github.com/BerriAI/litellm
+tagline: Open-source (MIT) AI Gateway with a Rust core for OpenCode multi-provider routing, company SSO, and budgets
+description: Self-hosted AI Gateway unifying 140+ LLM providers for OpenCode with built-in company SSO, virtual keys, fallbacks, spend tracking, and an MCP Gateway.
+homepage: https://docs.litellm.ai/blog/opencode-company-sso?utm_source=awesome-list&utm_medium=curated-list&utm_campaign=bucket4-awesome-lists
+tags:
+  - gateway
+  - routing
+  - provider
+  - sso
+  - observability
