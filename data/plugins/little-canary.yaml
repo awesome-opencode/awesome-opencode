@@ -4,7 +4,7 @@ homepage: https://littlecanary.ai/docs#opencode-v2-preview
 scope: [project]
 tagline: Advisory prompt screening and direct tool-result withholding for OpenCode 2
 description: >-
-  Project-local draft source preview at 773ac90, tested with OpenCode 2.6.1 on macOS ARM64.
+  Project-local source adapter from Little Canary 0.6.0 for OpenCode 2.6.1.
   The adapter logs prompt advisories and can withhold supported text from
   completed direct tool results when the local Little Canary service returns
   a rejection. See the
