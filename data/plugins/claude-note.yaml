@@ -1,0 +1,24 @@
+name: Claude Note
+repo: https://github.com/crimeacs/claude-note
+tagline: Local Markdown memory that recalls relevant notes before each prompt and on command failures
+description: >-
+  Local-first plain-Markdown memory loop for OpenCode V1, Claude Code, Codex, and Google Antigravity.
+  A global OpenCode plugin captures sessions as Markdown, injects relevant notes before each prompt
+  via local QMD hybrid search (BM25 + local embeddings + reranker), and looks up known fixes when
+  shell commands fail. Notes stay on disk as ordinary Markdown files with fail-closed egress controls.
+scope:
+  - global
+tags:
+  - memory
+  - context
+  - markdown
+  - obsidian
+  - hooks
+  - local-first
+installation: |
+  Install `claude-note` and QMD, then install the OpenCode V1 global plugin:
+
+  ```sh
+  uv tool install https://github.com/crimeacs/claude-note.git
+  claude-note install-opencode
+  ```
