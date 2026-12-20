@@ -1,20 +1,22 @@
 name: CodeNomad
 repo: https://github.com/NeuralNomadsAI/CodeNomad
-tagline: Open-source desktop and mobile client for OpenCode V2, with multi-agent Missions and Remote Control
-description: A desktop (Windows, macOS, Linux) and mobile client built on the shared OpenCode service, so conversations stay available to the terminal and other clients. Missions coordinate native sessions and subagents toward an objective, including a blind, scored comparison of two models. Remote Control pairs a phone or another desktop over OpenTunnel without opening an inbound port, and agent questions and permissions stay answerable from any device. Native plugins add full-history search and timeline navigation, agents can operate browser previews to check their work, and a Files/Git panel, panel extensions and signed auto-updates complete the workspace.
-homepage: https://neuralnomadsai.github.io/CodeNomad/
-min_version: "2.1.2"
+tagline: Native Rust desktop, web, and mobile client for OpenCode V2 with multi-agent Missions and paired HTTPS Remote Control
+description: A native Rust and Rune client for desktop (Windows, macOS, Linux), WebAssembly, Android, and iOS backed by the standalone codenomad-rs server on the shared OpenCode V2 daemon, so conversations stay accessible from the terminal and other clients. Missions coordinate native sessions and subagents toward an objective, including blind scored comparisons of two models. Remote Control pairs a phone or another desktop over HTTPS without opening inbound ports, keeping agent questions and permissions answerable from any device. Includes full-history search, timeline navigation, agent-driven browser previews, a Files/Git panel, panel extensions, 10 interface languages, and signed desktop auto-updates.
+homepage: https://codenomad.neuralnomadsai.org/
+min_version: "2.4.2"
 tags:
   - desktop
   - mobile
+  - web
+  - rust
   - gui
   - remote-control
   - multi-agent
 installation: |
-  Download the desktop build for your platform from the
+  Download a native desktop, Android, iOS, or standalone server build from the
   [latest release](https://github.com/NeuralNomadsAI/CodeNomad/releases/latest),
-  or run it as a server and open it in a browser:
+  or start the standalone Rust server with paired HTTPS remote access:
 
   ```bash
-  npx @neuralnomads/codenomad --password "your-password" --launch
+  codenomad-rs serve --remote-control
   ```
