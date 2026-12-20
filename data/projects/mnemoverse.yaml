@@ -6,6 +6,8 @@ homepage: https://mnemoverse.com/docs/api/install-by-host#opencode
 scope: [global]
 tags: [memory, mcp]
 installation: |
-  Run `opencode mcp add mnemoverse --global --url https://mcp.mnemoverse.com/mcp`.
+  Check `mcp.servers.mnemoverse` in your global config first. Running `add` again replaces that entry.
+  If it already points to the hosted URL below, skip the command and keep your existing settings. If the name is in use for another server, stop and choose a different name throughout.
+  For a new entry only, run `opencode mcp add mnemoverse --global --url https://mcp.mnemoverse.com/mcp`.
   In your global configuration, set `mcp.servers.mnemoverse.oauth.scope` to `memory:read memory:write offline_access`.
   Open `/mcps` in OpenCode, choose `mnemoverse` and sign in. Check the connection with `opencode mcp list`.
