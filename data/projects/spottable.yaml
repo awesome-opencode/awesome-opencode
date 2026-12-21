@@ -1,0 +1,5 @@
+name: Spottable MCP
+repo: https://github.com/dannolan/spottable-mcp
+homepage: https://spottableapp.com/mcp/
+tagline: Managed read-only Facebook Marketplace MCP server over remote Streamable HTTP and OAuth 2.1.
+description: Connect OpenCode to live Facebook Marketplace search, listing details, full photo inspection, and local price-comp analyses without Facebook logins or Chrome cookies. Exposes five read-only tools over Streamable HTTP at https://api.spottableapp.com/v1/mcp with OAuth 2.1 authentication.
