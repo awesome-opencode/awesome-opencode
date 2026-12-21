@@ -1,0 +1,5 @@
+name: WildCrane
+repo: https://github.com/wildcrane-ai/wildcrane
+tagline: Build your Personal AI Studio like a Skill, in ~50 lines of STUDIO.md
+description: OpenCode V2 plugin for WildCrane. Write ~50 lines of STUDIO.md to build a Personal AI Studio—review real outputs, refine in chat, and run OpenCode across desktop and phone, with no app code to build or deploy (https://wildcrane.ai/). Install via `npx --yes wildcrane-opencode@latest install`.
+min_version: "2.2.7"
