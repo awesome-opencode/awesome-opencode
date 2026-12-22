@@ -1,0 +1,22 @@
+name: OpenCode APK for Android (Unofficial)
+repo: https://github.com/Zar-Manah/opencode-android-apk
+tagline: Unofficial standalone Android APK running OpenCode (Rune) WASM UI & local v2.5.1 engine without root
+description: Standalone arm64-v8a Android port for OpenCode V2 combining the compiled OpenCode (Rune) Rust/WASM web frontend with the native v2.5.1 musl server executed directly without PRoot, native Android voice dictation, persistent cognitive memory, and pre-bundled OpenJDK 21, Gradle, and Android SDK for on-device APK compilation (no root required).
+min_version: "2.5.1"
+tags:
+  - android
+  - mobile
+  - rune
+  - wasm
+  - apk
+  - no-root
+homepage: https://github.com/Zar-Manah/opencode-android-apk/releases/latest
+installation: |
+  Download `opencode.apk` from the [latest release](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) (Android 7.0+, `arm64-v8a`, no root required) or build from source:
+
+  ```bash
+  git clone https://github.com/Zar-Manah/opencode-android-apk.git
+  cd opencode-android-apk
+  ./scripts/fetch-assets.sh
+  ./scripts/build.sh
+  ```
