@@ -1,0 +1,54 @@
+name: OpenCode FC Additionals
+repo: https://github.com/Plangto/opencode_fc_additionals
+tagline: Dynamic provider & model discovery plus Providers+ TUI/GUI for OpenCode V1 and V2
+description: >-
+  Dynamic model discovery for OpenAI-compatible and Anthropic-style providers in
+  OpenCode, enriched with models.dev metadata. Providers+ manages providers,
+  named accounts, per-model limits, refresh and optional auto-refresh in the TUI
+  and V2 Desktop GUI, and per-session auto-compact is available above the chat
+  composer. Use @plangto/opencode_fc_additionals (2.x) with OpenCode V1 >=1.14,
+  or @plangto/opencode_fc_additionals_v2 (1.7.x) with OpenCode V2 2.6.x; install
+  exactly one package for your OpenCode version.
+scope:
+  - global
+  - project
+tags:
+  - providers
+  - models
+  - discovery
+  - models-dev
+  - gui
+  - tui
+  - auto-compact
+min_version: "1.14.0"
+homepage: https://github.com/Plangto/opencode_fc_additionals#readme
+installation: |
+  ## OpenCode V2 (2.6.x)
+
+  ```bash
+  opencode plugin add @plangto/opencode_fc_additionals_v2
+  ```
+
+  Or add to `plugins` in `opencode.json(c)`:
+
+  ```json
+  {
+    "plugins": ["@plangto/opencode_fc_additionals_v2"]
+  }
+  ```
+
+  ## OpenCode V1 (>=1.14)
+
+  ```bash
+  opencode plugin add @plangto/opencode_fc_additionals
+  ```
+
+  Or add to `plugin` in `opencode.json(c)`:
+
+  ```json
+  {
+    "plugin": ["@plangto/opencode_fc_additionals"]
+  }
+  ```
+
+  Install exactly one package matching your OpenCode version.
