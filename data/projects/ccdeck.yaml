@@ -1,0 +1,28 @@
+name: ccdeck
+repo: https://github.com/BarganConstantin/ccdeck
+tagline: Local dashboard for OpenCode V1 and V2 session activity
+description: >-
+  Monitors OpenCode V1 and V2 sessions alongside Claude Code and Codex CLI
+  using a bundled OpenCode plugin that forwards session and tool events to
+  the ccdeck dashboard. Available as a desktop app or a local web dashboard.
+tags:
+  - monitoring
+  - dashboard
+  - desktop
+installation: |
+  With OpenCode installed, start ccdeck (Node.js 18 or newer):
+
+  ```bash
+  npx ccdeck
+  ```
+
+  ccdeck detects OpenCode and installs its managed `ccdeck.js` plugin in
+  `~/.config/opencode/plugins/` (or `$XDG_CONFIG_HOME/opencode/plugins/`).
+  Start OpenCode after ccdeck so its runtime loads the plugin. If the runtime
+  is already running, restart it when your current work is finished.
+  New session and tool events appear on the ccdeck board.
+
+  To disable the integration, start ccdeck with
+  `AGENTS_DECK_NO_OPENCODE=1` in its environment. This removes the managed
+  plugin. See the [configuration options](https://github.com/BarganConstantin/ccdeck#options)
+  and the [released V1/V2 plugin implementation](https://github.com/BarganConstantin/ccdeck/blob/v4.24.49/src/server/opencode-plugin-body.mjs).
