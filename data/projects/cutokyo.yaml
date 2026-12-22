@@ -1,0 +1,5 @@
+name: Cutokyo
+repo: https://github.com/lucasbabur/cutokyo
+tagline: Search, resume and analyze your local OpenCode sessions from a desktop app, a CLI or a read-only MCP server
+min_version: "1.18.28"
+description: Cutokyo indexes local OpenCode sessions (through an OpenCode plugin and the local app server) into a local SQLite database. You can search every past session, resume one in its original folder, and see token usage and failed tool calls. A read-only MCP server lets agents search the same history. It also covers Claude Code, Codex and Antigravity. OpenCode V1 only (tested with 1.18.28). Linux, macOS and Windows; Apache-2.0; nothing leaves the machine.
