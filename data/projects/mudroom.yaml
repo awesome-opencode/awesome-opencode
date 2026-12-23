@@ -1,4 +1,4 @@
 name: Mudroom
 repo: https://github.com/Kernel-Hunter/mudroom
-tagline: Run opencode in a local VM on a clone of your project, then review its changes before applying them
-description: A Mac app, with a CLI for Linux and Windows, that runs opencode and other coding agents in a local VM on a clone of your project. You review the changes like a pull request and choose what goes back into your files. MIT licensed.
+tagline: Run opencode in a sandbox on a clone of your project, then review its changes before applying them
+description: Runs opencode and other coding agents on a clone of your project, in a local VM on Apple silicon Macs (app and CLI) or in Docker or Podman containers on Linux, Windows and Intel Macs (CLI). You review the changes like a pull request and choose what goes back into your files. The agent image installs the opencode-ai npm package (OpenCode 1.x at the time of writing). MIT licensed.
