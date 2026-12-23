@@ -1,0 +1,37 @@
+name: pr-sidebar
+repo: https://github.com/karczews/opencode-pr-sidebar
+tagline: Current-branch GitHub PR card in the OpenCode TUI sidebar
+description: |
+  OpenCode V2-only TUI sidebar plugin that shows the open or draft GitHub pull
+  request for your working directory's current branch: lifecycle, review state,
+  checks, merge readiness, diff stats, and activity at a glance.
+
+  Read-only and makes no model calls: it uses your authenticated GitHub CLI,
+  previews unresolved and all review comments, and lets you open the PR or copy
+  its URL. Merged or closed pull requests are never shown as historical activity.
+scope:
+  - global
+tags:
+  - github
+  - pull-request
+  - sidebar
+  - tui
+  - code-review
+  - checks
+min_version: "2.2.6"
+homepage: https://www.npmjs.com/package/opencode2-pr-sidebar
+installation: |
+  ### From npm (recommended)
+  ```sh
+  opencode plugin add opencode2-pr-sidebar
+  ```
+
+  ### From GitHub
+  ```sh
+  opencode plugin add github:karczews/opencode-pr-sidebar
+  ```
+
+  Requires OpenCode v2 with TUI plugin support (`>= 2.2.6`), plus `git` and an
+  authenticated `gh` CLI (`gh auth login`) on the TUI process's `PATH`.
+
+  Restart OpenCode. The Plugins dialog shows `pr-sidebar` once it loads.
