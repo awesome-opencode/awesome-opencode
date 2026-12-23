@@ -1,0 +1,5 @@
+name: IM.codes
+repo: https://github.com/im4codes/imcodes
+homepage: https://im.codes
+tagline: Self-hosted multi-device IM & cross-server orchestration hub for OpenCode and 18+ coding agents.
+description: Self-hosted multi-device workspace (Web, Desktop, iOS/Android with Live Activity, and Apple Watch) that runs OpenCode via both the native CLI process driver (opencode) and the event-driven SDK transport provider (opencode-sdk) alongside Claude Code, Codex, and Gemini. Supports direct cross-server agent-to-agent messaging, isolated git-worktree cross-vendor Executor/Auditor supervision, compaction-proof 3-tier identities, and NAT-free Rust edge nodes for 4K remote desktop and hardware KVM. BSL-1.1.
