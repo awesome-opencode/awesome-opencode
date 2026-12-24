@@ -1,0 +1,22 @@
+name: Paradev
+repo: https://github.com/ParadevAI/Paradev
+tagline: Open-source desktop and mobile app for running many OpenCode sessions in parallel Git worktrees
+description: A desktop app (macOS, Linux) that runs OpenCode sessions side by side, each in its own Git worktree and branch, so sessions do not overwrite each other. Each session opens as a terminal or as a chat view that shows messages, tool calls and file edits and uses the OpenCode login, settings and MCP servers you already have. Review the diff and open the pull request in the same window, start sessions on a schedule, and check on or answer them from the iPhone, iPad and Android apps. Works with OpenCode 1.15.5 or newer.
+homepage: https://paradev.com
+min_version: "1.15.5"
+tags:
+  - desktop
+  - mobile
+  - gui
+  - git-worktree
+  - multi-agent
+installation: |
+  Download the desktop app from [paradev.com/download](https://paradev.com/download),
+  or install it with Homebrew:
+
+  ```bash
+  brew install --cask paradev
+  ```
+
+  Pick OpenCode when you create a workspace. Supported versions are in the
+  [chat docs](https://docs.paradev.com/chat).
