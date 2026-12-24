@@ -1,0 +1,1753 @@
+[
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "internet-court",
+    "repo_url": "https://github.com/internet-court/internet-court-skill",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Pinned root SKILL.md actual frontmatter and README establish file-based skill pack. Only generic Markdown skill discovery is assessed on either major; no OpenCode-specific plugin, protocol, transaction, escrow or dispute workflow verification. Reclassify as skill/resource, not native plugin. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/SKILL.md",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Pinned root SKILL.md actual frontmatter and README establish file-based skill pack. Only generic Markdown skill discovery is assessed on either major; no OpenCode-specific plugin, protocol, transaction, escrow or dispute workflow verification. Reclassify as skill/resource, not native plugin."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/README.md",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/internet-court/internet-court-skill/tree/7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version not applicable is not confirmed released package."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Pinned root SKILL.md actual frontmatter and README establish file-based skill pack. Only generic Markdown skill discovery is assessed on either major; no OpenCode-specific plugin, protocol, transaction, escrow or dispute workflow verification. Reclassify as skill/resource, not native plugin. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/SKILL.md",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Pinned root SKILL.md actual frontmatter and README establish file-based skill pack. Only generic Markdown skill discovery is assessed on either major; no OpenCode-specific plugin, protocol, transaction, escrow or dispute workflow verification. Reclassify as skill/resource, not native plugin."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/README.md",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/internet-court/internet-court-skill/tree/7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version not applicable is not confirmed released package."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. High-risk commerce and wallet/authorization/transaction surfaces require enhanced review and explicit applicable authorization; no financial transaction or account action. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/internet-court/internet-court-skill",
+          "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1271239690; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/README.md",
+          "revision": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "kibi-opencode",
+    "repo_url": "https://github.com/Looted/kibi",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Nested 3.7.1 package at pinned source: one definition factory emits V1 server and V2 setup, with explicit domain transforms. Maintainer reports benchmark on OpenCode 2.4.4 and a different Kibi release; not proof of this artifact. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/packages/opencode/src/index.ts",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 3.7.1 package at pinned source: one definition factory emits V1 server and V2 setup, with explicit domain transforms. Maintainer reports benchmark on OpenCode 2.4.4 and a different Kibi release; not proof of this artifact."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/README.md",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Looted/kibi/tree/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 3.7.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/packages/opencode/package.json",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2 2.4+ native SDK path documented in source; exact host floor unverified",
+        "reason": "Nested 3.7.1 package at pinned source: one definition factory emits V1 server and V2 setup, with explicit domain transforms. Maintainer reports benchmark on OpenCode 2.4.4 and a different Kibi release; not proof of this artifact. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/packages/opencode/src/opencode-v2.ts",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 3.7.1 package at pinned source: one definition factory emits V1 server and V2 setup, with explicit domain transforms. Maintainer reports benchmark on OpenCode 2.4.4 and a different Kibi release; not proof of this artifact."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/README.md",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Looted/kibi/tree/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 3.7.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/packages/opencode/package.json",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/packages/opencode/src/index.ts",
+            "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Root constructs dual definition."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Knowledge and state writes, firm-edit/commit guards, test execution and tool permissions warrant enhanced review; benchmark not independently reproduced. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Looted/kibi",
+          "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1160899855; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/Looted/kibi/blob/3078a0bf0385ae9bb09641f76d8c74a1dd854eb5/README.md",
+          "revision": "3078a0bf0385ae9bb09641f76d8c74a1dd854eb5",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "lemma",
+    "repo_url": "https://github.com/xenitV1/lemma",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.21.1 actual MCP stdio server; generic MCP registration contract applies to both OpenCode generations. Only MCP integration surface assessed, not per-session automatic injection, memory evolution, or client-specific feature parity. Reclassify as MCP resource. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/src/server/index.ts",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.21.1 actual MCP stdio server; generic MCP registration contract applies to both OpenCode generations. Only MCP integration surface assessed, not per-session automatic injection, memory evolution, or client-specific feature parity. Reclassify as MCP resource."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/README.md",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/xenitV1/lemma/tree/v0.21.1",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.21.1 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/package.json",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.21.1 actual MCP stdio server; generic MCP registration contract applies to both OpenCode generations. Only MCP integration surface assessed, not per-session automatic injection, memory evolution, or client-specific feature parity. Reclassify as MCP resource. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/src/server/index.ts",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.21.1 actual MCP stdio server; generic MCP registration contract applies to both OpenCode generations. Only MCP integration surface assessed, not per-session automatic injection, memory evolution, or client-specific feature parity. Reclassify as MCP resource."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/README.md",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/xenitV1/lemma/tree/v0.21.1",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.21.1 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/package.json",
+            "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Persistent cross-session storage, project-file migration cleanup and destructive restore warrant enhanced privacy, retention and explicit write-approval review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/xenitV1/lemma",
+          "revision": "441166f4eff7d8d5b30ea419862595bd451d70e1",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1171549145; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/xenitV1/lemma/blob/87ce17a7b75d8507288888b85cb9745107e4d8c6/README.md",
+          "revision": "87ce17a7b75d8507288888b85cb9745107e4d8c6",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "llm-proxy",
+    "repo_url": "https://github.com/KochC/opencode-llm-proxy",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 1.14.1 exports actual V1 server and V2 setup and separate V2 backend. Provider gateway and TUI are separate surfaces; exact minimums not inferred solely from peers. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/index.js",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.14.1 exports actual V1 server and V2 setup and separate V2 backend. Provider gateway and TUI are separate surfaces; exact minimums not inferred solely from peers."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/README.md",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/KochC/opencode-llm-proxy/tree/v1.14.1",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.14.1 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/package.json",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 1.14.1 exports actual V1 server and V2 setup and separate V2 backend. Provider gateway and TUI are separate surfaces; exact minimums not inferred solely from peers. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/index.js",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.14.1 exports actual V1 server and V2 setup and separate V2 backend. Provider gateway and TUI are separate surfaces; exact minimums not inferred solely from peers."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/README.md",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/KochC/opencode-llm-proxy/tree/v1.14.1",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.14.1 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/package.json",
+            "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Sensitive authenticated provider gateway, proxy bind/access, remote model routing, request content and costs require enhanced review. No account use or bypass endorsement. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/KochC/opencode-llm-proxy",
+          "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1192063132; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/KochC/opencode-llm-proxy/blob/62fe5ef035e0175cab3acb66f4aaa4630ac389e8/README.md",
+          "revision": "62fe5ef035e0175cab3acb66f4aaa4630ac389e8",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "magic-context",
+    "repo_url": "https://github.com/cortexkit/opencode-magic-context",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.49.164 source dual server/setup and separate V2 server build; V2 setup guard distinguishes host generations, README describes different prompt surfaces. Repository redirected to magic-context; nested package source distinct from artifact. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/packages/plugin/src/index.ts",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.49.164 source dual server/setup and separate V2 server build; V2 setup guard distinguishes host generations, README describes different prompt surfaces. Repository redirected to magic-context; nested package source distinct from artifact."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/README.md",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/cortexkit/magic-context/tree/v0.49.164",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.49.164 to exact commit; default tip: ahead. A source tag is not proof of published distribution. Repo lookup confirmed redirect from original listing to canonical repository ID 1192646696."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/packages/plugin/package.json",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.49.164 source dual server/setup and separate V2 server build; V2 setup guard distinguishes host generations, README describes different prompt surfaces. Repository redirected to magic-context; nested package source distinct from artifact. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/packages/plugin/src/v2/server.ts",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.49.164 source dual server/setup and separate V2 server build; V2 setup guard distinguishes host generations, README describes different prompt surfaces. Repository redirected to magic-context; nested package source distinct from artifact."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/README.md",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/cortexkit/magic-context/tree/v0.49.164",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.49.164 to exact commit; default tip: ahead. A source tag is not proof of published distribution. Repo lookup confirmed redirect from original listing to canonical repository ID 1192646696."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/packages/plugin/package.json",
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Compaction/history capture and background model/embedding calls, replacement of builtin context settings, remote data and costs require enhanced review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/cortexkit/magic-context",
+          "revision": "495d2cb1fe8e0366caa3e6ef508cdef2b1e65ec7",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1192646696; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/README.md",
+          "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "mem0",
+    "repo_url": "https://github.com/mem0ai/mem0",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Nested 0.4.1 default-source plugin exports legacy V1 function and uses V1 hooks/SDK; no V2 adapter found in this native package at assessed revision. Generic Mem0 MCP or file-based skills separately reviewable, not native V2 support. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/opencode-mem0.ts",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 0.4.1 default-source plugin exports legacy V1 function and uses V1 hooks/SDK; no V2 adapter found in this native package at assessed revision. Generic Mem0 MCP or file-based skills separately reviewable, not native V2 support."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/README.md",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/mem0ai/mem0/tree/01e71093f862b7a76d83384433f7be3a955da06e",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.4.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/package.json",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Nested 0.4.1 default-source plugin exports legacy V1 function and uses V1 hooks/SDK; no V2 adapter found in this native package at assessed revision. Generic Mem0 MCP or file-based skills separately reviewable, not native V2 support. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/opencode-mem0.ts",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 0.4.1 default-source plugin exports legacy V1 function and uses V1 hooks/SDK; no V2 adapter found in this native package at assessed revision. Generic Mem0 MCP or file-based skills separately reviewable, not native V2 support."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/README.md",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/mem0ai/mem0/tree/01e71093f862b7a76d83384433f7be3a955da06e",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.4.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/package.json",
+            "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Persistent memory, telemetry, external service access and private project/chat data require enhanced consent, isolation and retention review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/mem0ai/mem0",
+          "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 656099147; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/integrations/opencode-plugin/README.md",
+          "revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "neuralyzer",
+    "repo_url": "https://github.com/gintasz/neuralyzer",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Nested 0.1.1 actual V1 server object returns experimental message transform and tool map. No V2 setup. Plugin package dependency is V1 API, not proof of all V1 versions. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/src/index.ts",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 0.1.1 actual V1 server object returns experimental message transform and tool map. No V2 setup. Plugin package dependency is V1 API, not proof of all V1 versions."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/README.md",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/gintasz/neuralyzer/tree/5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.1.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/package.json",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Nested 0.1.1 actual V1 server object returns experimental message transform and tool map. No V2 setup. Plugin package dependency is V1 API, not proof of all V1 versions. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/src/index.ts",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Nested 0.1.1 actual V1 server object returns experimental message transform and tool map. No V2 setup. Plugin package dependency is V1 API, not proof of all V1 versions."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/README.md",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/gintasz/neuralyzer/tree/5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.1.1 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/package.json",
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Context wiping changes what the model sees and may remove important instructions or evidence; review scope and guardrails separately. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/gintasz/neuralyzer",
+          "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1274618325; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/README.md",
+          "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "oh-my-cassette",
+    "repo_url": "https://github.com/Cassette-Editor/oh-my-cassette",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.8.0 OpenCode config has standard local MCP entry for separate Cassette app launcher. Only MCP configuration compatibility, not app, hosted account/tool behavior or native plugin. App required independently. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/opencode.json",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.8.0 OpenCode config has standard local MCP entry for separate Cassette app launcher. Only MCP configuration compatibility, not app, hosted account/tool behavior or native plugin. App required independently."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/README.md",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/tree/v0.8.0",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.8.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/server.json",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.8.0 OpenCode config has standard local MCP entry for separate Cassette app launcher. Only MCP configuration compatibility, not app, hosted account/tool behavior or native plugin. App required independently. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/opencode.json",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.8.0 OpenCode config has standard local MCP entry for separate Cassette app launcher. Only MCP configuration compatibility, not app, hosted account/tool behavior or native plugin. App required independently."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/README.md",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/tree/v0.8.0",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.8.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/server.json",
+            "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. External editor app and cloud account; media/privacy, action scope and hosted costs require enhanced review. No media downloaded, played, reproduced or generated. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Cassette-Editor/oh-my-cassette",
+          "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1265161922; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/Cassette-Editor/oh-my-cassette/blob/ce3872077e53cadb1498e9d9d91da624a3ed3d41/README.md",
+          "revision": "ce3872077e53cadb1498e9d9d91da624a3ed3d41",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "oh-my-opencode-slim",
+    "repo_url": "https://github.com/alvinunreal/oh-my-opencode-slim",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Tagged 3.0.10 current source explicitly requires OpenCode 2.6.0; docs say no OpenCode 1 runtime. Old-shaped imported types and retained file names not evidence V1 support. Historical npm editions need separate review. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/src/plugin.ts",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 3.0.10 current source explicitly requires OpenCode 2.6.0; docs say no OpenCode 1 runtime. Old-shaped imported types and retained file names not evidence V1 support. Historical npm editions need separate review."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/docs/installation.md",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/tree/v3.0.10",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v3.0.10 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/package.json",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=2.6.0",
+        "reason": "Tagged 3.0.10 current source explicitly requires OpenCode 2.6.0; docs say no OpenCode 1 runtime. Old-shaped imported types and retained file names not evidence V1 support. Historical npm editions need separate review. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/src/plugin.ts",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 3.0.10 current source explicitly requires OpenCode 2.6.0; docs say no OpenCode 1 runtime. Old-shaped imported types and retained file names not evidence V1 support. Historical npm editions need separate review."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/docs/installation.md",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/tree/v3.0.10",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v3.0.10 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/package.json",
+            "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Broad orchestration, terminal multiplexer/process access and background agents/tools require enhanced review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/alvinunreal/oh-my-opencode-slim",
+          "revision": "4813b724f338c9800c9d6c87c65aa82eeb7b4b90",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1135179558; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/alvinunreal/oh-my-opencode-slim/blob/623eb319b13be2dd62f36cf89874f24b17b178f1/docs/installation.md",
+          "revision": "623eb319b13be2dd62f36cf89874f24b17b178f1",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "open-plan-annotator",
+    "repo_url": "https://github.com/ndom91/open-plan-annotator",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29",
+        "reason": "Tagged 1.13.2 default combines V2 definition and temporary V1 server; docs distinguish implementation APIs. Legacy adapter may be removed in future. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/opencode/index.js",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.13.2 default combines V2 definition and temporary V1 server; docs distinguish implementation APIs. Legacy adapter may be removed in future."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/README.md",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ndom91/open-plan-annotator/tree/v1.13.2",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.13.2 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/package.json",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2; exact minimum unknown",
+        "reason": "Tagged 1.13.2 default combines V2 definition and temporary V1 server; docs distinguish implementation APIs. Legacy adapter may be removed in future. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/opencode/index.js",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.13.2 default combines V2 definition and temporary V1 server; docs distinguish implementation APIs. Legacy adapter may be removed in future."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/README.md",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ndom91/open-plan-annotator/tree/v1.13.2",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.13.2 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/package.json",
+            "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Local UI and plan/comment content access; review network binding, persistence, and any agent actions consuming annotations. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ndom91/open-plan-annotator",
+          "revision": "4873dccf70e952b3a3106d4f6e82993e17897f92",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1165825589; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/ndom91/open-plan-annotator/blob/c95730468257b911da1917c2d8894c3d1280bcba/README.md",
+          "revision": "c95730468257b911da1917c2d8894c3d1280bcba",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-agents-sidebar",
+    "repo_url": "https://github.com/Mark1708/opencode-agents-sidebar",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Tagged 3.1.0 V2 native TUI/server setup, docs explicitly no V1 shim. Separate tagged 1.0.8 V1 TUI source verified, preserve legacy version link. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/src/index.ts",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 3.1.0 V2 native TUI/server setup, docs explicitly no V1 shim. Separate tagged 1.0.8 V1 TUI source verified, preserve legacy version link."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/README.md",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/tree/v3.1.0",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v3.1.0 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/package.json",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/ec8630bb50a39aa3cc4a6e071b22e023c1f581ee/src/render.ts",
+            "revision": "ec8630bb50a39aa3cc4a6e071b22e023c1f581ee",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Historical v1.0.8 actual V1 TUI implementation, separate from assessed V2 edition."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=2.0.32; author reports 2.1.2 smoke",
+        "reason": "Tagged 3.1.0 V2 native TUI/server setup, docs explicitly no V1 shim. Separate tagged 1.0.8 V1 TUI source verified, preserve legacy version link. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/src/tui.ts",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 3.1.0 V2 native TUI/server setup, docs explicitly no V1 shim. Separate tagged 1.0.8 V1 TUI source verified, preserve legacy version link."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/README.md",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/tree/v3.1.0",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v3.1.0 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/package.json",
+            "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Reads current agent configuration; review displayed session state and optional interaction/write boundaries. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Mark1708/opencode-agents-sidebar",
+          "revision": "63ce30d66cfbf402daa5c48f819e479987123b19",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1244916257; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/Mark1708/opencode-agents-sidebar/blob/387f001b22e27d4b0ef53ac5fa9d52cab9aac96f/README.md",
+          "revision": "387f001b22e27d4b0ef53ac5fa9d52cab9aac96f",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-boffin",
+    "repo_url": "https://github.com/MicSm/boffin",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 1.1.0 actual installer template generates regular skill/command/agent Markdown under .opencode and project instructions entry. Only ordinary retained file/config discovery assessed on both versions, not contract effectiveness or installer execution; reclassify as file/tooling resource. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/lib/opencode-templates.js",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.1.0 actual installer template generates regular skill/command/agent Markdown under .opencode and project instructions entry. Only ordinary retained file/config discovery assessed on both versions, not contract effectiveness or installer execution; reclassify as file/tooling resource."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/README.md",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/MicSm/boffin/tree/v1.1.0",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.1.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/package.json",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/lib/installer.js",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Actual installer installs template data; no execution."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 1.1.0 actual installer template generates regular skill/command/agent Markdown under .opencode and project instructions entry. Only ordinary retained file/config discovery assessed on both versions, not contract effectiveness or installer execution; reclassify as file/tooling resource. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/lib/opencode-templates.js",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.1.0 actual installer template generates regular skill/command/agent Markdown under .opencode and project instructions entry. Only ordinary retained file/config discovery assessed on both versions, not contract effectiveness or installer execution; reclassify as file/tooling resource."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/README.md",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/MicSm/boffin/tree/v1.1.0",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.1.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/package.json",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Official migration retains supported MCP config and ordinary Markdown skills/commands; prior native plugin API is incompatible."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/lib/installer.js",
+            "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Actual installer installs template data; no execution."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Project policy changes, verification/review instructions and installer writes require enhanced scope review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/MicSm/boffin",
+          "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1273823886; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/MicSm/boffin/blob/13bae6385711304d36d86043c36119a371c8eea3/README.md",
+          "revision": "13bae6385711304d36d86043c36119a371c8eea3",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-claude-code-plugin",
+    "repo_url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.86.3 actual dual V1 server/V2 setup adapter to separate Claude Code CLI subprocess. Docs distinguish native OpenCode Claude Agent from plugin surface; no exact host minimum established. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/src/index.ts",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.86.3 actual dual V1 server/V2 setup adapter to separate Claude Code CLI subprocess. Docs distinguish native OpenCode Claude Agent from plugin surface; no exact host minimum established."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/README.md",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/tree/v0.86.3",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.86.3 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/package.json",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged 0.86.3 actual dual V1 server/V2 setup adapter to separate Claude Code CLI subprocess. Docs distinguish native OpenCode Claude Agent from plugin surface; no exact host minimum established. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/src/index.ts",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.86.3 actual dual V1 server/V2 setup adapter to separate Claude Code CLI subprocess. Docs distinguish native OpenCode Claude Agent from plugin surface; no exact host minimum established."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/README.md",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/tree/v0.86.3",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.86.3 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/package.json",
+            "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Provider account/session inheritance, authenticated subprocess, tool permission routing, pricing/terms and account use require enhanced review; no bypass endorsement or credentials used. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin",
+          "revision": "b9b2b612e4f4b5c49f19d9817bc79dfb36db59bf",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1197043481; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/khalilgharbaoui/opencode-claude-code-plugin/blob/c85493d88ad7d26de2ca9f7901b802bb94ca2bda/README.md",
+          "revision": "c85493d88ad7d26de2ca9f7901b802bb94ca2bda",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-cmd-provider",
+    "repo_url": "https://github.com/rashidrazak/opencode-cmd-provider",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V1; source cites 1.18.30 host check",
+        "reason": "Tagged 2.5.1 actual dual server/setup, each native implementation, not shared adapter parity. Separate TUI/desktop support claims not independently tested. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/src/plugin/index.ts",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 2.5.1 actual dual server/setup, each native implementation, not shared adapter parity. Separate TUI/desktop support claims not independently tested."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/README.md",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/tree/v2.5.1",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v2.5.1 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/package.json",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2; source cites 2.0.3 API transition",
+        "reason": "Tagged 2.5.1 actual dual server/setup, each native implementation, not shared adapter parity. Separate TUI/desktop support claims not independently tested. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/src/plugin/index.ts",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 2.5.1 actual dual server/setup, each native implementation, not shared adapter parity. Separate TUI/desktop support claims not independently tested."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/README.md",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/tree/v2.5.1",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v2.5.1 to exact commit; default tip: ahead. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/package.json",
+            "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Provider credential and billing integration, account access and tool routing require enhanced review; no account action. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/rashidrazak/opencode-cmd-provider",
+          "revision": "d4a1734b16150ac739ea88629fa8804ae0884172",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1334391766; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/rashidrazak/opencode-cmd-provider/blob/c864dd0487784c1f9f9a7111367da7a9f850888e/README.md",
+          "revision": "c864dd0487784c1f9f9a7111367da7a9f850888e",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-cursor",
+    "repo_url": "https://github.com/ephraimduncan/opencode-cursor",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "0.2.0 source has distinct root V1 plugin and /server V2 definition; docs explicitly mark OpenCode V2 as beta. Old preview SDK name is not sufficient reason to classify V2 as absent. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/src/index.ts",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "0.2.0 source has distinct root V1 plugin and /server V2 definition; docs explicitly mark OpenCode V2 as beta. Old preview SDK name is not sufficient reason to classify V2 as absent."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/README.md",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/tree/621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.2.0 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/package.json",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2 beta, exact minimum unverified",
+        "reason": "0.2.0 source has distinct root V1 plugin and /server V2 definition; docs explicitly mark OpenCode V2 as beta. Old preview SDK name is not sufficient reason to classify V2 as absent. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/src/v2.ts",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "0.2.0 source has distinct root V1 plugin and /server V2 definition; docs explicitly mark OpenCode V2 as beta. Old preview SDK name is not sufficient reason to classify V2 as absent."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/README.md",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/tree/621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Default source pinned; manifest version 0.2.0 is not confirmed released package."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/package.json",
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Sensitive provider authentication, proxy and subscription usage require enhanced review of consent, service terms and limits; no access or bypass endorsement. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ephraimduncan/opencode-cursor",
+          "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1186682803; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/README.md",
+          "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-dir-tree-tui",
+    "repo_url": "https://github.com/aihaipeng/opencode-dir-tree-tui",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Tagged 1.0.6 V2 Plugin.define server and TUI, docs separate V1 v0.5.1. Tagged older V1 actual TuiPlugin inspected. File action behavior not tested. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/index.ts",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.0.6 V2 Plugin.define server and TUI, docs separate V1 v0.5.1. Tagged older V1 actual TuiPlugin inspected. File action behavior not tested."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/README.md",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/tree/v1.0.6",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.0.6 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/package.json",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/10b67d1bacf1e7c6bbb1aec8022681dee5c40a7e/src/tui.tsx",
+            "revision": "10b67d1bacf1e7c6bbb1aec8022681dee5c40a7e",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Historical v0.5.1 actual V1 TUI implementation, separate from assessed V2 edition."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2 plugin SDK ^2.0.16; host minimum unverified",
+        "reason": "Tagged 1.0.6 V2 Plugin.define server and TUI, docs separate V1 v0.5.1. Tagged older V1 actual TuiPlugin inspected. File action behavior not tested. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/src/tui.tsx",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 1.0.6 V2 Plugin.define server and TUI, docs separate V1 v0.5.1. Tagged older V1 actual TuiPlugin inspected. File action behavior not tested."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/README.md",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/tree/v1.0.6",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v1.0.6 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/package.json",
+            "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. File tree, Git status and quick file actions warrant separate filesystem/write-scope review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/aihaipeng/opencode-dir-tree-tui",
+          "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1350750170; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/aihaipeng/opencode-dir-tree-tui/blob/883cff4df140a4763e5dab9204f1740c018d09a5/README.md",
+          "revision": "883cff4df140a4763e5dab9204f1740c018d09a5",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-ensemble",
+    "repo_url": "https://github.com/hueyexe/opencode-ensemble",
+    "reviewed_at": "2026-12-24T20:47:12Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29 source",
+        "reason": "Tagged 0.23.0 actual dual id/setup/server export, distinct V2 initialization and TUI entry. Dashboard and runtime sqlite prerequisites separately documented. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/src/index.ts",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.23.0 actual dual id/setup/server export, distinct V2 initialization and TUI entry. Dashboard and runtime sqlite prerequisites separately documented."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/README.md",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/hueyexe/opencode-ensemble/tree/v0.23.0",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.23.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/package.json",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "V2 SDK 2.0.3 target; minimum host unknown",
+        "reason": "Tagged 0.23.0 actual dual id/setup/server export, distinct V2 initialization and TUI entry. Dashboard and runtime sqlite prerequisites separately documented. No independent runtime or package artifact validation.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/src/index.ts",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Tagged 0.23.0 actual dual id/setup/server export, distinct V2 initialization and TUI entry. Dashboard and runtime sqlite prerequisites separately documented."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/README.md",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Upstream documentation inspected at assessed source; tests reported by author, not independent runtime check."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/hueyexe/opencode-ensemble/tree/v0.23.0",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Git compare resolved v0.23.0 to exact commit; default tip: identical. A source tag is not proof of published distribution."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/package.json",
+            "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+            "observed_at": "2026-12-24T20:47:12Z",
+            "note": "Package or server manifest reviewed; dependencies not universal host minimums."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at observation. Multi-agent actions, tool permissions, local dashboard/network exposure and state storage require enhanced review. Compatibility evidence is not a security certification.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/hueyexe/opencode-ensemble",
+          "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "GitHub repo ID 1183151083; archived=false; current default source SHA pinned."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/hueyexe/opencode-ensemble/blob/5e21e03c9f25f00b1ce6bdfb40414132f410ac1f/README.md",
+          "revision": "5e21e03c9f25f00b1ce6bdfb40414132f410ac1f",
+          "observed_at": "2026-12-24T20:47:12Z",
+          "note": "Context for enhanced or scoped review; not a security result."
+        }
+      ]
+    }
+  }
+]
