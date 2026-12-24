@@ -1,0 +1,150 @@
+# Awesome OpenCode — maintainership roadmap
+
+**Last updated:** 2026-12-24 19:30 UTC  
+**Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
+**Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
+**Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
+
+This is the working control document. Update progress here after each meaningful checkpoint; preserve detailed evidence in immutable dated artifacts and track decisions below. Avoid changing a completed claim without explaining why. Every task has an observable completion criterion. PR dispositions are proposed until explicitly reviewed; executing a closure and marking it applied require separate proof.
+
+## Executive scoreboard
+
+| Workstream | State | Verified baseline / next milestone |
+|---|---|---|
+| S0 Dependency security | DONE | PR #1202 merged independently; main now locks js-yaml 4.3.2 |
+| S1 Trusted ingestion & CI | NEXT | Existing changed-file shell interpolation, data-only trigger, YAML parse-before-schema identified; design/test hardened validator on branch |
+| C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
+| C2 Compatibility evidence | IN PROGRESS | Baseline classifications only; 51 plugins documented V2, 2 caveated V2, 9 V2 API signals; none should be described as independently runtime-tested |
+| C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
+| C4 Public presentation | NOT STARTED | Review V2-first preview, legacy V1, unverified, archive and stable JSON contract before merge |
+| P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
+| P2 Reviewed dispositions | NOT STARTED | Convert static audit to head-pinned reviewed batches with explicit criteria |
+| P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
+| G1 Community governance | NOT STARTED | Draft realistic review rubric and volunteer roles with Lucas and Rhighs |
+| G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
+
+### Existing evidence
+
+- [Initial investigation and design](audit-2026-12-24.md)
+- [Published catalog: 200-row snapshot](catalog-audit-2026-12-24.tsv)
+- [PR queue: 176-row snapshot](pr-triage-2026-12-24.tsv)
+- [Offline maintenance foundation](../maintenance/README.md), [test checkpoint f11158a2](https://github.com/awesome-opencode/awesome-opencode/commit/f11158a24f644ae42068d509572c610d84a5b684)
+- [Security PR #1202](https://github.com/awesome-opencode/awesome-opencode/pull/1202): merged at [bb95bd0c](https://github.com/awesome-opencode/awesome-opencode/commit/bb95bd0c806c0c3f7447b2b6ed06602c69539068).
+
+## 1. Establish security guarantees for the catalogue infrastructure (S0–S1)
+
+Why first: a public directory receives untrusted data and amplifies links to executable packages. A compromised catalog pipeline or misleading link can affect many users. Reduce the risk to the ingestion system before publishing more entries. The directory cannot guarantee third-party code is free of malware.
+
+- [x] Independently verify affected dependency ranges and actual repository call sites.
+- [x] Independently verify official package integrity, validate 206 YAML files, regenerate identical README and 200-item JSON from authenticated source snapshot without contributor lifecycle scripts.
+- [x] Merge only reviewed security #1202 at the expected head; re-read main and confirm patch installed in lock. Main bb95bd0c.
+- [ ] Synchronize maintenance branch with current main, preserving audit work and documented provenance; rerun tests at new base.
+- [ ] Review all repository workflows, dependency install steps, repository permissions, branch protections and expected checks (report inaccessible settings as unknown).
+- [ ] Design a trusted base-version validator that consumes only constrained PR data. Never execute PR code in a privileged context. Use minimally scoped read tokens, do not expose secrets to untrusted content, and keep publish and review separate.
+- [ ] Remove interpolation of changed filenames into shell code. Use a structured path list, strict paths and Node argument handling without shell interpolation. Add fixtures for unexpected characters, traversal, symlinks and unexpected categories/files.
+- [ ] Bound input file bytes, total files, parse time/memory, document count and unnecessary YAML aliases/merge features. Permit only schema-appropriate data. Introduce deterministic generation with explicit failures, not silent skipped entries.
+- [ ] Extend validation triggers to all relevant catalog/schema/script/workflow/lock changes, verify generation on proposed changes and prevent stale outputs. Pin external action dependencies to reviewed versions/commits, and document update process. Follow [GitHub hardening guidance](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions).
+- [ ] Run dependency-advisory checks and deterministic tests under the intended CI, including malformed and bounded fixtures; never need a harmful payload to demonstrate this improvement.
+- [ ] Add private security reporting instructions and contributor-facing boundaries; review with maintainers.
+
+**Exit gate:** exact trusted validator and generation paths pass tests/CI; documented permissions and execution boundaries; security patch retained; no untrusted code execution or unnecessary credentials. Do not claim the entire ecosystem is secure based on this.
+
+## 2. Define meaningful review, rather than an impossible malware guarantee (C2/G1)
+
+Use a review spectrum and an independent lifecycle dimension. The visible label should communicate exactly which checks were completed and on what release. A review is a point-in-time observation, not a guarantee.
+
+| Review level | What an entry earns | Minimum evidence |
+|---|---|---|
+| Submitted | Not a recommendation | Identified contributor, canonical public source, clear OpenCode relevance and release/install target |
+| Metadata checked | Passed mechanical eligibility | Schema, links, duplicates, repo state/age/traction (not sole quality measure), documented target, exact requested paths, no misleading identity |
+| Source reviewed | Basic maintainers' review, not security certification | Inspect relevant entrypoint/package manifest and setup, code relevant to claims, available dependency/advisory signals, lifecycle scripts, unexpected process/network/credential actions, permissions and ownership/release provenance |
+| Compatibility checked | Documented or reviewed integration | Independent V1/V2 states, version range and pinned evidence. Separate supported claims from actual observed runtime |
+| Runtime smoke checked | Optional stronger evidence | Specific pinned release and OpenCode version, isolated credential-free environment, limited resources, named deterministic load/behavior test and observed outcome |
+| Enhanced security review | Required manual attention for sensitive integration, not blanket approval | Plugins touching credentials, provider/auth, package scripts, proxy/gateway, filesystem outside scope, permanent background processes or broad network/tool privileges; assess functionality and risk without publishing abuse guidance; decline or defer when evidence insufficient |
+
+- [ ] Create checklists capable of being applied by reviewers and assistants; review evidence levels and names with current maintainers.
+- [ ] Define explicit risk flags, scopes, releases and surfaces (server plugin, terminal theme/client plugin, desktop GUI, API/client app, agent/skill, MCP tool, independent project).
+- [ ] Do not install arbitrary submissions on a maintainer machine, provide real account tokens, or follow onboarding instructions automatically. If runtime checking is warranted, use pinned artifacts in disposable, no-secret isolation and document exactly what was tested. If such isolation/verification is unavailable, label as unverified. Avoid tests requiring real external access or purchases.
+- [ ] Detect ownership transfers, repo redirects, install location/publisher drift, unusual manifest/script changes and published package/security advisories; flag for re-review instead of silently following links.
+- [ ] Establish transparent public rubric: why a project belongs, what was actually checked, how to report suspicious material, how to appeal. No endorsement or assurance beyond evidence; use concise labels such as "source-reviewed on [date]" instead of a generic "safe" badge.
+
+**Exit gate:** maintainer-approved rubric, sample review on one from each class, sensitivity escalation and unknown handling demonstrated, no invented pass status. Build a small reviewer pool before attempting blanket runtime review.
+
+## 3. Normalize the catalog (C1–C3)
+
+Why now: old V1 plugin and client contracts do not run unchanged on V2. Other entry types may still work. Preserve useful legacy entries and avoid deciding by submission or commit age alone.
+
+- [x] Enumerate 200 published records and stable IDs, save source triage, canonical redirect flags and upstream observations. First pass is not final assessment.
+- [x] Implement separate V1 and V2 states, lifecycle, evidence/date, review status, PR ledger validation and offline deterministic preview tooling. Initial 29/29 tests.
+- [ ] Review and freeze metadata schema semantics. Keep existing YAML record paths/IDs and existing dist/registry.json consumers stable. Existing minVersion is ambiguous without an OpenCode generation, so add explicit generation/range semantics. Separate source facts from reviewer judgments.
+- [ ] Convert first-pass audit to structured assessments with exact source/release revision, observation date, reason and confidence. Never mechanically translate a README regex into supported. Use unverified where insufficient.
+- [ ] Canonicalize 18 redirects and inspect transferred/rebranded projects individually; review older head flags and explicitly archived/replaced cases. Preserve valid pin/edition links. Don't equate renamed with obsolete.
+- [ ] Audit and review current V2 candidates in bounded batches (initial batch target 10–20; adapt to risk and reviewer capacity). Report counts, evidence provenance and unresolved cases; next batch begins where last committed record ends.
+- [ ] Audit legacy V1 entries. Preserve confirmed version ranges, actual working releases and historical context; V2 unknown is not V2 unsupported. Add a clear upgrade/legacy path.
+- [ ] Review category/relevance duplication beyond exact URL; differentiate native OpenCode functionality vs extensions vs unrelated/general tools. Reclassify rather than delete when applicable.
+- [ ] Unify loader, schema and generated views; validate IDs/fields and JSON compatibility with current consumers. Add fixtures for duplicates, V1-only, V2-only, dual support, unknown, inactive still useful, archived and redirects.
+
+**Exit gate:** every published ID has a recorded review disposition and evidence level or explicit unknown; no unexplained disappearance. Report verified counts by generation/status and tests of the actual exports.
+
+## 4. Rebuild discovery and presentation (C4)
+
+- [ ] Draft a V2-first main README with a short official/current setup section, task-oriented navigation, visible compatibility and meaningful descriptions. Replace archived SDK links with current official build/client docs.
+- [ ] Generate a linked legacy V1 catalog, unverified/in-review index, and historical archive from the same data. Keep search and older resources accessible; distinguish V1-confirmed/V2-unknown from V1-only.
+- [ ] Show what was checked, when and at what source/version; include clear "not a security certification" explanation and a request-review path.
+- [ ] Consider an optional searchable catalog frontend only after the core source, data and generated Markdown/JSON are stable. The repo remains useful standalone.
+- [ ] Review generated preview against actual published IDs and existing downstream opencode.cafe consumers; review on mobile/readability; then obtain maintainers' approval before publishing to main.
+
+**Exit gate:** deterministic previews and backwards-compatible exports tested; maintainer review of editorial curation and labels; no accidental removal of stable IDs. Separate merge decision.
+
+## 5. Triage the existing backlog, then apply fair policy (P1–P3)
+
+- [x] Snapshot 176 open PRs with proposed dispositions and evidence (prior to merging #1202); read exact current state again before acting.
+- [ ] Convert snapshot into head-pinned ledger records, recheck changed heads, base, current upstream location, matching catalog IDs and evidence. Prioritize meaningful corrections/security and ready V2 entries over age.
+- [ ] Agree transition policy with Lucas and Rhighs. Consider a notice describing the migration, explaining current eligibility and reviewer availability, how to refresh evidence, or how to seek reopening. Avoid a stale bot that automatically penalizes waiting contributors. No public notice or outreach until approved.
+- [ ] Choose pilot batch of reviewed submissions: explicit duplicate with canonical link, source update, format error with correction path, documented obsolete dependency, eligible V2, and viable legacy. Verify each independently.
+- [ ] Build a public ledger preview from proposed dispositions; show a contributor-respectful reason and re-review path; protect private reviewer notes and sensitive security details. Publish only reviewed/verified actions as outcomes.
+- [ ] Review and approve policy, exact closure/merge candidates and reply messages before applying. First pilot 5–10 decisions, second review larger batch only if pilot is correct. Record approved by/date. Do not infer unsafe, duplicate, or V2 unsupported solely from age, stars, or missing README.
+- [ ] For actual closures/merges, recheck PR state/head and evidence, enforce reviewed/approved record, skip drift/unknown, post a clear specific message once, then close/merge and verify result. Log actual timestamp and outcome. Closing for review capacity is a deferral, not rejection. Do not delete contributor branches or history. Reopening or renewed submission is welcome per agreed policy.
+- [ ] After migration, implement ongoing intake rate management instead of letting the queue accumulate again; keep unreviewed queue visible without endorsing it. Mechanical validation can automate reports; final quality/security judgments remain reviewable.
+
+**Proposed disposition vocabulary (not final policy):** accept/current; accept/legacy; request changes with exact criteria; supersede duplicate with canonical link; obsolete with evidence; defer for insufficient evidence/capacity (not rejection); enhanced security review; maintainer issue/bug; unknown. No automatic unsupported assumption.
+
+**Sample closure language (draft only, no messages sent):**
+
+> Thanks for submitting this, and I'm sorry it's taken us so long to get to your PR. We're moving Awesome OpenCode to a version-aware catalog and working through a substantial backlog. [Specific evidence-based reason for this decision.] This is [a deferral / superseded by #N / a request for an updated submission], not a judgement about the value of your project. [Concrete reopening/re-review path.] Thanks for your patience and for building for the ecosystem.
+
+Adapt wording to the real disposition; a currently active but not reviewed project must not be described as abandoned. Avoid posting canned boilerplate repeatedly without specific reasons.
+
+**Exit gate:** every original PR has a verified current state, reviewed decision or explicit open/unreviewed status; all applied actions have receipts and fair messages; no unjustified closures. backlog trend and throughput sustainable.
+
+## 6. Grow maintainership and keep the directory healthy (G1–G2)
+
+Two maintainers cannot provide comprehensive continuous security assurance for hundreds of independent projects. Build a community review system with small scopes and clear evidence.
+
+- [ ] Ask Lucas and Rhighs to align on reviewer expectations, contributor rules, escalation and commit/merge rights. Draft an open call for reviewers after they approve it; no unsolicited outreach.
+- [ ] Create contribution/review templates, a public review guide and small scoped queue (compatibility verification, doc/link corrections, category expertise, security-sensitive review).
+- [ ] Offer contributor/reviewer recognition and lightweight beginnings: comment with verifiable source evidence or test receipts, triage issues/PRs; do not hand out broad write rights or credentials merely for participation. Maintainers retain final merging and policy ownership.
+- [ ] Track new PR and backlog inflow, reviewed/week, time to first real review, median queue age, unresolved compatibility, outdated evidence, actual harmful reports, and reviewer load. Use aggregate data, not public contributor rankings. Revisit traction thresholds to avoid disadvantaging new legitimate projects; curated emerging section or proof-based exceptions if approved.
+- [ ] Schedule low-noise ongoing read-only scans for new PRs, releases, transfers, advisories and drift; use a dated checkpoint and existing assessments. Update the roadmap when meaningful work completes. A meaningful blocker or decision gets a short update, not repeated "nothing happened" notifications.
+- [ ] Every release major transition: re-evaluate compatibility rules, update official links, triage drift. Do not equate a new patch version with all third-party packages supporting it.
+
+**Exit gate:** two maintainers can review at a sustainable cadence; recurring check is reliable and does not automate risky state changes. Reviewers can see prior decisions and reopen criteria. At that point move from migration to regular care.
+
+## Decision log
+
+| Date | Decision | Evidence / why | State |
+|---|---|---|---|
+| 2026-12-24 | Separate audit and implementation branch | Lucas requested staged design and no early closure of backlog | Implemented |
+| 2026-12-24 | Keep legacy V1 accessible | Lucas explicitly wants separate searchable legacy catalog; V2 new APIs | Agreed, views prototype only |
+| 2026-12-24 | Start with security #1202 | Reviewed advisories, integrity match, 206 YAML validated and unchanged generated artifacts; Lucas approved merging | Merged independently, main bb95bd0c |
+| 2026-12-24 | One stable canonical catalog; separate projections | Current 200-item JSON and generated README are useful contracts; don't break downstream consumers | Proposed, implementation review |
+| 2026-12-24 | Record unknown vs unsupported, separate lifecycle and review strength | Avoid misrepresenting projects; age and stars not conclusive | Dry-run foundation implemented |
+| 2026-12-24 | Close only reviewed, evidence-backed and approved batches | Lucas wants transparent reasons with apology and re-review path; policy not yet settled | No closures; draft policy |
+| 2026-12-24 | Basic security review, not a malware-free guarantee | Public catalog is a trust amplifier; factual risk disclosure and limited-scope review | Proposed, review with maintainers |
+| 2026-12-24 | Involve more reviewers without granting broad permissions | Lucas and Rhighs currently carry curation; sustainable scoped review model needed | Proposed, no outreach |
+
+## How to update progress
+
+At each work session: read branch HEAD and this document; choose the next unblocked task (security first), scope from evidence, work on the maintenance branch, run relevant tests, verify exact committed artifacts; record updated counters, checkboxes and one decision/outcome with link. Maintain chronological audit evidence. Do not mark tests, decisions, removals or merges that weren't performed. Update this document only as progress changes; preserve historical snapshots. Stop and ask Lucas only for a genuine policy/approval decision or unavoidable blocker. No production changes beyond the independently authorized security patch until their separate review.
+
+**Next actionable checkpoint:** update branch base with main security patch and design/test trusted CI intake. Then structured assessment migration and first V2/legacy review batch.
