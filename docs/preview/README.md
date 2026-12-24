@@ -16,6 +16,8 @@ A curated map of OpenCode integrations, with compatibility evidence alongside ea
 | [Archive](archive.md) | 3 | Historical, superseded or unavailable records; includes any archived V1 material. |
 | **Total stable IDs** | **200** | Exactly one detail-row per registry identity. |
 
+**Using V1 too?** [V1 and V2 support index](dual-v1-v2.md) — 112 of the 143 Current V2 candidates also have recorded V1 support. This is a navigation subset, not additional catalog entries.
+
 ### Current V2 by catalog kind
 
 - [Plugins](current-v2.md#plugins-80) — 80

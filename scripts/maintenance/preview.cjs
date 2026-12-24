@@ -8,7 +8,7 @@ const {literal,markdownHref}=require('../utils/presentation');
 
 const KINDS=['plugins','projects','agents','themes','resources'];
 const KIND_LABEL={plugins:'Plugins',projects:'Projects and integrations',agents:'Agents',themes:'Themes',resources:'Resources'};
-const FILES=['README.md','current-v2.md','legacy-v1.md','unverified.md','archive.md'];
+const FILES=['README.md','current-v2.md','legacy-v1.md','unverified.md','archive.md','dual-v1-v2.md'];
 const ASSESSMENT_FILE=/^20\d\d-\d\d-\d\d-[a-z0-9]+(?:-[a-z0-9]+)*\.json$/;
 const MAX_BYTES=2*1024*1024;
 const compare=(a,b)=>a<b?-1:a>b?1:0;
@@ -61,6 +61,22 @@ function head(title,asOf){
     '# '+title,'','[← Preview home](README.md) · [Maintenance roadmap](../MAINTENANCE-ROADMAP.md) · [Full assessments](../../maintenance/assessments/)',
     '', 'Draft; catalog source remains unchanged. Evidence snapshot: '+asOf+'.','',...guide.map(x=>'> '+x),''];
 }
+// Fixed prefix + validated type/product ID, not a contributor-controlled anchor.
+function anchor(key){
+  if(!/^(plugins|projects|agents|themes|resources)\/[a-z0-9.-]+$/.test(key))throw new Error('Invalid preview anchor identity');
+  return 'catalog-'+key.replace('/','-');
+}
+function renderDualIndex(rows){
+  const lines=[];
+  for(const k of KINDS){
+    const subset=rows.filter(x=>x.record.type===k);
+    if(!subset.length)continue;
+    lines.push('## '+KIND_LABEL[k]+' ('+subset.length+')','',
+      ...subset.map(x=>'- ['+esc(x.record.displayName,100)+'](current-v2.md#'+anchor(x.key)+')'),'');
+  }
+  if(!rows.length)lines.push('No current candidates also have recorded V1 support.','');
+  return lines;
+}
 function renderRow(row,mode,fileByKey){
   const {record:r,assessment:a,key}=row;
   const description=esc(r.tagline||r.description||'Submitted listing',150);
@@ -85,7 +101,8 @@ function renderRow(row,mode,fileByKey){
   const recordLink=jsonLink(key,fileByKey);if(recordLink)evidence.push(recordLink);
   // key is already validated by catalogMap + views. No raw contributor text
   // outside literal(), and no untrusted string in a relative destination.
-  return '| '+link(compact(r.displayName,100),r.repoUrl)+'<br>`'+key+'` | '+description+' | '+support+' | '+notes.map(x=>esc(x,1100)).join('<br>')+' | '+(evidence.join('<br>')||'—')+' |';
+  const target=mode==='current'?'<a name="'+anchor(key)+'"></a>':'';
+  return '| '+target+link(compact(r.displayName,100),r.repoUrl)+'<br>`'+key+'` | '+description+' | '+support+' | '+notes.map(x=>esc(x,1100)).join('<br>')+' | '+(evidence.join('<br>')||'—')+' |';
 }
 function table(rows,mode,fileByKey){
   return ['| Listing / stable ID | Submitted summary | OpenCode support / evidence | Scope and review notes | Evidence |',
@@ -108,6 +125,7 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
   if(ids.length!==represented.length||ids.some((x,i)=>x!==represented[i]))throw new Error('Preview partition changed catalog identity');
   const count=k=>groups[k].length;
   const current=groups['current-v2'],confirmed=groups['legacy-v1-confirmed'],unknownV2=groups['legacy-v1-unverified-v2'];
+  const dual=current.filter(x=>x.assessment?.compatibility?.v1?.state==='supported');
   const historical=groups['legacy-v1-archived'],archive=groups.archive;
   const allArchive=[...historical,...archive];
   const front=[
@@ -122,6 +140,7 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
     '| [Unverified](unverified.md) | '+count('unverified')+' | Insufficient major-specific evidence. Not curated as current V2. |',
     '| [Archive](archive.md) | '+allArchive.length+' | Historical, superseded or unavailable records; includes any archived V1 material. |',
     '| **Total stable IDs** | **'+ids.length+'** | Exactly one detail-row per registry identity. |','',
+    '**Using V1 too?** [V1 and V2 support index](dual-v1-v2.md) — '+dual.length+' of the '+current.length+' Current V2 candidates also have recorded V1 support. This is a navigation subset, not additional catalog entries.','',
     '### Current V2 by catalog kind','',
     ...KINDS.filter(k=>current.some(x=>x.record.type===k)).map(k=>'- ['+KIND_LABEL[k]+'](current-v2.md#'+KIND_LABEL[k].toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/ /g,'-')+'-'+current.filter(x=>x.record.type===k).length+') — '+current.filter(x=>x.record.type===k).length),
     '', '## Official OpenCode documentation','',
@@ -141,6 +160,7 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
     ...kindSections(current,'current',fileByKey)];
   const legacyLines=[...head('Legacy V1 integrations',asOf),
     'Use these as historical or V1 resources, not V2 recommendations. Unknown V2 support is deliberately separate from documented incompatibility.','',
+    'Looking for integrations with support recorded for both generations? [V1 and V2 support index](dual-v1-v2.md) links to '+dual.length+' Current V2 candidates that also state V1 support. The index is a navigation aid; review the scoped compatibility evidence in each canonical row.','',
     '## Confirmed V1-only','',...kindSections(confirmed,'legacy',fileByKey,3),
     '## V1 supported, V2 unverified','',...kindSections(unknownV2,'legacy',fileByKey,3)];
   const unspecified=[...head('Unverified integrations',asOf),
@@ -149,7 +169,12 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
     'Source records remain indexed for historical context. This is not an installation recommendation.','',
     ...(historical.length?['## Historical V1 support','',...kindSections(historical,'legacy',fileByKey,3)]:[]),
     ...(archive.length?['## Other historical entries','',...kindSections(archive,'archive',fileByKey,3)]:[])];
-  return new Map(FILES.map((f,i)=>[f,[front,currentLines,legacyLines,unspecified,archiveLines][i].join('\n').trimEnd()+'\n']));
+  const dualLines=[...head('V1 and V2 support index',asOf),
+    dual.length+' of '+current.length+' Current V2 candidates also have recorded V1 support. Each link takes you to its **single canonical Current V2 detail row**. This is a navigation subset, not an additional catalog collection.','',
+    'The two major-version assessments may describe different editions, versions or integration surfaces and may have different evidence levels. Check the complete row; this index does not imply drop-in compatibility, an independently tested runtime or a security recommendation.','',
+    '[Legacy V1-only or V2 unverified](legacy-v1.md) · [All Current V2 candidates](current-v2.md)','','',
+    ...renderDualIndex(dual)];
+  return new Map(FILES.map((f,i)=>[f,[front,currentLines,legacyLines,unspecified,archiveLines,dualLines][i].join('\n').trimEnd()+'\n']));
 }
 function realDir(p){
   const st=fs.lstatSync(p);

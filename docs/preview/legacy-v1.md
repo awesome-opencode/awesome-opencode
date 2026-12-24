@@ -12,6 +12,8 @@ Draft; catalog source remains unchanged. Evidence snapshot: 2026-12-24T21:08:00Z
 
 Use these as historical or V1 resources, not V2 recommendations. Unknown V2 support is deliberately separate from documented incompatibility.
 
+Looking for integrations with support recorded for both generations? [V1 and V2 support index](dual-v1-v2.md) links to 112 Current V2 candidates that also state V1 support. The index is a navigation aid; review the scoped compatibility evidence in each canonical row.
+
 ## Confirmed V1-only
 
 ### Plugins (12)
