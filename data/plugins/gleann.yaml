@@ -1,0 +1,53 @@
+name: gleann
+repo: https://github.com/tevfik/gleann
+tagline: Single-binary Go local code intelligence, hybrid RAG, AST graph, and persistent memory for OpenCode
+description: >-
+  gleann is a single-binary Go local code-intelligence engine combining hybrid
+  semantic + lexical search (BM25 + HNSW/DiskANN vectors, optional in-process
+  bitllm.c GGUF embeddings/reranking/LLM), an AST dependency graph (callers,
+  callees, transitive impact/blast-radius analysis), and persistent tiered &
+  failure memory. Running `gleann install --platform opencode` builds an instant
+  zero-embedder BM25 + AST graph index (no Ollama or API key required) and sets
+  up AGENTS.md, an auto-loaded V2 plugin (.opencode/plugins/gleann.js) with
+  prompt-cache-friendly keyed instructions (ctx.session.instructions.entry.put),
+  repo-scoped compaction (ctx.session.hook("compaction")), debounced auto-sync
+  and failure-memory hints (ctx.tool.hook("execute.after")), four native slash
+  commands (/gleann-impact, /gleann-map, /gleann-remember, /gleann-sync), an
+  auto-discovered MCP-first skill (.opencode/skills/gleann-code-intelligence/SKILL.md),
+  a read-only subagent (@gleann-explorer in .opencode/agents/gleann-explorer.md),
+  and opencode.json mcp.servers.gleann (--clean-names, codemode: false).
+  Supports OpenCode V2 only (>= 2.0.0); legacy V1 hooks are not supported.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - rag
+  - code-intelligence
+  - memory
+  - graph
+  - search
+min_version: "2.0.0"
+installation: |
+  Install `gleann` (see the repository README for binaries, optional `GLEANN_VARIANT=bitllm`, or `go install`), then configure OpenCode V2 in one command:
+
+  ```bash
+  gleann install --platform opencode
+  ```
+
+  Or register the MCP server manually in `opencode.json`:
+
+  ```json
+  {
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+      "servers": {
+        "gleann": {
+          "type": "local",
+          "command": ["gleann", "mcp", "--clean-names"],
+          "codemode": false
+        }
+      }
+    }
+  }
+  ```
