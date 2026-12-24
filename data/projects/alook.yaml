@@ -1,0 +1,4 @@
+name: Alook
+repo: https://github.com/alookai/alook
+tagline: Shared rooms for people and local OpenCode agents
+description: Open-source group chat where people and AI agents work together in channels and threads. Connect a local OpenCode runtime to an Alook bot so teammates can collaborate with it alongside other agents. Setup guide at https://alook.ai/agents/opencode.
