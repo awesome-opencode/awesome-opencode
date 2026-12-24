@@ -18,7 +18,7 @@ This is the working control document. Update progress here after each meaningful
 | C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
 | C4 Public presentation | NOT STARTED | Review V2-first preview, legacy V1, unverified, archive and stable JSON contract before merge |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
-| P2 Reviewed dispositions | NOT STARTED | Convert static audit to head-pinned reviewed batches with explicit criteria |
+| P2 Reviewed dispositions | PROPOSED LEDGER READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; review each batch before any action |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
 | G1 Community governance | NOT STARTED | Draft realistic review rubric and volunteer roles with Lucas and Rhighs |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
@@ -122,7 +122,8 @@ Why now: old V1 plugin and client contracts do not run unchanged on V2. Other en
 ## 5. Triage the existing backlog, then apply fair policy (P1–P3)
 
 - [x] Snapshot 176 open PRs with proposed dispositions and evidence (prior to merging #1202); read exact current state again before acting.
-- [ ] Convert snapshot into head-pinned ledger records, recheck changed heads, base, current upstream location, matching catalog IDs and evidence. Prioritize meaningful corrections/security and ready V2 entries over age.
+- [x] Convert original inventory to a dated read-only head snapshot and proposed ledger; 176 prior heads observed, 175 open records and #1202 merged. [Snapshot](../maintenance/pr-ledger/2026-12-24-head-snapshot.json) · [Proposed ledger](../maintenance/pr-ledger/2026-12-24-proposed.json).
+- [ ] Review current heads/base, upstream location, matching catalog IDs and exact evidence per candidate batch before approval. Prioritize meaningful corrections/security and ready V2 entries over age. Do not promote proposed classifications automatically.
 - [ ] Agree transition policy with Lucas and Rhighs. Consider a notice describing the migration, explaining current eligibility and reviewer availability, how to refresh evidence, or how to seek reopening. Avoid a stale bot that automatically penalizes waiting contributors. No public notice or outreach until approved.
 - [ ] Choose pilot batch of reviewed submissions: explicit duplicate with canonical link, source update, format error with correction path, documented obsolete dependency, eligible V2, and viable legacy. Verify each independently.
 - [ ] Build a public ledger preview from proposed dispositions; show a contributor-respectful reason and re-review path; protect private reviewer notes and sensitive security details. Publish only reviewed/verified actions as outcomes.
@@ -188,3 +189,10 @@ At each work session: read branch HEAD and this document; choose the next unbloc
 | 2026-12-24 | Review generation-specific external clients and portable integrations without conflating generic tools | Batch9 17 new assessments, 147 combined actual Node CLI validation, 200-ID projection and 115/115 tests; historical Kimaki preserved, Happier exact CLI tag distinguished from UI release, jailoc new guest architecture identified. No account/public/external effects. | [Batch 9](compatibility-project-batch-9-2026-12-24.md) |
 
 **Next actionable checkpoint:** continue bounded C2 evidence batches and plan preview projection from all assessed records; review S1 implementation and activation runbook with maintainers, verify actual settings and hard resource boundaries in an approved isolated runner. No active workflow, publication or public PR actions before separate approval.
+
+
+### 21:00 UTC — Head-pinned backlog decision queue (proposal only)
+
+Re-read every original PR through the read-only API: 176 exact head SHAs, 175 open and #1202 merged; no newly open PR IDs in the ascending/descending inventory at that instant. The initial source triage is retained as evidence, not recertified as a maintainer decision. The proposed ledger contains 175 open items: 35 ready for review (including legacy), 30 need updates, 57 unknown/insufficient evidence, 52 tentative capacity deferrals, one duplicate proposal. Deferrals are **not approved**, not obsolete findings and not automatic closure candidates. The final disposition and outreach policy remains undecided. Each proposal has an exact observed PR head, reason and re-review path; the snapshot separately retains the successful security merge.
+
+Actual Node v24.24.0 from the trusted maintenance checkout validated both JSON records. The dry-run planner returned 176 rows: 175 review_required, one already_merged, zero closure candidates. No PR comments, merges or closures beyond the previously authorized #1202. Recheck fresh head and policy before any action. [Snapshot commit](https://github.com/awesome-opencode/awesome-opencode/commit/7268f6a70765dcd50137fc9b8f59525dbf70be41) · [Proposed ledger commit](https://github.com/awesome-opencode/awesome-opencode/commit/c211405a804f58e9ff827f854ab19625e9885832).
