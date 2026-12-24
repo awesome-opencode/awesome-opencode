@@ -1,0 +1,4 @@
+name: opencode-insights
+repo: https://github.com/tim-hilde/opencode-insights
+tagline: /insights command that turns your session history into an HTML report on how you use OpenCode
+description: Adds an /insights slash command that reads your OpenCode session history, extracts per-session facets with an LLM (cached between runs), and generates a self-contained HTML report plus a diffable insights.json. Supports OpenCode V1 and V2.
