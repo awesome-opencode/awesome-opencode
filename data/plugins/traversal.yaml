@@ -1,0 +1,25 @@
+name: Traversal
+repo: https://github.com/InteractionLabs/traversal-plugins
+tagline: Investigate production incidents and find root causes with Traversal, from your OpenCode agent
+description: >-
+  Connects OpenCode to Traversal's remote MCP server, so your agent can investigate production incidents
+  across your metrics, logs, traces and deployments, follow up on findings, and share the report.
+  It also adds skills that show the agent how to run and follow up on investigations.
+  Signs in with your Traversal account, or uses an API key from TRAVERSAL_API_KEY.
+  OpenCode V2 only.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - observability
+  - incident-response
+  - sre
+homepage: https://docs.traversal.com/using-traversal/mcp
+installation: |
+  Install the plugin and sign in:
+
+  ```sh
+  opencode plugin add @traversal/opencode
+  opencode mcp auth traversal
+  ```
