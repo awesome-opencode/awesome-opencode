@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 19:30 UTC  
+**Last updated:** 2026-12-24 19:36 UTC  
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -38,7 +38,7 @@ Why first: a public directory receives untrusted data and amplifies links to exe
 - [x] Independently verify affected dependency ranges and actual repository call sites.
 - [x] Independently verify official package integrity, validate 206 YAML files, regenerate identical README and 200-item JSON from authenticated source snapshot without contributor lifecycle scripts.
 - [x] Merge only reviewed security #1202 at the expected head; re-read main and confirm patch installed in lock. Main bb95bd0c.
-- [ ] Synchronize maintenance branch with current main, preserving audit work and documented provenance; rerun tests at new base.
+- [x] Synchronized maintenance with main at [3466f2a6](https://github.com/awesome-opencode/awesome-opencode/commit/3466f2a62294cf1a276efe57a2d537dbf13a509e); actual two-parent merge verified, only package manifest/lock changed, 29/29 maintenance tests and 206/206 YAML validations passed; regenerated README and 200-item registry byte-identical.
 - [ ] Review all repository workflows, dependency install steps, repository permissions, branch protections and expected checks (report inaccessible settings as unknown).
 - [ ] Design a trusted base-version validator that consumes only constrained PR data. Never execute PR code in a privileged context. Use minimally scoped read tokens, do not expose secrets to untrusted content, and keep publish and review separate.
 - [ ] Remove interpolation of changed filenames into shell code. Use a structured path list, strict paths and Node argument handling without shell interpolation. Add fixtures for unexpected characters, traversal, symlinks and unexpected categories/files.
@@ -135,6 +135,7 @@ Two maintainers cannot provide comprehensive continuous security assurance for h
 | Date | Decision | Evidence / why | State |
 |---|---|---|---|
 | 2026-12-24 | Separate audit and implementation branch | Lucas requested staged design and no early closure of backlog | Implemented |
+| 2026-12-24 | Synchronize security baseline without losing audit history | Actual Git merge, exact parent ancestry and tree verified; js-yaml 4.3.2 lock matches main; tests and generated outputs unchanged | Complete, [3466f2a6](https://github.com/awesome-opencode/awesome-opencode/commit/3466f2a62294cf1a276efe57a2d537dbf13a509e) |
 | 2026-12-24 | Keep legacy V1 accessible | Lucas explicitly wants separate searchable legacy catalog; V2 new APIs | Agreed, views prototype only |
 | 2026-12-24 | Start with security #1202 | Reviewed advisories, integrity match, 206 YAML validated and unchanged generated artifacts; Lucas approved merging | Merged independently, main bb95bd0c |
 | 2026-12-24 | One stable canonical catalog; separate projections | Current 200-item JSON and generated README are useful contracts; don't break downstream consumers | Proposed, implementation review |
@@ -147,4 +148,4 @@ Two maintainers cannot provide comprehensive continuous security assurance for h
 
 At each work session: read branch HEAD and this document; choose the next unblocked task (security first), scope from evidence, work on the maintenance branch, run relevant tests, verify exact committed artifacts; record updated counters, checkboxes and one decision/outcome with link. Maintain chronological audit evidence. Do not mark tests, decisions, removals or merges that weren't performed. Update this document only as progress changes; preserve historical snapshots. Stop and ask Lucas only for a genuine policy/approval decision or unavoidable blocker. No production changes beyond the independently authorized security patch until their separate review.
 
-**Next actionable checkpoint:** update branch base with main security patch and design/test trusted CI intake. Then structured assessment migration and first V2/legacy review batch.
+**Next actionable checkpoint:** design/test trusted CI intake on the maintenance branch. Then structured assessment migration and first V2/legacy review batch.
