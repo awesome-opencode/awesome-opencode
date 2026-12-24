@@ -1,0 +1,26 @@
+name: opencode-sync
+repo: https://github.com/zhongpingyong/opencode-sync
+tagline: Sync selected OpenCode conversations and their generated files between machines via a private Git repo you own.
+description: >-
+  OpenCode V2 plugin (/ocsync) that syncs selected conversations — including
+  their child sessions — and the files generated in them between your machines,
+  through a central Git repository you own (for example a private GitHub repo).
+  No cloud service and no account. Works in the desktop app and the terminal
+  TUI, with per-push file modes (session or whole directory), sanitize-on-export,
+  stable project mappings, and additive pulls that never delete local sessions.
+scope:
+  - global
+tags:
+  - sync
+  - sessions
+  - multi-device
+  - git
+  - backup
+  - privacy
+min_version: "2.6.6"
+installation: |
+  ## Install
+  ```sh
+  opencode plugin add github:zhongpingyong/opencode-sync
+  ```
+  Restart OpenCode or start a new session, then run `/ocsync init` and point it at a **private** Git repository.
