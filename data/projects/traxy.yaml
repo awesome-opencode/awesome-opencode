@@ -1,0 +1,5 @@
+name: traxy
+repo: https://github.com/traxy-ai/traxy-plugin
+homepage: https://traxy.ai
+tagline: AI GTM engine for B2B teams with remote MCP server for ICP prospecting and LinkedIn and email outbound
+description: traxy agents find the buyers already talking about what you sell. Connect via remote Streamable HTTP MCP (https://api.traxy.ai/api/v1/mcp, OAuth) or npx -y traxy-mcp to find B2B leads, research prospects, and prepare LinkedIn and email outbound with optional per-message approval and automatic opt-out handling.
