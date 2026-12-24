@@ -1,0 +1,12 @@
+name: TokenOps
+repo: https://github.com/theagentplane/tokenops
+tagline: See which prompts used up your limit, why, and what to change
+description: Adds /tokenops-doctor, which reads opencode's local session database and lists the most expensive prompts, the cause of each (such as an expired cache after a break, or large new input) and a suggested change. The report makes no model call. An optional saver mode, off by default, adds hooks that act on those findings. Runs locally and needs Python 3.9+. OpenCode V1 only.
+min_version: "1.3.11"
+homepage: https://github.com/theagentplane/tokenops/tree/stable/integrations/opencode
+installation: |
+  ```bash
+  git clone -b stable https://github.com/theagentplane/tokenops
+  opencode plugin "$PWD/tokenops/integrations/opencode" -g
+  ```
+  Restart opencode, then run `/tokenops-doctor`.
