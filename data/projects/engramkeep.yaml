@@ -1,0 +1,19 @@
+name: Engramkeep
+repo: https://github.com/strangerforge/engramkeep
+tagline: Zero-dependency local-first Markdown memory & MCP server shared across OpenCode and 9 other AI coding agents
+description: Local-first, Markdown-native persistent memory and troubleshooting fix registry running on the Python standard library alone. Works across OpenCode (via one-command `engramkeep install --apply` MCP & AGENTS.md integration) alongside Claude Code, Codex, Cursor, Windsurf, Gemini CLI, and Antigravity. Includes budget-bounded context packing, BM25 bilingual search (95.6% top-1 benchmark), SHA-256 hash-chained audit logs, secret redaction, optional encryption, and a local loopback dashboard.
+scope:
+  - global
+  - project
+tags:
+  - memory
+  - mcp
+  - markdown
+  - local-first
+  - python
+homepage: https://pypi.org/project/engramkeep/
+installation: |
+  ```bash
+  pipx install engramkeep
+  engramkeep install --apply
+  ```
