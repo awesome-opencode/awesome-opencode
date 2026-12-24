@@ -1,0 +1,14 @@
+name: Termexo
+repo: https://github.com/gemron/Termexo
+tagline: Run OpenCode beside other coding CLIs and return to the terminal that needs input.
+description: >-
+  Termexo runs OpenCode in a local terminal on Windows, macOS, and Linux.
+  A floating desktop panel shows which session needs attention. Its optional
+  MCP server lets OpenCode list terminals and read their output. Termexo
+  generates the matching MCP configuration for OpenCode V1 and V2.
+homepage: https://www.termexo.com/
+installation: |
+  1. Install the OpenCode CLI and download [Termexo](https://github.com/gemron/Termexo/releases/latest).
+  2. Open a project folder in Termexo and start an OpenCode terminal.
+  3. For MCP access, enable the local server and automatic connection under Settings → AI control (MCP), allow terminal access, then start a fresh OpenCode terminal.
+  4. Ask OpenCode to list the running terminals in the current workspace.
