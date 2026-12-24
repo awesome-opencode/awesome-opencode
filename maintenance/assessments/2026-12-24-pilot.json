@@ -1,0 +1,1240 @@
+[
+  {
+    "schema_version": 1,
+    "type": "agents",
+    "product_id": "opencode-agents",
+    "repo_url": "https://github.com/darrenhinde/opencode-agents",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.x; exact minimum unknown",
+        "reason": "The current maintainer documentation explicitly targets OpenCode V1. The published v0.7.1 source includes actual agent frontmatter and manifest paths for agent/command/skill and optional plugin/tool files; the full bundle has not been runtime tested.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+            "note": "The post-release main README says this version targets OpenCode v1 and an upcoming release will replace much of it."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/e8497372eb16ea0e93c251aabac3b96cd82c7c16/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "note": "v0.7.1 tagged manifest lists OpenCode agent, command, context, plugin, tool and skill paths."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/releases/tag/v0.7.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "note": "v0.7.1: January 30 GitHub release; later main V1 target statement is not part of this tag; npm install artifact not verified."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/e8497372eb16ea0e93c251aabac3b96cd82c7c16/.opencode/agent/core/openagent.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "note": "Tagged V1-era source contains an actual primary agent definition, frontmatter, model/tool configuration, and instructions in OpenCode's agent directory; no runtime pass."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "The current suite is deliberately advertised for V1; no V2 edition or full-suite validation found. Its file-only agents/skills could remain usable, so do not equate the target statement with proof all components fail under V2.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+            "note": "Maintainer announces future release; no present V2 support claim."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "note": "Official V2 migration contract: V1 plugin implementations do not load unchanged; supported existing agent, command, skill and other .opencode files remain compatible. Current docs observed, not a version-pinned runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "The listed name redirects to OpenAgentsControl; same GitHub repo ID, not an abandonment signal. Upstream announces a coming migration; preserve stable ID and separately re-review its canonical link and new release.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/darrenhinde/OpenAgentsControl",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+          "note": "GitHub lookup of original darrenhinde/opencode-agents resolved to darrenhinde/OpenAgentsControl. Repository ID 1038251341; archived=false; observed default tip 1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590 (2026-10-19)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+          "note": "Current upstream targets V1 pending future change."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "agent-skills-jdt",
+    "repo_url": "https://github.com/joshuadavidthomas/opencode-agent-skills",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.0.110+ (author requirement)",
+        "reason": "v0.7.0 is a V1 server hook plugin, not merely a file-only skill pack. Maintainer requires OpenCode 1.0.110 or later; newer point versions not independently tested.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "Tagged install docs specify v1.0.110+ and singular plugin config; maintenance-only behavior explained."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "Tagged package points to src/plugin.ts and uses @opencode-ai/plugin ^1.0.115."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "Source exports V1 SkillsPlugin with chat.message and session.compacted hooks."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/releases/tag/v0.7.0",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "v0.7.0: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Tagged v0.7.0 entrypoint implements V1 plugin hooks only. Official migration says V1 plugin implementations do not run unchanged on V2. This does not imply standard skills themselves are incompatible.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "V1 Plugin hook implementation; no V2 id/setup entrypoint in this declared package entry."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+            "note": "Main src/plugin.ts; V1 API dependency only."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "note": "Official V2 migration contract: V1 plugin implementations do not load unchanged; supported existing agent, command, skill and other .opencode files remain compatible. Current docs observed, not a version-pinned runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Maintenance-only; native skill discovery replaces the ordinary use case, but extra semantic matching, injection and skill tooling remain. Retain as specialized legacy rather than recommend to ordinary V2 users.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/joshuadavidthomas/opencode-agent-skills",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "8afdbe1b42cdb336482b4b06fd351c0c8f6fe942",
+          "note": "Repository remains unarchived. Repository ID 1104796307; archived=false; observed default tip 8afdbe1b42cdb336482b4b06fd351c0c8f6fe942 (2026-10-28)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/joshuadavidthomas/opencode-agent-skills/blob/4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "4376caa7fbf6d4d01dcb6a3f77ab0652f0f8622f",
+          "note": "Upstream explicitly describes maintenance mode and prefer built-in skills for most users."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "agent-memory",
+    "repo_url": "https://github.com/joshuadavidthomas/opencode-agent-memory",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Current v0.3.1 requires V2; root source re-exports a V2 Plugin.define entrypoint and package has no V1 server hook entry. Older versions not assessed.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "Tagged requirements specify v2.0.12 or later."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "V2 @opencode/plugin Plugin.define with id and setup."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "Exports default/server dist/index.js with V2 dependency."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.0.12+ (author requirement)",
+        "reason": "v0.3.1 requires OpenCode v2.0.12+ in tagged docs; package and V2 source corroborate. Experimental; no runtime smoke test or package artifact verification.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "Tagged README specifies requirement and pinned package installation."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "V2 Plugin.define entrypoint implements setup."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/releases/tag/v0.3.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+            "note": "v0.3.1: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived experimental memory plugin; global memory, journal and local embedding functionality are documented. Assess privacy/governance separately; this is not a security certificate.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/joshuadavidthomas/opencode-agent-memory",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+          "note": "Observed tagged HEAD and repository state. Repository ID 1119661983; archived=false; observed default tip a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1 (2026-11-03)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/joshuadavidthomas/opencode-agent-memory/blob/a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a6d1c78abd2ff2daf1f9cfefb949dc23f4ca6ff1",
+          "note": "Experimental status and memory/journal semantics documented."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "honcho",
+    "repo_url": "https://github.com/plastic-labs/opencode-honcho",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.x; exact floor unverified",
+        "reason": "Tagged v0.3.1 explicitly includes V1 hook-map server() and V2 definition in one package. Exact V1 minimum not declared; development type package is ^1.18.23, not a proven host range.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Tagged README documents both generations and their plugin configuration."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/src/server.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Default object combines V2 definition and V1 server function."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Exports ./server and ./tui; contains development dependencies for both APIs."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x; exact floor unverified",
+        "reason": "Same tagged v0.3.1 source has V2 setup runtime and documented server/TUI targets; dev type dependency ^2.0.16 is not a confirmed minimum.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Tagged docs describe V2 package layout and compatibility."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/src/server.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Dual adapter, V2 uses id/setup."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/src/v2/runtime.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "Native V2 setup implementation and session runtime."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/plastic-labs/opencode-honcho/releases/tag/v0.3.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+            "note": "v0.3.1: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Current dual integration; cloud/self-hosted memory, session content and network/credential handling warrant enhanced review. Only compatibility entrypoints were checked.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/plastic-labs/opencode-honcho",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+          "note": "Repository unarchived; observed recent published tag. Repository ID 1204398241; archived=false; observed default tip d9dd5182fccf1912d2c029ec10f9451203d594ae (2026-12-16)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/plastic-labs/opencode-honcho/blob/d9dd5182fccf1912d2c029ec10f9451203d594ae/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "d9dd5182fccf1912d2c029ec10f9451203d594ae",
+          "note": "Deployment and configuration documentation."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "envsitter-guard",
+    "repo_url": "https://github.com/boxpositron/envsitter-guard",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.18.29+ (author requirement)",
+        "reason": "Tagged v0.1.1 has a real V1 server() adapter and explicitly documents minimum OpenCode 1.18.29. Does not certify guard coverage or prevention of secrets exposure.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "Tagged docs specify V1 1.18.29+ and generation-specific adapter."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "Default object imports and exports actual V1 serverV1 and V2 setupV2."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/boxpositron/envsitter-guard/releases/tag/v0.1.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "v0.1.1: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.0.32+ (author requirement/peer)",
+        "reason": "Tagged v0.1.1 documents V2 2.0.32+ and exports V2 setup method; manifest has optional V2 peer minimum. Guard policy/behavior not independently tested.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "Tagged docs specify V2 2.0.32+ and author-described fixture tests."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "Dual default object includes distinct setupV2."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+            "note": "V2 peer requirement >=2.0.32 and V1 dependency."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived; guard touches secrets and tool permissions, so enhanced review is appropriate. No claim that this guard blocks every operation or prevents credential exposure.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/boxpositron/envsitter-guard",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+          "note": "Repository unarchived at release tip. Repository ID 1132721961; archived=false; observed default tip f68281ac2188ec73d620d89ccfc24d391da00cfe (2026-10-29)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/boxpositron/envsitter-guard/blob/f68281ac2188ec73d620d89ccfc24d391da00cfe/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "f68281ac2188ec73d620d89ccfc24d391da00cfe",
+          "note": "Scope of guarded file access and version-specific permission hook differences."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "opencode-mission-control",
+    "repo_url": "https://github.com/nigel-dev/opencode-mission-control",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Version 2.0.1 explicitly does not run on OpenCode V1. Keep any prior v1-compatible releases as separately reviewed historical options, not inferred current support.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "Tagged README explicitly says Mission Control 2.0 requires V2 and V1 is no longer supported."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/src/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "Native V2 Plugin.define entrypoint."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/releases/tag/v2.0.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "v2.0.1: GitHub release tag v2.0.1; source package manifest has semantic-release placeholder version 0.1.0, actual npm artifact not checked."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x; author-tested 2.3.0",
+        "reason": "Version 2.0.1 uses native V2 sessions and Plugin.define. Maintainer reports live checks on OpenCode 2.3.0; no independent runtime test, and exact minimum not established.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "Tagged documentation identifies V2-only host and reports macOS verification on 2.3.0; tmux no longer part of current architecture."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/src/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "Native Plugin.define id/setup resolves project context."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+            "note": "Manifest uses V2 plugin/client ^2.3.0; source version placeholder."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Current plugin architecture uses native OpenCode sessions, not old tmux/per-job servers. Listing description needs a version-aware rewrite.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/nigel-dev/opencode-mission-control",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a2d6793e4418643ae03ba5b5b55f0de33963d13f",
+          "note": "Unarchived; one newer default branch commit after release observed. Repository ID 1151420398; archived=false; observed default tip a2d6793e4418643ae03ba5b5b55f0de33963d13f (2026-11-21)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/nigel-dev/opencode-mission-control/blob/3b7cce4dbf0002c49260bbcfad567d45847f3e81/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "3b7cce4dbf0002c49260bbcfad567d45847f3e81",
+          "note": "Tagged migration section explicitly removes tmux dependency and V1 support."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "dynamic-context-pruning",
+    "repo_url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.18.29+ (peer floor)",
+        "reason": "Tagged 3.2.2 is not V2-only: default object includes V1 server hook, and contributor docs retain V1 server/TUI integration; V1 peer >=1.18.29. Exact installed artifact/behavior not verified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "Default export combines id, V2 setup and V1 server."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/CONTRIBUTING.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "Documents both V1 and V2 integration and local test sandbox."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "V1 peer dependency >=1.18.29 plus V2 dev types."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x; permission ask requires 2.0.29+",
+        "reason": "Tagged 3.2.2 README documents V2 installation and source implements separate V2 setup. V2 permission ask requires >=2.0.29, per explicit source check; dev dependency floor does not prove fully working earlier releases.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "Documents V2 install and continuing plugin availability."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "Dual entrypoint exports V2 setup and V1 server."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/lib/v2/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "V2 implementation has explicit permission gating/version-dependent feature caveats."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/releases/tag/v3.2.2",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+            "note": "v3.2.2: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Development has slowed, with new work prioritized in Sleev, but DCP remains available for OpenCode plugin users. Do not equate successor with full incompatibility or remove the niche entry automatically.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+          "note": "Repository unarchived at recent tagged commit. Repository ID 1100215974; archived=false; observed default tip 4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a (2026-12-03)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning/blob/4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "4ceee97d8ad7dc1b776f13128a9e9a5fdd8d0d0a",
+          "note": "Maintainer says new development prioritizes Sleev but existing DCP remains available."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "oh-my-opencode",
+    "repo_url": "https://github.com/code-yeongyu/oh-my-opencode",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.x; legacy edition and later dual source; exact floor unverified",
+        "reason": "Assess the OpenCode plugin edition, not standalone OmO Native. Historical tagged 4.19.4 uses V1 PluginModule and server only; newer 5.1.184 tagged source retains V1 server alongside V2 setup. Actual npm edition artifacts and host minimums not verified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/b072d279110bdda2c6ac2525d0d24dc54d16148a/packages/omo-opencode/src/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b072d279110bdda2c6ac2525d0d24dc54d16148a",
+            "note": "Tagged 4.19.4 source exports V1 PluginModule.server and default pluginModule only."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/b072d279110bdda2c6ac2525d0d24dc54d16148a/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b072d279110bdda2c6ac2525d0d24dc54d16148a",
+            "note": "Tagged 4.19.4 root package depends on @opencode-ai/plugin 1.15.13."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/packages/omo-opencode/src/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "Tagged 5.1.184 plugin adapter retains server and adds setup."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/docs/guide/installation.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "Tagged docs still describe Ultimate as OpenCode plugin and Native separately."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x plugin edition; exact floor/published package unverified",
+        "reason": "The Ultimate OpenCode plugin adapter at source tag 5.1.184 exports V2 setup alongside V1 server, and root source builds that adapter. This is source compatibility only: latest README highlights standalone native omo-ai, not the OpenCode plugin; installed npm version/edition and minimum host not verified. Old 4.19.4 adapter is V1-only.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/packages/omo-opencode/src/index.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "Tagged adapter explicitly merges V1 plugin module with V2 server setup."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/script/build-nodes.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "Source build graph includes packages/omo-opencode/src/index.ts."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/docs/guide/migrating-from-opencode.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "Tagged upstream migration describes old plugin edition and separate native standalone command."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.184",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "note": "v5.1.184: GitHub release/tag source verified; native artifacts and separate OpenCode npm package version not inspected."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Original repo URL redirects to oh-my-openagent (same repo ID). Native omo-ai is the lead product, while the monorepo retains Ultimate OpenCode plugin adapter. Keep ID; label editions and pin re-reviewed install path rather than conflate native and plugin.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "13d5daea7a0b6f1f700ca64f97a65e059fb2c09c",
+          "note": "GitHub lookup of original code-yeongyu/oh-my-opencode resolves to code-yeongyu/oh-my-openagent. Repository ID 1108837393; archived=false; observed default tip 13d5daea7a0b6f1f700ca64f97a65e059fb2c09c (2026-12-24)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/docs/guide/installation.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+          "note": "Tagged guide distinguishes Ultimate and Native installation targets."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "bro",
+    "repo_url": "https://github.com/luchasarie/bro-skill",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.x file-based skill; exact floor unverified",
+        "reason": "This is a file-only agent skill plus generated slash-command Markdown, not a native V1 plugin. Source writes OpenCode global skill and command paths documented by V1 and retained for V2. No exact host minimum or runtime smoke test.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/SKILL.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+            "note": "Pinned source is plain SKILL.md frontmatter/body."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/install.sh",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+            "note": "Pinned installer copies skill and emits Markdown command wrapper; no OpenCode plugin API imports."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+            "note": "OpenCode skill/command paths documented; no release or minimum declared."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x file-based skill/command",
+        "reason": "File-based skill/command contract is retained in V2; the old singular command path is explicitly supported by V2 migration. No native plugin port required. This assesses file format compatibility, not installer execution.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/SKILL.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+            "note": "Pinned source uses ordinary skill frontmatter/body."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/install.sh",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+            "note": "Writes skill and either command or commands directory wrappers, with $ARGUMENTS."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "note": "Official V2 migration contract: V1 plugin implementations do not load unchanged; supported existing agent, command, skill and other .opencode files remain compatible. Current docs observed, not a version-pinned runtime test."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/skills/",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "note": "Official OpenCode native skill discovery is a file-based surface, not a V1 plugin API; the migration guide confirms V2 keeps existing skill and command discovery."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived; no GitHub release page entry observed, so use source revision rather than an unpinned install script for any future review. Reclassify as skill/resource if maintainers choose; preserve current ID.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/luchasarie/bro-skill",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+          "note": "Source tip observed; GitHub releases page has no releases. Repository ID 1312316590; archived=false; observed default tip 6c08e7ee5eb8ef8b9bf0588d400170654abc256b (2026-10-12)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/luchasarie/bro-skill/blob/6c08e7ee5eb8ef8b9bf0588d400170654abc256b/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+          "note": "One-file skill documented."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "codenomad",
+    "repo_url": "https://github.com/NeuralNomadsAI/CodeNomad",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Current stable CodeNomad 2.0.7 explicitly requires OpenCode V2 and the Rust admission minimum rejects old normal version numbers. Older CodeNomad 1.x is not assessed.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/blob/b4b502698a0380a0ba8cf65ecda2a654a94683e3/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+            "note": "Tagged stable release requires OpenCode V2 2.4.2+."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/blob/b4b502698a0380a0ba8cf65ecda2a654a94683e3/packages/server-rs/src/opencode/admission.rs",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+            "note": "MINIMUM_VERSION=2.4.2 and version admission check; newer/custom labels require contract checks."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.4.2+ (stable v2.0.7); 2.6.7 recommended; head requires 2.6.7",
+        "reason": "Stable release v2.0.7 requires OC V2 >=2.4.2, recommends 2.6.7; current default-branch v2.1.0 docs require 2.6.7. Tagged Rust client admission source corroborates lower stable floor; no live host test.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/blob/b4b502698a0380a0ba8cf65ecda2a654a94683e3/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+            "note": "Tagged stable 2.0.7 docs separate minimum 2.4.2 and recommended 2.6.7."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/blob/b4b502698a0380a0ba8cf65ecda2a654a94683e3/packages/server-rs/src/opencode/admission.rs",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+            "note": "Tagged source explicitly enforces 2.4.2 minimum and HTTP contract checks."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/blob/68c3444ebc19046bf75200979bbad84dfb27f251/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "68c3444ebc19046bf75200979bbad84dfb27f251",
+            "note": "Default-branch head 2.1.0 documentation raises minimum to 2.6.7; this is not the stable release."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.0.7",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+            "note": "v2.0.7: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active external client, not native plugin. Existing catalog minVersion 2.1.2 needs version-qualified correction. Confirm published artifacts before recommending a package; preserve ID.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "68c3444ebc19046bf75200979bbad84dfb27f251",
+          "note": "Unarchived, current default branch differs from stable release. Repository ID 1087925615; archived=false; observed default tip 68c3444ebc19046bf75200979bbad84dfb27f251 (2026-12-24)."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.0.7",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "b4b502698a0380a0ba8cf65ecda2a654a94683e3",
+          "note": "v2.0.7: GitHub release page and tag-to-commit were checked; no package/artifact downloaded or runtime test."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "opencode-profile-router",
+    "repo_url": "https://github.com/leolaurindo/opencode-profile-router",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Archived wrapper currently pins OpenCode 2.0.27. Prior V1 support is plausible but no current separately version-pinned evidence; do not infer unsupported solely from archiving.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/.opencode-version",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+            "note": "Current pinned source only states 2.0.27."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+            "note": "README says no longer maintained and describes V2 behavior; V1 current support not established."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.0.27 (archived source pin)",
+        "reason": "Archived source revision documents compatibility with its .opencode-version pin 2.0.27; source wrapper routes through actual installed OpenCode binary and profile environment. No claim of compatibility with later V2 releases or independent runtime.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/.opencode-version",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+            "note": "Exact pinned source declares 2.0.27."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/opencode-router",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+            "note": "Shell wrapper selects OpenCode executable/profile configuration; not native plugin."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+            "note": "Maintainer documents V2 selector and pin."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "archived",
+      "reason": "GitHub reports archived=true and README explicitly says no longer maintained. Native multi-account/per-agent permissions cover many cases, but routing paths and isolation remain historical use cases.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/leolaurindo/opencode-profile-router",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+          "note": "Archived flag verified. Repository ID 1211188477; archived=true; observed default tip fb4d393f2c91445029cf9dc5823b47d05f95c3ed (2026-12-05)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/leolaurindo/opencode-profile-router/blob/fb4d393f2c91445029cf9dc5823b47d05f95c3ed/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "fb4d393f2c91445029cf9dc5823b47d05f95c3ed",
+          "note": "Author announces end of maintenance and remaining niche."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "opencode-handoff-p2p",
+    "repo_url": "https://github.com/Eldorado-ling/opencode-handoff-p2p",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Listed P2P workflow relies on service-generated share URLs; upstream says current sharing service and existing links were retired globally, so old clients cannot restore the listed workflow. Local protocol verification is historical only.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p/blob/a14c0302811232ef79bffe524ede57e34f181d80/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+            "note": "Maintainer October 30 status records service retirement; no local JSON export migration."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p/blob/a14c0302811232ef79bffe524ede57e34f181d80/SKILL.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+            "note": "Pinned skill specifically validates share URLs and relies on share workflow."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "v1.19.1",
+            "note": "OpenCode v1.19.1 release explicitly discontinued session sharing, existing share links and share commands; importing from share URLs is no longer supported."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "The required sharing service is unavailable and the project has not implemented the replacement local-export handoff. A skill may still load in V2, but that is not functioning session handoff.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p/blob/a14c0302811232ef79bffe524ede57e34f181d80/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+            "note": "Upstream calls old share URLs/flow historical and unimplemented replacement."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p/blob/a14c0302811232ef79bffe524ede57e34f181d80/SKILL.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+            "note": "Pinned skill shows dependency on historical share URLs."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "v1.19.1",
+            "note": "OpenCode v1.19.1 release explicitly discontinued session sharing, existing share links and share commands; importing from share URLs is no longer supported."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "superseded",
+      "reason": "Repository not technically archived, but its central integration is retired and retained as historical protocol/validator. Keep as historical archive, not current or recommended legacy.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+          "note": "Repository unarchived; no GitHub release observed. Repository ID 1261420353; archived=false; observed default tip a14c0302811232ef79bffe524ede57e34f181d80 (2026-10-30)."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/Eldorado-ling/opencode-handoff-p2p/blob/a14c0302811232ef79bffe524ede57e34f181d80/README.md",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "a14c0302811232ef79bffe524ede57e34f181d80",
+          "note": "Author status explicitly identifies historical flow and missing migration."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.1",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "v1.19.1",
+          "note": "OpenCode v1.19.1 release explicitly discontinued session sharing, existing share links and share commands; importing from share URLs is no longer supported."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "feega",
+    "repo_url": "https://github.com/andreabuttarelli/feega",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 1.x; exact floor unverified",
+        "reason": "App release-v0.7.1 includes nested opencode-feega 0.1.0 source with V1 server() implementation. Docs explicitly cover V1 config. Dev type ^1.19.6 not proven host minimum; standalone npm package publication not verified.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Tagged nested plugin documents OpenCode 1 and 2."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Nested plugin is version 0.1.0, separate from Feega app tag; both type API dependencies."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Actual V1 server hook registers Feega start/stop tools."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": "OpenCode 2.x; exact floor unverified",
+        "reason": "Same app release tag includes nested source V2 setup hook and V2 install documentation. Dev types ^2.4.5 are not proof of minimum host version. npm artifact publication, hosted MCP behavior and runtime are unverified.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Tagged docs describe V2 local plugin and separate remote MCP path."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/src/plugin.ts",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Actual V2 id/setup registers start/stop tools; separate V1 server() coexists."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/andreabuttarelli/feega/blob/86b2b6d218183dab5e8a8bea4c104b7863b822eb/plugins/opencode/package.json",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "Nested plugin manifest 0.1.0 with V1 and V2 type dependencies."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/andreabuttarelli/feega/releases/tag/release-v0.7.1",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+            "note": "release-v0.7.1: Feega app tag release-v0.7.1, not proof of npm opencode-feega 0.1.0 publication; no artifacts fetched."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active visual editor project; desktop/app release and independently versioned OpenCode plugin differ. Retain project listing with precise subdirectory link and validate actual install artifact before recommendation.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/andreabuttarelli/feega",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "737389afb75fa643c15cb4592810a66cf37b19c3",
+          "note": "Repository unarchived; later default branch commit observed. Repository ID 1379606720; archived=false; observed default tip 737389afb75fa643c15cb4592810a66cf37b19c3 (2026-12-24)."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/andreabuttarelli/feega/releases/tag/release-v0.7.1",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "86b2b6d218183dab5e8a8bea4c104b7863b822eb",
+          "note": "release-v0.7.1: App release observed; nested package publication not independently verified."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "ditto",
+    "repo_url": "https://github.com/ohad6k/ditto",
+    "reviewed_at": "2026-12-24T20:18:40Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Original Ditto redirects to Emulo. Tagged v0.6.7 documents an OpenCode instruction-loading and log-extraction test without stating OpenCode major version. File installation is distinct from parser compatibility; do not claim V1 support without version evidence.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/ohad6k/emulo/blob/496d5a23e3b777df62cbd2ab7c38f47986d0f6f0/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+            "note": "Tagged source support matrix reports author tests of OpenCode instructions and SQLite/legacy JSON logs, no host version identified."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ohad6k/emulo/blob/5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe",
+            "note": "Default branch describes multi-agent standalone profile miner, not a native OpenCode plugin."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Generic AGENTS.md profile installation can remain compatible with V2, but full log extraction depends on host database layout. No separate V2 test/range established for this release; native plugin not implied.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/ohad6k/emulo/blob/496d5a23e3b777df62cbd2ab7c38f47986d0f6f0/README.md",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "revision": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+            "note": "Tagged support matrix does not give host version for log-extraction or instructions-loading result."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:18:40Z",
+            "note": "Official V2 migration contract: V1 plugin implementations do not load unchanged; supported existing agent, command, skill and other .opencode files remain compatible. Current docs observed, not a version-pinned runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "GitHub original Ditto URL resolves to active Emulo, same repo identity. Product is now standalone multi-agent profile miner; update name/category and isolate private-session/network risk assessment separately, not archive for rename.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ohad6k/emulo",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe",
+          "note": "GitHub lookup of original ohad6k/ditto resolves to ohad6k/emulo. Repository ID 1293528352; archived=false; observed default tip 5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe (2026-10-02)."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ohad6k/emulo/releases/tag/v0.6.7",
+          "observed_at": "2026-12-24T20:18:40Z",
+          "revision": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+          "note": "v0.6.7: Tagged release v0.6.7; release explicitly distinguishes host tests from release packaging checks."
+        }
+      ]
+    }
+  }
+]
