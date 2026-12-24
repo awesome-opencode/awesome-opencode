@@ -1,0 +1,4 @@
+name: One Dark Classic
+repo: https://github.com/navarasu/onedark.nvim
+tagline: One Dark in 6 styles, each with a light version, matching Neovim, VS Code and your terminal
+description: Six One Dark styles (Dark, Darker, Cool, Deep, Warm, Warmer). Each theme file holds a dark style and its light version, so OpenCode follows your system appearance. Generated from the onedark.nvim palette, so OpenCode matches the same theme in Neovim, VS Code, Sublime Text and terminals. Install steps in the README (AI coding CLIs section). Works with OpenCode V1 themes.
