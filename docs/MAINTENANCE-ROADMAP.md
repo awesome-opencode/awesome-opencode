@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 21:03 UTC
+**Last updated:** 2026-12-24 21:05 UTC
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -14,7 +14,7 @@ This is the working control document. Update progress here after each meaningful
 | S0 Dependency security | DONE | PR #1202 merged independently; main now locks js-yaml 4.3.2 |
 | S1 Trusted ingestion & CI | IN PROGRESS | Bounded immutable whole-catalog validation, SHA-bound artifact and literal editorial renderer tested (115/115); staged activation runbook complete. Live runner transport, resource/protection verification and editorial publication review remain open |
 | C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
-| C2 Compatibility evidence | IN PROGRESS | 183/200 individually assessed: 132 current V2, 18 confirmed V1 legacy, 17 V1-supported/V2-unknown, 3 archive, 13 assessed unverified; 17 unassessed. Actual Node v24.24.0 CLI validation passed with exact 200-ID projection; no upstream runtime checks |
+| C2 Compatibility evidence | FIRST PASS DONE | 200/200 individually assessed: 143 current V2, 20 confirmed V1 legacy, 18 V1-supported/V2-unknown, 3 archive, 16 assessed unverified; zero unassessed. Actual Node v24.24.0 schema validation and exact 200-ID dry-run projection passed; no upstream runtime checks or security certification |
 | C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
 | C4 Public presentation | NOT STARTED | Review V2-first preview, legacy V1, unverified, archive and stable JSON contract before merge |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
@@ -25,6 +25,7 @@ This is the working control document. Update progress here after each meaningful
 
 ### Existing evidence
 
+- [C2 twelfth/final project batch: 17 entries](compatibility-project-batch-12-2026-12-24.md), [structured records](../maintenance/assessments/2026-12-24-project-batch-12.json); all 200 individually assessed and validated on actual Node v24.24.0. All stable IDs preserved once in the dry-run views.
 - [Initial investigation and design](audit-2026-12-24.md)
 - [Published catalog: 200-row snapshot](catalog-audit-2026-12-24.tsv)
 - [C2 eleventh project batch: 17 entries](compatibility-project-batch-11-2026-12-24.md), [structured records](../maintenance/assessments/2026-12-24-project-batch-11.json); 183 combined validated with actual Node v24.24.0 CLI and exact 200-ID projection.
@@ -95,7 +96,7 @@ Why now: old V1 plugin and client contracts do not run unchanged on V2. Other en
 - [ ] Review and freeze metadata schema semantics. Keep existing YAML record paths/IDs and existing dist/registry.json consumers stable. Existing minVersion is ambiguous without an OpenCode generation, so add explicit generation/range semantics. Separate source facts from reviewer judgments.
 - [x] Initial compatibility pilot: 14 pinned source assessments and a validated 200-ID dry-run view. [Source evidence and test result](compatibility-pilot-2026-12-24.md); 24/28 major slots source-reviewed; four unknown. Source/tag does not establish package artifact or runtime. Separate dual-entrypoint plugins, file-only skills, versioned external clients and editions.
 - [x] Second compatibility batch: 17 published plugins, 9 dual and 8 V2-only current editions, 34/34 major slots source-reviewed. Five old V1 release/branch options separately pinned and reviewed. Cloud Node executor disconnected; hosted V8 validator+views with read-only shims passed combined 31 IDs. [Batch evidence](compatibility-plugin-batch-2-2026-12-24.md).
-- [ ] Continue converting first-pass audit to structured assessments with exact source/release revision, observation date, reason and confidence. Never mechanically translate a README regex into supported. Use unverified where insufficient.
+- [x] Convert the complete first-pass catalog audit to 200 structured assessments with exact source/release revision, observation date, reason and confidence. Never mechanically translate a README regex into supported. Use unverified where insufficient. Evidence refresh and optional isolated runtime tests remain ongoing.
 - [ ] Canonicalize 18 redirects and inspect transferred/rebranded projects individually; review older head flags and explicitly archived/replaced cases. Preserve valid pin/edition links. Don't equate renamed with obsolete.
 - [x] Third compatibility batch: 15 published projects; 13 scoped V1-supported, 12 scoped V2-supported, one explicitly V2-unsupported (Claudexor), OCX preview not verified as published V2, bx author-retired archive. 127 evidence observations; actual Node v24.24.0 CLI validated combined 46 records and exactly 200 stable IDs; 154 unassessed. [Batch evidence](compatibility-project-batch-3-2026-12-24.md).
 - [x] Fourth compatibility batch: 17 entries; 10 dual/scoped MCP, 2 V2-only native, 4 V1-only native, 1 both unknown (Godmode). 32/34 major slots source-reviewed. Preserve Aerovato frozen legacy adapter, Codemem beta RC, and distinguish Effect plugins and standalone MCP from native wrappers. All sensitive auth, payment, memory, tool and orchestration surfaces require enhanced review, never implied endorsement. [Batch evidence](compatibility-plugin-batch-4-2026-12-24.md).
@@ -106,6 +107,7 @@ Why now: old V1 plugin and client contracts do not run unchanged on V2. Other en
 - [x] Ninth project batch: 17 entries, 13 scoped V1 and 8 V2 support, one V1-only current plugin, one V2-only current runner, eight V2 unknown. 150 observations; pinned Kimaki historical V1 and current V2 editions, actual Happier CLI 0.2.28 generation adapters, jailoc distinct V1/V2 TUI adapters and updated micro-VM description. Sensitive agent, account, external effects and sandbox boundaries flagged. Actual Node CLI verified 147 assessments, 200 IDs, 115/115 regression tests. [Batch evidence](compatibility-project-batch-9-2026-12-24.md).
 - [x] Final plugin batch 10: 19 new entries; 10 dual/scoped portable, 4 V2-only native, 3 V1-only, 1 V1/V2-canary unknown, 1 both unknown. 35/38 scoped source-reviewed slots, immutable source limitations for external Gist/Gitee/Codeberg documented. Enhanced telemetry/secrets/social/credential and action review. [Batch evidence](compatibility-plugin-batch-10-2026-12-24.md).
 - [x] Eleventh project batch: 17 entries, 17 scoped V1, 14 scoped V2, 3 V1-only specific integrations (A2A legacy, Kanban legacy, OrcaReplay capture). 137 observations; actual dual client/DB/TUI generations and separately tagged OpenCode Vim fork editions; no native plugin claim for portable config/ACP/skills. Four uncertain lifecycles, redirect documented. Enhanced review for credential/agent/network/finance and capture surfaces. Actual Node validated 183 assessments and 200 IDs, 115/115 tests. [Batch evidence](compatibility-project-batch-11-2026-12-24.md).
+- [x] Twelfth/final project batch: 17 entries; 12 scoped V1 and 11 scoped V2 supported, 3 V2 incompatible and 3 V2 unknown. 223 observations. Explicit V2 adapters vs legacy pins, correct MCP configuration vs faulty installer, file-only scopes, standalone fork rename and lifecycle uncertainty distinguished. Actual Node v24.24.0 validated all 200 records and exact 200-ID projection; 29/29 maintenance tests rerun, prior 115/115 broad suite unchanged (fresh broader run dependency unavailable). [Batch evidence](compatibility-project-batch-12-2026-12-24.md).
 - [ ] Continue auditing current V2 candidates in bounded batches (183 done; adapt to risk and reviewer capacity). Report counts, evidence provenance and unresolved cases; next batch begins where last committed record ends.
 - [ ] Audit legacy V1 entries. Preserve confirmed version ranges, actual working releases and historical context; V2 unknown is not V2 unsupported. Add a clear upgrade/legacy path.
 - [ ] Review category/relevance duplication beyond exact URL; differentiate native OpenCode functionality vs extensions vs unrelated/general tools. Reclassify rather than delete when applicable.
@@ -195,7 +197,9 @@ At each work session: read branch HEAD and this document; choose the next unbloc
 
 | 2026-12-24 | Distinguish actual dual-generation transports, fork editions and legacy-only capture/server integrations | Batch11 17 new project assessments, 183 combined actual Node CLI validation, 200-ID projection, 115/115 tests. No account, provider, external operations or public actions. | [Batch 11](compatibility-project-batch-11-2026-12-24.md) |
 
-**Next actionable checkpoint:** continue bounded C2 evidence batches and plan preview projection from all assessed records; review S1 implementation and activation runbook with maintainers, verify actual settings and hard resource boundaries in an approved isolated runner. No active workflow, publication or public PR actions before separate approval.
+| 2026-12-24 | Complete the first full compatibility evidence pass, without publishing recommendations | All 200 stable records individually assessed and projected exactly once under the existing dry-run CLI; 143 current-v2, 20 confirmed V1 legacy, 18 V1-supported/V2-unknown, 16 unverified and 3 archive. Source-only scope; no runtime, account or public effects. | [Batch 12](compatibility-project-batch-12-2026-12-24.md) |
+
+**Next actionable checkpoint:** review the full C2 dry-run projection and propose C4 editorial/legacy presentation on this branch without changing public README or registry; then review a bounded head-pinned P2 decision pilot (proposed dispositions only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
 
 
 ### 21:00 UTC — Head-pinned backlog decision queue (proposal only)
