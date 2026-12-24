@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 19:36 UTC  
+**Last updated:** 2026-12-24 19:44 UTC  
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -12,7 +12,7 @@ This is the working control document. Update progress here after each meaningful
 | Workstream | State | Verified baseline / next milestone |
 |---|---|---|
 | S0 Dependency security | DONE | PR #1202 merged independently; main now locks js-yaml 4.3.2 |
-| S1 Trusted ingestion & CI | NEXT | Existing changed-file shell interpolation, data-only trigger, YAML parse-before-schema identified; design/test hardened validator on branch |
+| S1 Trusted ingestion & CI | IN PROGRESS | Local bounded trusted intake tested (53/53); Git-object staging/CI wiring and privileged generator still open |
 | C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
 | C2 Compatibility evidence | IN PROGRESS | Baseline classifications only; 51 plugins documented V2, 2 caveated V2, 9 V2 API signals; none should be described as independently runtime-tested |
 | C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
@@ -39,6 +39,7 @@ Why first: a public directory receives untrusted data and amplifies links to exe
 - [x] Independently verify official package integrity, validate 206 YAML files, regenerate identical README and 200-item JSON from authenticated source snapshot without contributor lifecycle scripts.
 - [x] Merge only reviewed security #1202 at the expected head; re-read main and confirm patch installed in lock. Main bb95bd0c.
 - [x] Synchronized maintenance with main at [3466f2a6](https://github.com/awesome-opencode/awesome-opencode/commit/3466f2a62294cf1a276efe57a2d537dbf13a509e); actual two-parent merge verified, only package manifest/lock changed, 29/29 maintenance tests and 206/206 YAML validations passed; regenerated README and 200-item registry byte-identical.
+- [x] Prototype and test bounded, structured, data-only local intake with trusted base schema and isolated parser worker; 53/53 tests, restricted parser equals existing parser on 206/206 YAML files, original generated outputs byte-identical. [0dfb4be8](https://github.com/awesome-opencode/awesome-opencode/commit/0dfb4be83ca2b71728312977991fe999475e3793); [boundary and limits](../maintenance/TRUSTED-INTAKE.md). No workflow integration yet.
 - [ ] Review all repository workflows, dependency install steps, repository permissions, branch protections and expected checks (report inaccessible settings as unknown).
 - [ ] Design a trusted base-version validator that consumes only constrained PR data. Never execute PR code in a privileged context. Use minimally scoped read tokens, do not expose secrets to untrusted content, and keep publish and review separate.
 - [ ] Remove interpolation of changed filenames into shell code. Use a structured path list, strict paths and Node argument handling without shell interpolation. Add fixtures for unexpected characters, traversal, symlinks and unexpected categories/files.
@@ -138,6 +139,7 @@ Two maintainers cannot provide comprehensive continuous security assurance for h
 | 2026-12-24 | Synchronize security baseline without losing audit history | Actual Git merge, exact parent ancestry and tree verified; js-yaml 4.3.2 lock matches main; tests and generated outputs unchanged | Complete, [3466f2a6](https://github.com/awesome-opencode/awesome-opencode/commit/3466f2a62294cf1a276efe57a2d537dbf13a509e) |
 | 2026-12-24 | Keep legacy V1 accessible | Lucas explicitly wants separate searchable legacy catalog; V2 new APIs | Agreed, views prototype only |
 | 2026-12-24 | Start with security #1202 | Reviewed advisories, integrity match, 206 YAML validated and unchanged generated artifacts; Lucas approved merging | Merged independently, main bb95bd0c |
+| 2026-12-24 | Bound and isolate candidate YAML intake before schema validation | Exact paths/regular files, byte/count/depth limits, no aliases/merge maps, trusted base validation and worker timeout; 53/53 tests. No CI activation or third-party code execution | Local prototype tested, [0dfb4be8](https://github.com/awesome-opencode/awesome-opencode/commit/0dfb4be83ca2b71728312977991fe999475e3793) |
 | 2026-12-24 | One stable canonical catalog; separate projections | Current 200-item JSON and generated README are useful contracts; don't break downstream consumers | Proposed, implementation review |
 | 2026-12-24 | Record unknown vs unsupported, separate lifecycle and review strength | Avoid misrepresenting projects; age and stars not conclusive | Dry-run foundation implemented |
 | 2026-12-24 | Close only reviewed, evidence-backed and approved batches | Lucas wants transparent reasons with apology and re-review path; policy not yet settled | No closures; draft policy |
@@ -148,4 +150,4 @@ Two maintainers cannot provide comprehensive continuous security assurance for h
 
 At each work session: read branch HEAD and this document; choose the next unblocked task (security first), scope from evidence, work on the maintenance branch, run relevant tests, verify exact committed artifacts; record updated counters, checkboxes and one decision/outcome with link. Maintain chronological audit evidence. Do not mark tests, decisions, removals or merges that weren't performed. Update this document only as progress changes; preserve historical snapshots. Stop and ask Lucas only for a genuine policy/approval decision or unavoidable blocker. No production changes beyond the independently authorized security patch until their separate review.
 
-**Next actionable checkpoint:** design/test trusted CI intake on the maintenance branch. Then structured assessment migration and first V2/legacy review batch.
+**Next actionable checkpoint:** review the bounded intake prototype, then design/test trusted-base Git-object staging and read-only CI integration on the branch (no public activation). Continue deterministic generation/publisher hardening before public catalog changes.
