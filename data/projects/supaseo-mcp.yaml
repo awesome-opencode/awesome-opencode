@@ -1,0 +1,4 @@
+name: SupaSEO MCP
+repo: https://github.com/Learnmore-smart/supaseo-mcp
+tagline: Free open-source GEO/SEO technical audit MCP server for AI crawlers, sitemaps, meta, and schema
+description: MIT-licensed Model Context Protocol (MCP) server (npx -y supaseo-mcp) compatible with OpenCode V1 and V2 via standard stdio MCP configuration. Runs 4 free zero-key local audits (16 AI crawlers in robots.txt, llms.txt, XML sitemaps, SSR meta/JSON-LD/HTML structure) plus 6 optional SupaSEO cloud GEO tools via SUPASEO_API_KEY.
