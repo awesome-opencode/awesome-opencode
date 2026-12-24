@@ -1,0 +1,8 @@
+name: OpenCode Database Cleaner (ocdbc)
+repo: https://github.com/chncaesar/opencode-db-clean
+tagline: Check how much disk space OpenCode can reclaim and compact its database without deleting sessions
+description: >-
+  A Python CLI for OpenCode V1 and V2. Run <code>ocdbc analyze</code> for a
+  read-only report on unused space, session ages, and the largest messages.
+  To reclaim space, close OpenCode and run <code>ocdbc vacuum</code>. By default,
+  it verifies a backup before compaction and checks database integrity afterward.
