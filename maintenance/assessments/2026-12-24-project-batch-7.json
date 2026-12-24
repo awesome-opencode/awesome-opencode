@@ -1,0 +1,1489 @@
+[
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "ag-local-bridge",
+    "repo_url": "https://github.com/marcodiniz/ag-local-bridge",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Source documentation provides an explicit V1-style OpenCode provider configuration. Scope is config/protocol mapping, not evidence of provider authorization, reliability, or a verified request. High-risk bridge: independent provider terms, credential handling, privacy and quota/security review before any promotion.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/marcodiniz/ag-local-bridge/blob/40cf5177a4820ce8b6fa774cc38f877845524aa3/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "40cf5177a4820ce8b6fa774cc38f877845524aa3",
+            "note": "Repository documents an explicitly OpenCode-targeted legacy provider configuration, creating a local Antigravity subscription bridge; also describes low-level RPC/debug facilities. No stable release observed."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/v1/docs/providers/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V1 custom providers use AI SDK package and endpoint configuration."
+          }
+        ],
+        "version_range": "V1-style custom provider config only"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "V2 migrates legacy provider configuration, but this undocumented third-party upstream bridge's V2 tool streaming and request behavior are not established. Do not endorse or expose provider subscription workarounds.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/marcodiniz/ag-local-bridge/blob/40cf5177a4820ce8b6fa774cc38f877845524aa3/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "40cf5177a4820ce8b6fa774cc38f877845524aa3",
+            "note": "Repository documents an explicitly OpenCode-targeted legacy provider configuration, creating a local Antigravity subscription bridge; also describes low-level RPC/debug facilities. No stable release observed."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Recent source observed; no GitHub release observed. Keep security-sensitive bridge in editorial review instead of advertising subscription circumvention.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/marcodiniz/ag-local-bridge",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "40cf5177a4820ce8b6fa774cc38f877845524aa3",
+          "note": "GitHub repository ID 1176141460, archived=false; default master tip 40cf5177a4820ce8b6fa774cc38f877845524aa3, created_at 2026-12-21T12:36:56Z."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agent-harness",
+    "repo_url": "https://github.com/ar27111994/agent-harness",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Agent-harness v2.1.1 (its own version) has a concrete OpenCode file adapter, not a native plugin runtime.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/src/host-adapters/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "Tagged adapter creates managed project-local OpenCode overlay, maps assets to documented agents/skills/commands directories, stages plugin references rather than treating arbitrary plugins as runnable."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/docs/reference/hosts/opencode.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "Tagged adapter reference documents exact paths and project-local write/reset boundaries; global install is not modified."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ar27111994/agent-harness/releases/tag/v2.1.1",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "GitHub latest release v2.1.1 published 2026-09-09T21:00:57Z; tag resolved to exact commit dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 file-based assets"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Existing OpenCode agent/command/skill file layouts are supported by V2 migration. The tagged file adapter supports this limited portable surface; arbitrary imported assets/plugins and native V2 config not certified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/src/host-adapters/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "Tagged adapter creates managed project-local OpenCode overlay, maps assets to documented agents/skills/commands directories, stages plugin references rather than treating arbitrary plugins as runnable."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/docs/reference/hosts/opencode.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "Tagged adapter reference documents exact paths and project-local write/reset boundaries; global install is not modified."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/ar27111994/agent-harness/releases/tag/v2.1.1",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "note": "GitHub latest release v2.1.1 published 2026-09-09T21:00:57Z; tag resolved to exact commit dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V2 file-based subset"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Repository is unarchived with September tagged release and later source; recent activity evidence is modest, not a maintenance guarantee.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ar27111994/agent-harness",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "79e4db95dcf54e7c74a41b070f08843b760ac10a",
+          "note": "GitHub repository ID 1207318937, archived=false; default main tip 79e4db95dcf54e7c74a41b070f08843b760ac10a, created_at 2026-09-14T16:22:39Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/ar27111994/agent-harness/releases/tag/v2.1.1",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+          "note": "GitHub latest release v2.1.1 published 2026-09-09T21:00:57Z; tag resolved to exact commit dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agent-teams",
+    "repo_url": "https://github.com/777genius/agent-teams-ai",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Agent Teams AI v2.19.0 actively manages V1 runtime generation, with OpenCode teammate startup fixes reported in release. Provider/account compatibility is route-specific.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/777genius/agent-teams-ai/blob/2a4e1c2938923826cb1555e8fb894a3fdbb4447e/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "Tagged README describes installed OpenCode detection and multi-provider teammate orchestration."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/777genius/agent-teams-ai/blob/2a4e1c2938923826cb1555e8fb894a3fdbb4447e/docs/plans/opencode-provider-generation-compatibility-2026-11-01.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "Tagged implementation plan identifies V1 default and V2 explicit install; provider routes are separately qualified and some unverified/unadapted."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "GitHub latest release v2.19.0 published 2026-11-25T11:54:51Z; tag resolved to exact commit 2a4e1c2938923826cb1555e8fb894a3fdbb4447e. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode 1.x managed runtime"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged generation-specific V2 provider plan and packaged E2E definition establish actual V2 integration. Scope is selected runtime and supported provider paths, not every provider or permission route; no execution or CI result verified.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/777genius/agent-teams-ai/blob/2a4e1c2938923826cb1555e8fb894a3fdbb4447e/docs/plans/opencode-provider-generation-compatibility-2026-11-01.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "Tagged implementation plan identifies V1 default and V2 explicit install; provider routes are separately qualified and some unverified/unadapted."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/777genius/agent-teams-ai/blob/2a4e1c2938923826cb1555e8fb894a3fdbb4447e/.github/workflows/opencode-v2-cold-dashboard-e2e.yml",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "Tagged workflow defines explicit V2 packaged E2E harness. Its presence is not evidence a run passed."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/777genius/agent-teams-ai/blob/2a4e1c2938923826cb1555e8fb894a3fdbb4447e/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "Tagged README describes installed OpenCode detection and multi-provider teammate orchestration."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+            "note": "GitHub latest release v2.19.0 published 2026-11-25T11:54:51Z; tag resolved to exact commit 2a4e1c2938923826cb1555e8fb894a3fdbb4447e. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode 2.x explicit runtime"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active source and v2.19.0 release. Additional review: multi-agent execution, credential management, external notification and worktree permission boundaries.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/777genius/agent-teams-ai",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "407f151323954d9f563b0a6809f3bffaf9a2bcf9",
+          "note": "GitHub repository ID 1163183284, archived=false; default main tip 407f151323954d9f563b0a6809f3bffaf9a2bcf9, created_at 2026-12-22T06:35:44Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "2a4e1c2938923826cb1555e8fb894a3fdbb4447e",
+          "note": "GitHub latest release v2.19.0 published 2026-11-25T11:54:51Z; tag resolved to exact commit 2a4e1c2938923826cb1555e8fb894a3fdbb4447e. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agentbox",
+    "repo_url": "https://github.com/madarco/agentbox",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Current source implements actual OpenCode 1.x launch, config/credential sync and activity reporter; OpenCode 1.19.6 cited by maintainer. Sandbox/credential isolation and advertised teleport not independently verified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/packages/agent-registry/src/specs/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+            "note": "Current registry declares npm opencode-ai installer and explicit XDG/config/auth paths; includes AgentBox state plugin seed."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/packages/sandbox-docker/scripts/opencode-agentbox-plugin.js",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+            "note": "State reporting plugin source describes measured 1.19.6 and implements legacy event hooks."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/packages/agent-opencode/src/cli/cli-spec.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+            "note": "Explicit OpenCode launch/attach/login paths; session teleport described as unsupported in this path."
+          }
+        ],
+        "version_range": "OpenCode 1.x; current public source"
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Managed install and bundled V1 event plugin do not implement V2 runtime contract. Generic shell launch of manually installed V2 might exist, but this registered OpenCode workflow is V1-only in source.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/packages/agent-registry/src/specs/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+            "note": "Current registry declares npm opencode-ai installer and explicit XDG/config/auth paths; includes AgentBox state plugin seed."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/packages/sandbox-docker/scripts/opencode-agentbox-plugin.js",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+            "note": "State reporting plugin source describes measured 1.19.6 and implements legacy event hooks."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active source, latest GitHub release is a moving tray-only tag from private app source, not a verified release of the audited public CLI. Sensitive config/auth sync requires additional review.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/madarco/agentbox",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "0dcad10a5aa6dfefd09e538d2713f051c0bedae6",
+          "note": "GitHub repository ID 1236599897, archived=false; default main tip 0dcad10a5aa6dfefd09e538d2713f051c0bedae6, created_at 2026-12-17T15:24:35Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/madarco/agentbox/releases/tag/tray-latest",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "1a6395fbc53ea4d6e4ede6d7ab0a3cffe650f952",
+          "note": "GitHub latest release tray-latest published 2026-12-16T14:48:27Z; tag resolved to exact commit 1a6395fbc53ea4d6e4ede6d7ab0a3cffe650f952. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agentdeals",
+    "repo_url": "https://github.com/robhunter/agentdeals",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Current endpoint is a generic MCP service, but no OpenCode-specific installation contract or version evidence found in current upstream source. V1 supports remote MCP in principle; do not imply service connection or offer validity.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/robhunter/agentdeals/blob/5a435aa068222fb92b736f067869c282acded8fc/AGENT_README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "5a435aa068222fb92b736f067869c282acded8fc",
+            "note": "Current source documents generic remote MCP HTTP/stdio and five tools including referral codes, plus service traffic attribution; catalog's four-tool snapshot is stale."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/robhunter/agentdeals/blob/5a435aa068222fb92b736f067869c282acded8fc/.mcp.json",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "5a435aa068222fb92b736f067869c282acded8fc",
+            "note": "Generic MCP client configuration references current first-party service domain, not OpenCode-native config."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/v1/docs/mcp-servers/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V1 documents local/remote MCP configuration and named server objects."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Generic MCP interoperability is plausible, not a verified OpenCode V2 integration. Do not treat service claims, discounts or referral offers as endorsed.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/robhunter/agentdeals/blob/5a435aa068222fb92b736f067869c282acded8fc/AGENT_README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "5a435aa068222fb92b736f067869c282acded8fc",
+            "note": "Current source documents generic remote MCP HTTP/stdio and five tools including referral codes, plus service traffic attribution; catalog's four-tool snapshot is stale."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/robhunter/agentdeals/blob/5a435aa068222fb92b736f067869c282acded8fc/.mcp.json",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "5a435aa068222fb92b736f067869c282acded8fc",
+            "note": "Generic MCP client configuration references current first-party service domain, not OpenCode-native config."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Recent source and available service landing page observed. Catalog endpoint and tool count need update; public offers/referrals/terms/telemetry require editorial review.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/robhunter/agentdeals",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "5a435aa068222fb92b736f067869c282acded8fc",
+          "note": "GitHub repository ID 1161108501, archived=false; default main tip 5a435aa068222fb92b736f067869c282acded8fc, created_at 2026-12-24T13:26:35Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/robhunter/agentdeals/releases/tag/v0.3.1",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "7578e3261e1bd25729209251b774cdef59ebd0b2",
+          "note": "GitHub latest release v0.3.1 published 2026-04-05T10:08:20Z; tag resolved to exact commit 7578e3261e1bd25729209251b774cdef59ebd0b2. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agentglass",
+    "repo_url": "https://github.com/SirAllap/agentglass",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "AgentGlass v1.1.1 implements V1 plugin integration for monitoring/tool policy. This is source evidence, not safety/approval assurance.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/SirAllap/agentglass/blob/7fd98de3412862dc4922d00abf70f05a0ff4dc7b/hooks/opencode-plugin.js",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "Tag v1.1.1 contains legacy OpenCode hook plugin for event and tool policy forwarding."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/SirAllap/agentglass/releases/tag/v1.1.1",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "GitHub latest release v1.1.1 published 2026-11-18T12:32:17Z; tag resolved to exact commit 7fd98de3412862dc4922d00abf70f05a0ff4dc7b. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 plugin event path"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tag implements a separate V2 private-server permission path; explicit maintainer measurements on 2.1.4. Legacy plugin should not be advertised as migrated, and entire approval, quota and monitoring workflows remain unverified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/SirAllap/agentglass/blob/7fd98de3412862dc4922d00abf70f05a0ff4dc7b/server/src/agents/opencodeserve.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "Tag implements private V2 serve lifecycle, translates permission labels, checks returned lock and fails when server cannot confirm it; maintainer measurements cite OpenCode 2.1.4."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/SirAllap/agentglass/blob/7fd98de3412862dc4922d00abf70f05a0ff4dc7b/server/src/opencodeapi.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "Tag documents usage-limit endpoint as undocumented and credential-based; no request made."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/SirAllap/agentglass/blob/7fd98de3412862dc4922d00abf70f05a0ff4dc7b/hooks/opencode-plugin.js",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "Tag v1.1.1 contains legacy OpenCode hook plugin for event and tool policy forwarding."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/SirAllap/agentglass/releases/tag/v1.1.1",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+            "note": "GitHub latest release v1.1.1 published 2026-11-18T12:32:17Z; tag resolved to exact commit 7fd98de3412862dc4922d00abf70f05a0ff4dc7b. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode 2.x private-server worker path; source references 2.1.4"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Unarchived at recent November release. Review approval-policy reliability, usage API/account privacy, session history and remote-control exposure before promoting.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/SirAllap/agentglass",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+          "note": "GitHub repository ID 1289612923, archived=false; default main tip 7fd98de3412862dc4922d00abf70f05a0ff4dc7b, created_at 2026-11-18T12:31:49Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/SirAllap/agentglass/releases/tag/v1.1.1",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "7fd98de3412862dc4922d00abf70f05a0ff4dc7b",
+          "note": "GitHub latest release v1.1.1 published 2026-11-18T12:32:17Z; tag resolved to exact commit 7fd98de3412862dc4922d00abf70f05a0ff4dc7b. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agenttrace",
+    "repo_url": "https://github.com/luoyuctl/agenttrace",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tag v0.11.0 parses first-generation OpenCode session databases and current source retains historic JSON storage import. Scope log analysis, not live editing.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/luoyuctl/agenttrace/blob/93ee51ed02714d010586c0fe68155c1a88a088e3/crates/agenttrace-core/src/sqlite_sessions.rs",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "93ee51ed02714d010586c0fe68155c1a88a088e3",
+            "note": "Tag v0.11.0 SQLite queries use legacy session/message/part table family; no session_v2 support found."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/luoyuctl/agenttrace/blob/6cf0d8d46e73552508a38bc2686dc33194af816c/crates/agenttrace-core/src/parser.rs",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "6cf0d8d46e73552508a38bc2686dc33194af816c",
+            "note": "Current parser handles legacy OpenCode JSON storage sessions and joins message/part records."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/luoyuctl/agenttrace/releases/tag/v0.11.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "93ee51ed02714d010586c0fe68155c1a88a088e3",
+            "note": "GitHub latest release v0.11.0 published 2026-12-13T07:14:24Z; tag resolved to exact commit 93ee51ed02714d010586c0fe68155c1a88a088e3. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 legacy storage"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Reader targets legacy database tables. No V2-native schema or migrated session reader established; legacy records may still be readable but new V2 sessions not verified.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/luoyuctl/agenttrace/blob/93ee51ed02714d010586c0fe68155c1a88a088e3/crates/agenttrace-core/src/sqlite_sessions.rs",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "93ee51ed02714d010586c0fe68155c1a88a088e3",
+            "note": "Tag v0.11.0 SQLite queries use legacy session/message/part table family; no session_v2 support found."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/luoyuctl/agenttrace/blob/6cf0d8d46e73552508a38bc2686dc33194af816c/crates/agenttrace-core/src/parser.rs",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "6cf0d8d46e73552508a38bc2686dc33194af816c",
+            "note": "Current parser handles legacy OpenCode JSON storage sessions and joins message/part records."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Recent December release and source. Review local session logs/privacy and cost estimates before editorial promotion.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/luoyuctl/agenttrace",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "6cf0d8d46e73552508a38bc2686dc33194af816c",
+          "note": "GitHub repository ID 1226187070, archived=false; default master tip 6cf0d8d46e73552508a38bc2686dc33194af816c, created_at 2026-12-13T09:42:01Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/luoyuctl/agenttrace/releases/tag/v0.11.0",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "93ee51ed02714d010586c0fe68155c1a88a088e3",
+          "note": "GitHub latest release v0.11.0 published 2026-12-13T07:14:24Z; tag resolved to exact commit 93ee51ed02714d010586c0fe68155c1a88a088e3. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "aionui",
+    "repo_url": "https://github.com/iOfficeAI/AionUi",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged September product names OpenCode, and current source documents OpenCode-specific legacy skill paths and ACP mode types. Scope is file-based skill interoperability and documented legacy integration; actual AionCore launch was not inspected.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/6744099b279b991c17e31c243f0920477bd31cb6/readme.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "6744099b279b991c17e31c243f0920477bd31cb6",
+            "note": "Tag v2.2.2 names OpenCode among supported agents (not OpenCode major 2); installer distribution moved to official site per release metadata."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/docs/prds/conversations/acp/agent-skill-discovery.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+            "note": "Current source design notes say AionCore maps OpenCode .opencode/skills and acknowledge skill hot-load unconfirmed."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/packages/desktop/src/common/types/platform/acpTypes.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+            "note": "Current ACP type comments identify OpenCode among mode-enabled session/new clients."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/iOfficeAI/AionUi/releases/tag/v2.2.2",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "6744099b279b991c17e31c243f0920477bd31cb6",
+            "note": "GitHub latest release v2.2.2 published 2026-09-09T11:29:49Z; tag resolved to exact commit 6744099b279b991c17e31c243f0920477bd31cb6. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "V1 file-based skill subset"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "V2 supports ACP protocol 1 but actual AionUi core launch/permission/runtime integration was not inspected. AionUi version v2 does not prove OpenCode V2 support; preserve uncertainty.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/6744099b279b991c17e31c243f0920477bd31cb6/readme.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "6744099b279b991c17e31c243f0920477bd31cb6",
+            "note": "Tag v2.2.2 names OpenCode among supported agents (not OpenCode major 2); installer distribution moved to official site per release metadata."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/docs/prds/conversations/acp/agent-skill-discovery.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+            "note": "Current source design notes say AionCore maps OpenCode .opencode/skills and acknowledge skill hot-load unconfirmed."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/packages/desktop/src/common/types/platform/acpTypes.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+            "note": "Current ACP type comments identify OpenCode among mode-enabled session/new clients."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/cli/acp/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "Current V2 ACP docs specify stdio JSON-RPC ACP protocol version 1 and configuration/capability behavior."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "September release and November source observed; installer now external per release. Review bundled dependencies, remote interface, session and credential privacy.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/iOfficeAI/AionUi",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+          "note": "GitHub repository ID 1033778670, archived=false; default main tip e108b6b56b1a6eb99a00904878d0582f657b2908, created_at 2026-11-05T05:31:17Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/iOfficeAI/AionUi/releases/tag/v2.2.2",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "6744099b279b991c17e31c243f0920477bd31cb6",
+          "note": "GitHub latest release v2.2.2 published 2026-09-09T11:29:49Z; tag resolved to exact commit 6744099b279b991c17e31c243f0920477bd31cb6. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "assay",
+    "repo_url": "https://github.com/awss1i/assay",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Historical package author claims OpenCode skill integration, but actual source/skill no longer accessible, so neither version can be substantiated.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://pypi.org/project/assay-ui/0.3.0/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "Indexed historical PyPI 0.3.0 release description explicitly names opencode skill support; current package metadata/latest distribution could not be fetched."
+          },
+          {
+            "kind": "http-result",
+            "url": "https://github.com/awss1i/assay",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "GitHub repository lookup returned HTTP 404; public web open also unavailable. Cannot distinguish deletion, private visibility, or other access problem."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/RoggeOhta/awesome-codex-cli/issues/385",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "Historical submission links to the original skill path and harness setup docs; not a source/binary verification."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Portable skill path would be plausible in V2; historical docs do not establish current package/source or safe browser side effects. No execution.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://pypi.org/project/assay-ui/0.3.0/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "Indexed historical PyPI 0.3.0 release description explicitly names opencode skill support; current package metadata/latest distribution could not be fetched."
+          },
+          {
+            "kind": "http-result",
+            "url": "https://github.com/awss1i/assay",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "GitHub repository lookup returned HTTP 404; public web open also unavailable. Cannot distinguish deletion, private visibility, or other access problem."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "unknown",
+      "reason": "Listed source URL unavailable; a historical package page remains indexed but current edition and lifecycle unknown. Keep in unverified, investigate alternate canonical source or package provenance rather than deleting.",
+      "evidence": [
+        {
+          "kind": "http-result",
+          "url": "https://github.com/awss1i/assay",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "note": "GitHub repository lookup returned HTTP 404; public web open also unavailable. Cannot distinguish deletion, private visibility, or other access problem."
+        },
+        {
+          "kind": "docs",
+          "url": "https://pypi.org/project/assay-ui/0.3.0/",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "note": "Indexed historical PyPI 0.3.0 release description explicitly names opencode skill support; current package metadata/latest distribution could not be fetched."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/RoggeOhta/awesome-codex-cli/issues/385",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "note": "Historical submission links to the original skill path and harness setup docs; not a source/binary verification."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "ax",
+    "repo_url": "https://github.com/Necmttn/ax",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged local telemetry SQLite reader supports legacy OpenCode schema and skill events; hook adapter also exists but not independently exercised.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Necmttn/ax/blob/c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77/apps/axctl/src/ingest/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77",
+            "note": "Tagged V0.44.4 explicitly reads OpenCode 1.3.17 skill format and legacy session/message/part SQL schemas; current source same file has no native session_v2 queries found."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/apps/axctl/src/hooks/providers/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "fca259c0f7accfdac756ac323924bde8732fd9c0",
+            "note": "Current hook adapter manipulates legacy experimental.hook config."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Necmttn/ax/releases/tag/v0.44.4",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77",
+            "note": "GitHub latest release v0.44.4 published 2026-10-02T13:50:51Z; tag resolved to exact commit c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 legacy SQLite and file config"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "No evidence of V2-native session schema ingestion or migrated experimental hooks, and V2 has a different plugin/config contract. Old records might remain readable.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Necmttn/ax/blob/c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77/apps/axctl/src/ingest/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77",
+            "note": "Tagged V0.44.4 explicitly reads OpenCode 1.3.17 skill format and legacy session/message/part SQL schemas; current source same file has no native session_v2 queries found."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Necmttn/ax/blob/fca259c0f7accfdac756ac323924bde8732fd9c0/apps/axctl/src/hooks/providers/opencode.ts",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "fca259c0f7accfdac756ac323924bde8732fd9c0",
+            "note": "Current hook adapter manipulates legacy experimental.hook config."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "unknown",
+      "reason": "Unarchived, latest release October 2 and tip October 7; continuing maintenance uncertain, no explicit retirement.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Necmttn/ax",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "fca259c0f7accfdac756ac323924bde8732fd9c0",
+          "note": "GitHub repository ID 1232710515, archived=false; default main tip fca259c0f7accfdac756ac323924bde8732fd9c0, created_at 2026-10-07T03:58:34Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Necmttn/ax/releases/tag/v0.44.4",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77",
+          "note": "GitHub latest release v0.44.4 published 2026-10-02T13:50:51Z; tag resolved to exact commit c2aef9b876dcd96d8115f4be4a6b3c0da6d42a77. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "bifrost",
+    "repo_url": "https://github.com/maximhq/bifrost",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged OpenCode gateway configuration establishes V1-compatible provider route, not actual model/auth validation.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/maximhq/bifrost/blob/c093d44063eaa4b0123cb709c6fa8839a3eafece/docs/cli-agents/opencode.mdx",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c093d44063eaa4b0123cb709c6fa8839a3eafece",
+            "note": "Tagged enterprise base guide provides OpenCode-targeted provider setup with V1-style AI SDK config and virtual-key route; gateway edition/authorization not independently tested."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/maximhq/bifrost/releases/tag/ent-v2.9.2-base",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c093d44063eaa4b0123cb709c6fa8839a3eafece",
+            "note": "GitHub latest release ent-v2.9.2-base published 2026-12-18T15:18:57Z; tag resolved to exact commit c093d44063eaa4b0123cb709c6fa8839a3eafece. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode 1.x custom provider config"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Official OpenCode V2 docs explicitly include Bifrost; native route is experimental and gateway mode/credentials differ by edition. Scope is documented gateway and legacy-config migration, not verified model calls.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/maximhq/bifrost/blob/c093d44063eaa4b0123cb709c6fa8839a3eafece/docs/cli-agents/opencode.mdx",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c093d44063eaa4b0123cb709c6fa8839a3eafece",
+            "note": "Tagged enterprise base guide provides OpenCode-targeted provider setup with V1-style AI SDK config and virtual-key route; gateway edition/authorization not independently tested."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/providers/#bifrost",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "Official V2 provider guide explicitly names Bifrost gateway and marks native integration experimental in release builds."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/maximhq/bifrost/releases/tag/ent-v2.9.2-base",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "c093d44063eaa4b0123cb709c6fa8839a3eafece",
+            "note": "GitHub latest release ent-v2.9.2-base published 2026-12-18T15:18:57Z; tag resolved to exact commit c093d44063eaa4b0123cb709c6fa8839a3eafece. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "V2 experimental native gateway / migrated custom provider"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active source and December release metadata. Review virtual keys, request logs, model terms and costs; do not conflate OSS/enterprise behavior.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/maximhq/bifrost",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "ecd9f5937f3feecf172e51129e20d29ee8665ab3",
+          "note": "GitHub repository ID 951115072, archived=false; default dev tip ecd9f5937f3feecf172e51129e20d29ee8665ab3, created_at 2026-12-24T14:06:46Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/maximhq/bifrost/releases/tag/ent-v2.9.2-base",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "c093d44063eaa4b0123cb709c6fa8839a3eafece",
+          "note": "GitHub latest release ent-v2.9.2-base published 2026-12-18T15:18:57Z; tag resolved to exact commit c093d44063eaa4b0123cb709c6fa8839a3eafece. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "brood-box",
+    "repo_url": "https://github.com/stacklok/brood-box",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged product supplies an OpenCode guest image recipe and legacy MCP adapter. Historical V1-compatible config/image contract, not proof today’s unpinned download or VM isolation works.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/stacklok/brood-box/blob/20b61d774b1096664764cbd5ec151322f6651c10/images/opencode/Dockerfile",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+            "note": "Tagged v0.0.28 guest image references unpinned upstream latest release asset, with legacy Bun archive assumptions."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/stacklok/brood-box/blob/20b61d774b1096664764cbd5ec151322f6651c10/pkg/clients/opencode/mcp.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+            "note": "Tagged Go adapter injects OpenCode-specific MCP configuration by merging named servers into the legacy global config."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/stacklok/brood-box/releases/tag/v0.0.28",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+            "note": "GitHub latest release v0.0.28 published 2026-12-19T15:33:56Z; tag resolved to exact commit 20b61d774b1096664764cbd5ec151322f6651c10. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "V1 guest/MCP recipe"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Image follows mutable upstream latest archive and no V2 guest qualification found. Legacy MCP config can migrate, but that does not establish V2 binary, guest launch or sandbox guarantees.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/stacklok/brood-box/blob/20b61d774b1096664764cbd5ec151322f6651c10/images/opencode/Dockerfile",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+            "note": "Tagged v0.0.28 guest image references unpinned upstream latest release asset, with legacy Bun archive assumptions."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/stacklok/brood-box/blob/20b61d774b1096664764cbd5ec151322f6651c10/pkg/clients/opencode/mcp.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+            "note": "Tagged Go adapter injects OpenCode-specific MCP configuration by merging named servers into the legacy global config."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Recent release and source. Independent security review of VM image provenance, egress, guest credentials and sandboxing needed.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/stacklok/brood-box",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "446c70d01febf6f279f6413f90c27896eff6c10b",
+          "note": "GitHub repository ID 1157363528, archived=false; default main tip 446c70d01febf6f279f6413f90c27896eff6c10b, created_at 2026-12-22T17:54:30Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/stacklok/brood-box/releases/tag/v0.0.28",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "20b61d774b1096664764cbd5ec151322f6651c10",
+          "note": "GitHub latest release v0.0.28 published 2026-12-19T15:33:56Z; tag resolved to exact commit 20b61d774b1096664764cbd5ec151322f6651c10. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "call-me",
+    "repo_url": "https://github.com/radres/call-me",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "The documented remote MCP binding explicitly targets OpenCode 1.x. Scope configuration only; no phone call or personal data shared.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/radres/call-me/blob/525907222ef2e7ff322aa2727d03657461549b00/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "525907222ef2e7ff322aa2727d03657461549b00",
+            "note": "Tag plugin-v1.0.1 describes OpenCode legacy remote MCP setup; this plugin release is primarily Copilot/Cursor, not an OpenCode-native plugin."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/radres/call-me/blob/49cff039ece28ad4f7b853d4bd811f9952d2d72c/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "49cff039ece28ad4f7b853d4bd811f9952d2d72c",
+            "note": "Current README still explicitly supports OpenCode as MCP client, with phone/notification service and now Android/iOS support."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/v1/docs/mcp-servers/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V1 documents local/remote MCP configuration and named server objects."
+          }
+        ],
+        "version_range": "OpenCode V1 remote MCP"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "V2 supports the documented legacy remote MCP shape via config migration. Hosted service connection, pairing, privacy and delivery not tested; this is not a V2 plugin.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/radres/call-me/blob/49cff039ece28ad4f7b853d4bd811f9952d2d72c/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "49cff039ece28ad4f7b853d4bd811f9952d2d72c",
+            "note": "Current README still explicitly supports OpenCode as MCP client, with phone/notification service and now Android/iOS support."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ],
+        "version_range": "OpenCode V2 remote MCP config compatibility"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Recent source with older plugin-specific release. Update catalog mobile scope; review consent, phone pairing, recording/retention, communications permissions and pricing.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/radres/call-me",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "49cff039ece28ad4f7b853d4bd811f9952d2d72c",
+          "note": "GitHub repository ID 1296507270, archived=false; default main tip 49cff039ece28ad4f7b853d4bd811f9952d2d72c, created_at 2026-12-23T01:46:16Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/radres/call-me/releases/tag/plugin-v1.0.1",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "525907222ef2e7ff322aa2727d03657461549b00",
+          "note": "GitHub latest release plugin-v1.0.1 published 2026-10-09T15:18:07Z; tag resolved to exact commit 525907222ef2e7ff322aa2727d03657461549b00. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "calyx",
+    "repo_url": "https://github.com/yuuichieguchi/Calyx",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Calyx v0.54.0 has concrete V1 native macOS terminal integration: monitoring plugin and cross-pane MCP. No app/runtime test.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/yuuichieguchi/Calyx/blob/05b3762995b63c66f76a653c7af71b244095aa46/Calyx/Features/AgentMonitor/OpenCodePluginManager.swift",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+            "note": "Tag v0.54.0 emits legacy event plugin with V1.18.18-specific comments; no V2 setup(ctx) port shown."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/yuuichieguchi/Calyx/blob/05b3762995b63c66f76a653c7af71b244095aa46/Calyx/Features/IPC/OpenCodeConfigManager.swift",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+            "note": "Tag manages remote MCP registration and instructions in legacy config, preserving symlinks; explicit OpenCode-specific code."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/yuuichieguchi/Calyx/releases/tag/v0.54.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+            "note": "GitHub latest release v0.54.0 published 2026-12-24T08:24:53Z; tag resolved to exact commit 05b3762995b63c66f76a653c7af71b244095aa46. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 event monitor and MCP"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Cross-pane MCP/config may be portable, but the advertised OpenCode activity monitor is still a V1 plugin. No V2 port or full V2 supervision verified; avoid claiming V2 support from generic terminal launching.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/yuuichieguchi/Calyx/blob/05b3762995b63c66f76a653c7af71b244095aa46/Calyx/Features/AgentMonitor/OpenCodePluginManager.swift",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+            "note": "Tag v0.54.0 emits legacy event plugin with V1.18.18-specific comments; no V2 setup(ctx) port shown."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/yuuichieguchi/Calyx/blob/05b3762995b63c66f76a653c7af71b244095aa46/Calyx/Features/IPC/OpenCodeConfigManager.swift",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+            "note": "Tag manages remote MCP registration and instructions in legacy config, preserving symlinks; explicit OpenCode-specific code."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Fresh December release. Review cross-pane messaging, local token/IPC and command permission boundaries before promotion.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/yuuichieguchi/Calyx",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+          "note": "GitHub repository ID 1175890909, archived=false; default main tip 05b3762995b63c66f76a653c7af71b244095aa46, created_at 2026-12-24T08:20:54Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/yuuichieguchi/Calyx/releases/tag/v0.54.0",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "05b3762995b63c66f76a653c7af71b244095aa46",
+          "note": "GitHub latest release v0.54.0 published 2026-12-24T08:24:53Z; tag resolved to exact commit 05b3762995b63c66f76a653c7af71b244095aa46. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "caprock",
+    "repo_url": "https://github.com/dspv/caprock",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Caprock v0.243.0 implements V1 command flags/database reader explicitly with recorded version fixtures. Scope local sessions and reported costs.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/internal/agents/opencode.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag v0.243.0 implements version detection and different flags based on recorded 1.15.10 and 2.0.26 help output."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/internal/opencode/ingest.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag documents and implements read-only ingest across V1/V2 session tables."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/docs/agents.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag states OpenCode 1 and 2 support, migrated database session deduplication and cost pass-through."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/dspv/caprock/releases/tag/v0.243.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "GitHub latest release v0.243.0 published 2026-12-24T19:10:14Z; tag resolved to exact commit bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "1.x; observed source fixture 1.15.10"
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tag implements V2-specific flags and dual schema reader, including migrated database deduplication; maintainer fixture covers 2.0.26. No independent runtime or cost accuracy assurance.",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/internal/agents/opencode.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag v0.243.0 implements version detection and different flags based on recorded 1.15.10 and 2.0.26 help output."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/internal/opencode/ingest.go",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag documents and implements read-only ingest across V1/V2 session tables."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/dspv/caprock/blob/bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5/docs/agents.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "Tag states OpenCode 1 and 2 support, migrated database session deduplication and cost pass-through."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/dspv/caprock/releases/tag/v0.243.0",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+            "note": "GitHub latest release v0.243.0 published 2026-12-24T19:10:14Z; tag resolved to exact commit bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "2.x; observed source fixture 2.0.26"
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active release December 24. Update description to distinguish both majors; review transcript handling, optional remote/team sync and actual data exposure.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/dspv/caprock",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+          "note": "GitHub repository ID 1338597192, archived=false; default master tip bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5, created_at 2026-12-24T18:37:16Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/dspv/caprock/releases/tag/v0.243.0",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5",
+          "note": "GitHub latest release v0.243.0 published 2026-12-24T19:10:14Z; tag resolved to exact commit bc4cd43fa4ae38af92aa93e3f24dbbbdfcbffef5. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "clawmetry",
+    "repo_url": "https://github.com/vivekchand/clawmetry",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Tagged compatibility docs explicitly identify legacy OpenCode SQLite beta adapter, with current source detection and directory. Scope V1 history only; actual collector not run.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/vivekchand/clawmetry/blob/9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe/docs/compatibility.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe",
+            "note": "Tagged V0.12.974 identifies OpenCode beta adapter; SQLite session/message/part schema and tokens/cost are documented."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/vivekchand/clawmetry/blob/cd69b4b2280a35db6a9454c529a60df1dc7f0d2d/clawmetry/runtime_probe.py",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "cd69b4b2280a35db6a9454c529a60df1dc7f0d2d",
+            "note": "Current probe specifically detects OpenCode executable and local data directory."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/vivekchand/clawmetry/blob/cd69b4b2280a35db6a9454c529a60df1dc7f0d2d/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "cd69b4b2280a35db6a9454c529a60df1dc7f0d2d",
+            "note": "Current README lists OpenCode among paid-plan runtimes; catalog's zero-config/free implication needs review."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/vivekchand/clawmetry/releases/tag/v0.12.974",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe",
+            "note": "GitHub latest release v0.12.974 published 2026-12-23T07:37:57Z; tag resolved to exact commit 9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe. Release artifacts not installed or tested."
+          }
+        ],
+        "version_range": "OpenCode V1 database; beta"
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "No V2-native database schema reader established; documented beta targets legacy tables. V2 runtime probe alone is not proof of ingest.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/vivekchand/clawmetry/blob/9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe/docs/compatibility.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe",
+            "note": "Tagged V0.12.974 identifies OpenCode beta adapter; SQLite session/message/part schema and tokens/cost are documented."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/vivekchand/clawmetry/blob/cd69b4b2280a35db6a9454c529a60df1dc7f0d2d/clawmetry/runtime_probe.py",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "cd69b4b2280a35db6a9454c529a60df1dc7f0d2d",
+            "note": "Current probe specifically detects OpenCode executable and local data directory."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/vivekchand/clawmetry/blob/cd69b4b2280a35db6a9454c529a60df1dc7f0d2d/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "cd69b4b2280a35db6a9454c529a60df1dc7f0d2d",
+            "note": "Current README lists OpenCode among paid-plan runtimes; catalog's zero-config/free implication needs review."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Very recent release/source. Paid plan and sensitive telemetry/transcript collection require explicit editorial and privacy review.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/vivekchand/clawmetry",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "cd69b4b2280a35db6a9454c529a60df1dc7f0d2d",
+          "note": "GitHub repository ID 1156882085, archived=false; default main tip cd69b4b2280a35db6a9454c529a60df1dc7f0d2d, created_at 2026-12-24T18:35:30Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/vivekchand/clawmetry/releases/tag/v0.12.974",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe",
+          "note": "GitHub latest release v0.12.974 published 2026-12-23T07:37:57Z; tag resolved to exact commit 9733737f9b6a9c37ba8cb85ff6dcb24957fb9bbe. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "cli-proxy-api",
+    "repo_url": "https://github.com/router-for-me/CLIProxyAPI",
+    "reviewed_at": "2026-12-24T20:49:30Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Core proxy has OpenCode session-header awareness and links third-party integrations but no version-specific OpenCode provider configuration or checked interoperability. Treat as generic gateway with ancillary support.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/blob/8dbe34fb595ef135f4b025807eb35d9c857e0dba/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "Tag v8.1.37 lists separate community OpenCode plugin/dashboards; management v0 API retirement announced for 2027-01-01; no core OpenCode major-specific install recipe."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/blob/8dbe34fb595ef135f4b025807eb35d9c857e0dba/config.example.yaml",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "Tag recognizes OpenCode session headers among multiple model CLIs. This proves limited protocol-specific implementation, not working OpenCode provider setup."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "GitHub latest release v8.1.37 published 2026-12-23T17:00:45Z; tag resolved to exact commit 8dbe34fb595ef135f4b025807eb35d9c857e0dba. Release artifacts not installed or tested."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "No demonstrated V2 provider/credential route or V2 port of separately maintained discovery plugin. Version 8.1.37 refers to proxy, not OpenCode. Provider terms and credential/traffic security are separate from compatibility.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/blob/8dbe34fb595ef135f4b025807eb35d9c857e0dba/README.md",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "Tag v8.1.37 lists separate community OpenCode plugin/dashboards; management v0 API retirement announced for 2027-01-01; no core OpenCode major-specific install recipe."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/blob/8dbe34fb595ef135f4b025807eb35d9c857e0dba/config.example.yaml",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "Tag recognizes OpenCode session headers among multiple model CLIs. This proves limited protocol-specific implementation, not working OpenCode provider setup."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "note": "V2 supports legacy config and file definitions through migration, but V1 plugin implementation and server API contracts intentionally break. MCP moves under mcp.servers; custom provider format and terminal config also change."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+            "observed_at": "2026-12-24T20:49:30Z",
+            "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+            "note": "GitHub latest release v8.1.37 published 2026-12-23T17:00:45Z; tag resolved to exact commit 8dbe34fb595ef135f4b025807eb35d9c857e0dba. Release artifacts not installed or tested."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active release and source. High-risk proxy/credential bridge; review provider authorization, API keys, logging and quota behavior; do not advertise subscription loopholes.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/router-for-me/CLIProxyAPI",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+          "note": "GitHub repository ID 1012087571, archived=false; default main tip 8dbe34fb595ef135f4b025807eb35d9c857e0dba, created_at 2026-12-23T10:26:10Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+          "observed_at": "2026-12-24T20:49:30Z",
+          "revision": "8dbe34fb595ef135f4b025807eb35d9c857e0dba",
+          "note": "GitHub latest release v8.1.37 published 2026-12-23T17:00:45Z; tag resolved to exact commit 8dbe34fb595ef135f4b025807eb35d9c857e0dba. Release artifacts not installed or tested."
+        }
+      ]
+    }
+  }
+]
