@@ -1,0 +1,28 @@
+name: LGUI
+repo: https://github.com/LumioGames/LGUI
+tagline: Browser-first game UI framework for OpenCode with Agent Skills, --json CLI verification, and Unity export
+description: >-
+  Engine-agnostic, browser-first game UI framework by Lumio Games. Integrates
+  with OpenCode V1 and V2 as an Agent Skills and CLI workflow (not a JS plugin):
+  ships 6 skills (lgui-setup, lgui-ux, lgui-ui, lgui-code, lgui-verify,
+  lgui-unity) registered via opencode.json, scaffolds a project-root AGENTS.md,
+  and exposes --json CLI commands for TypeScript/UI/MVC/i18n checks, headless
+  and browser tests, multi-viewport screenshot verification, and Unity 6 +
+  PuerTS export. Requires Node 24+ and Chrome or Edge. Source-Available
+  (PolyForm Shield 1.0.0 with LumioGames Additional Permission).
+scope:
+  - global
+  - project
+tags:
+  - game-ui
+  - cli
+  - agent-skills
+  - fairygui
+  - unity
+  - typescript
+homepage: https://lumiogames.github.io/LGUI/
+installation: |
+  ```bash
+  git clone --depth 1 https://github.com/LumioGames/LGUI ~/.local/share/lgui
+  ```
+  Add `"~/.local/share/lgui/plugin/skills"` to the `"skills"` array in `~/.config/opencode/opencode.json` (or `"skills": { "paths": ["~/.local/share/lgui/plugin/skills"] }` on OpenCode V1), then verify with `node "$HOME/.local/share/lgui/plugin/tools/lgui.mjs" doctor --json`.
