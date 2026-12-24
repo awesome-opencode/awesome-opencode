@@ -1,0 +1,5 @@
+name: Drawa
+repo: https://github.com/HimalayanNomads/drawa
+tagline: Run OpenCode sessions side by side on a local browser canvas
+description: Local web UI for macOS and Linux that runs each OpenCode session as a card on a canvas, next to Claude Code or Codex sessions if you use them. The files a session reads and edits and the commands it runs appear beside its card, with diffs and tool approvals in place. Uses your installed opencode CLI and its providers. Tested with OpenCode V1 (1.18.32).
+homepage: https://drawa.cc
