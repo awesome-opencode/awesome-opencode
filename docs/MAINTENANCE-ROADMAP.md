@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 21:05 UTC
+**Last updated:** 2026-12-24 21:30 UTC
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -18,7 +18,7 @@ This is the working control document. Update progress here after each meaningful
 | C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; 119/119 regression tests. Published registry bytes unchanged; downstream consumer review still pending |
 | C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts and pinned records. Maintainer/mobile/downstream review before publication |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
-| P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; 34 exact-head decisions and unsent drafts across three batches await maintainer review |
+| P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; 59 exact-head decisions and unsent drafts across five batches await maintainer review |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
 | G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent Rhighs/community drafts |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
@@ -202,7 +202,7 @@ At each work session: read branch HEAD and this document; choose the next unbloc
 
 | 2026-12-24 | Generate compact V2-first preview with complete stable identity partition | Five deterministic Markdown files, 200 unique detail IDs, 143 current V2 / 20 confirmed V1 / 18 V1-supported V2-unverified / 16 unverified / 3 historical; 119/119 tests. Safe literal rendering, checked links and explicit scope/excerpt caveats; no publication or change to existing README/registry. | [Preview](preview/README.md), [reproduce/check](../maintenance/README.md#compact-v2-first-preview) |
 
-**Next actionable checkpoint:** review the generated [V2-first catalog preview](preview/README.md) for editorial discovery, legacy labels and mobile/downstream consumers; decide on production integration separately, without changing public README or registry now. Approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) and [twelve-case second batch](pr-decision-batch-2-2026-12-24.md) plus [twelve-case third batch](pr-decision-batch-3-2026-12-24.md) and [thirteen-case fourth batch](pr-decision-batch-4-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
+**Next actionable checkpoint:** review the generated [V2-first catalog preview](preview/README.md) for editorial discovery, legacy labels and mobile/downstream consumers; decide on production integration separately, without changing public README or registry now. Approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) and [twelve-case second batch](pr-decision-batch-2-2026-12-24.md) plus [twelve-case third batch](pr-decision-batch-3-2026-12-24.md) and [thirteen-case fourth batch](pr-decision-batch-4-2026-12-24.md) plus [twelve-case fifth batch](pr-decision-batch-5-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
 
 
 ### 21:00 UTC — Head-pinned backlog decision queue (proposal only)
@@ -230,3 +230,7 @@ Ten exact open PR heads match the prior proposed ledger. The decision packet pro
 ### P2 decision batch 4 — 24 December 2026
 
 [13 further exact-head proposed decisions](pr-decision-batch-4-2026-12-24.md), 47 distinct PRs across four packets. One next-review candidate (#1135), six scoped update proposals, three enhanced-review proposals, three existing-entry corrections (#1164/#1189/#1190) with suggested YAML replacements only. All 13 live heads match the proposed ledger; ten new identities absent from the 200-record original registry, three intentional corrections. AndCode and Drawa have materially newer dual-generation source; native V2 on-device/plug-in support is not inferred. Six pinned One Dark themes checked against 50 required legacy keys and actual V2 migration source. Stable CodeNomad v2.0.7 floor differs from development; Vestige source release is not equivalent proof of npm/PyPI artifact availability. No V1 rejection, closure, data edits, package execution, comments, approvals or public PR actions. Whole-catalog candidate validation remains pending.
+
+### P2 decision batch 5 — 24 December 2026
+
+[12 format/source/eligibility proposals](pr-decision-batch-5-2026-12-24.md), 59 distinct PRs across five packets. All 12 observed open heads matched the proposed ledger; ten README-only, one malformed YAML URI, one provider-access policy-sensitive YAML. Eleven needs-update proposals (priority #1052/#1059/#1157), one neutral policy hold (#1036). Eight entries below current published traction threshold held for applicable eligibility or agreed emerging-project review, not automatically closed. Canonical public documentation for No Stairs Please found, but hosted source and OpenCode-specific setup remain unclear. V2 native factory, V1 legacy adapter, scoped MCP/file-only integration and standalone desktop fork distinguished. All replies unsent; no changes to ledger, catalog, upstream code, accounts, payments, public comments, PR state or publication.
