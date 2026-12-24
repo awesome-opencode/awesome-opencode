@@ -1,0 +1,13 @@
+name: AI-Driven Dev
+repo: https://github.com/ai-driven-dev/framework
+tagline: AI-Driven Development framework that helps engineering teams go from idea to draft pull request.
+description: AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. MIT skills, agents and hooks take a request from spec and plan to implementation, independent review and a draft pull request. Installs as flat files in `.opencode/` with `npx @ai-driven-dev/cli@latest setup --ide opencode`, or machine-wide with `--global`; supports OpenCode V1 and V2 (some hook limits on V2, documented in docs/COMPATIBILITY.md). Also installs in Claude Code, Codex, Cursor, GitHub Copilot, Kilo Code, Antigravity CLI, Kiro and Kimi Code CLI.
+scope:
+  - project
+  - global
+tags:
+  - workflow
+  - spec-driven
+  - skills
+  - agents
+  - code-review
