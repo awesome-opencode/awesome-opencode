@@ -20,7 +20,7 @@ This is the working control document. Update progress here after each meaningful
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
 | P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; ten exact-head decisions and unsent drafts await maintainer review |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
-| G1 Community governance | NOT STARTED | Draft realistic review rubric and volunteer roles with Lucas and Rhighs |
+| G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent Rhighs/community drafts |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
 
 ### Existing evidence
@@ -214,3 +214,7 @@ Actual Node v24.24.0 from the trusted maintenance checkout validated both JSON r
 ### P2 pilot checkpoint — 24 December 2026
 
 Ten exact open PR heads match the prior proposed ledger. The decision packet proposes two initial ready-for-review candidates (#1029 and #1009), one duplicate with a canonical open counterpart (#1019/#1066), three generated-document fixes (#1026/#1037/#1119), one moved source (#1058), one native-overlap clarification (#1158) and enhanced authorization review (#1113). Actual trusted generator source checked in Node reproduced and removed blank lines in four catalog descriptions; no production deployment or rendered GitHub check. All statuses and reply drafts remain proposed/unsent. The 52 `review_capacity` ledger rows derive solely from original traction deferrals, not independent reviewer-time decisions; no automated closure. See [pilot packet](pr-decision-pilot-2026-12-24.md).
+
+
+### 21:15 UTC — Maintainer policy and community review draft
+[Policy proposal](MAINTAINER-POLICY-PROPOSAL.md) now distinguishes the 52 initial traction-screened deferrals from genuine reviewer capacity, using #427 as a calibration case. Recommendation: maintain thresholds as priority signals with an explicit, narrow evidence-based emerging/exception lane; no weaker security or relevance rules. Draft includes review tiers and scope/risk gates, volunteer roles with least-privilege boundaries, private security reporting proposal, maintainer decision checklist, and unsent drafts for Rhighs/public call. Nothing has been accepted, closed, or posted. Await owner/co-maintainer policy review before applying a single backlog decision or activating workflows. Continue source-review prep on branch.
