@@ -1,0 +1,26 @@
+name: BullModel MCP
+repo: https://github.com/BullModel/bullmodel-mcp
+tagline: Live LLM token pricing, $1 budget simulator, and OpenCode config generator MCP
+description: Read-only MIT STDIO MCP server (`npx -y bullmodel-mcp`) that checks live USD/1M token pricing across 220+ models, estimates $1 coding budgets, and generates drop-in `opencode.json` OpenAI-compatible provider configs via `get_client_setup(client="opencode")`. Works with OpenCode V1 and V2 MCP stdio configurations.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - pricing
+  - provider
+  - opencode
+homepage: https://www.npmjs.com/package/bullmodel-mcp
+installation: |
+  Add `bullmodel-mcp` to `~/.config/opencode/opencode.json` or `.opencode/opencode.json`:
+
+  ```json
+  {
+    "mcp": {
+      "bullmodel": {
+        "type": "local",
+        "command": ["npx", "-y", "bullmodel-mcp"]
+      }
+    }
+  }
+  ```
