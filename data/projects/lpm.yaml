@@ -1,0 +1,10 @@
+name: lpm
+repo: https://github.com/gug007/lpm
+tagline: Desktop app that runs OpenCode next to your project's dev servers, with live status for every session.
+description: Free, MIT-licensed desktop app (macOS; Windows and Linux in beta) with a built-in terminal. Start OpenCode in a project's tab next to its dev servers, see whether each session is working, waiting for you or done, reopen past OpenCode sessions, and give each agent its own git worktree or project copy. Supports OpenCode V1 and V2 - status and resume work with both, the chat view with V2 only. Also runs Claude Code, Codex, Gemini CLI and Cursor CLI.
+homepage: https://lpm.cx
+tags:
+- desktop
+- client
+- orchestration
+- worktrees
