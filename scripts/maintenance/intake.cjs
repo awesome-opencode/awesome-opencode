@@ -174,4 +174,4 @@ if (require.main === module) {
     process.exitCode = 1;
   }
 }
-module.exports = { LIMITS, isEntryPath, validatePaths, collect, runWorker, run, utf8 };
+module.exports = { LIMITS, isEntryPath, validatePaths, collect, runWorker, run, utf8, boundedFile };

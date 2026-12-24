@@ -1,0 +1,42 @@
+# NON-ACTIVE DESIGN EXAMPLE: outside .github/workflows.
+# Review transport budgets and workflow protection before activation.
+name: Trusted PR data intake (prototype)
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  trusted-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact trusted base (never PR checkout)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: awesome-opencode/awesome-opencode
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          path: trusted
+      - name: Set up Node from pinned action
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+      - name: Install trusted base lockfile without lifecycle scripts
+        working-directory: trusted
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate GitHub merge identity and bounded data-only change set
+        working-directory: trusted
+        env:
+          EXPECTED_BASE: ${{ github.event.pull_request.base.sha }}
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node scripts/maintenance/git-stage.cjs --fetch \
+            --event "$GITHUB_EVENT_PATH" \
+            --base "$EXPECTED_BASE" --head "$EXPECTED_HEAD" \
+            --candidate "$GITHUB_SHA"
+          # Exit 2 requires human review; do not mask as successful.
