@@ -164,3 +164,15 @@ test('noncanonical duplicate-key manifest rejected even with independently suppl
   const bytes=Buffer.from(original.replace('"schema_version": 1,','"schema_version": 1,\n  "schema_version": 1,'));
   fs.writeFileSync(file,bytes);assert.throws(()=>verifyBundle(f.dir,{...f.expected,manifest_sha256:hash(bytes)}),/Noncanonical artifact manifest/);
 });
+
+test('shared generator canonical duplicate policy preserves monorepo subpaths',t=>{
+  const b=catalogFixture(t);
+  b.put('data/projects/another.yaml',entry.replace('example/project','EXAMPLE/PROJECT.git/'));
+  assert.throws(()=>catalog.generateReadme(b.root),/Duplicate published repository identity/);assertUnchanged(b);
+  b.put('data/projects/another.yaml',entry.replace('example/project','EXAMPLE/PROJECT/tree/main/packages/other'));
+  assert.equal(catalog.loadCatalog(b.root).count,2);
+});
+test('guard rejects empty userinfo and raw backslash without fetching links',()=>{
+  for(const url of ['https://@example.org/path','https://example.org\\path'])assert.equal(catalog.safeLink(url),false);
+  assert.notEqual(catalog.repoIdentity('https://github.com/example/project/tree/main/packages/One'),catalog.repoIdentity('https://github.com/example/project/tree/main/packages/one'));
+});

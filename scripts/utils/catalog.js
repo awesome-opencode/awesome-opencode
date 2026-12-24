@@ -1,14 +1,47 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
-const {allPaths,collect,runWorker,boundedFile,utf8}=require('../maintenance/intake.cjs');
+const {LIMITS,allPaths,collect,runWorker,boundedFile,utf8}=require('../maintenance/intake.cjs');
 const {parseEntry}=require('../maintenance/intake-worker.cjs');
 const {generateEntryHtml}=require('./template');
 const CATEGORIES=['plugins','themes','agents','projects','resources'];
 const ROOT=path.resolve(__dirname,'../..');
 function fail(s){throw new Error(s);}
 function safeLink(s){
-  if(typeof s!=='string'||!/^https:\/\//.test(s)||/[\s<>"\u0000-\u001f]/.test(s))return false;
+  if(typeof s!=='string'||!/^https:\/\//.test(s)||/[\s<>"\\\u0000-\u001f\u007f]/.test(s))return false;
+  if(s.slice(8).split(/[/?#]/,1)[0].includes('@'))return false;
   try{const u=new URL(s);return !!u.hostname&&u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}
+}
+function repoIdentity(s){
+  if(!safeLink(s))fail('Invalid catalog link');
+  const u=new URL(s);
+  // Conservative URL identity: do not chase redirects or discard branch,
+  // subpath, query or fragment. GitHub owner/repository names are insensitive
+  // to case; the optional .git suffix and trailing slash are equivalent.
+  if(u.hostname==='github.com'&&!u.port){
+    const parts=u.pathname.split('/').slice(1);
+    while(parts.at(-1)==='')parts.pop();
+    if(parts.length>=2&&parts.slice(0,2).every(x=>/^[a-zA-Z0-9_.-]+$/.test(x))){
+      parts[0]=parts[0].toLowerCase();parts[1]=parts[1].toLowerCase().replace(/\.git$/,'');
+      u.pathname='/'+parts.join('/');
+    }
+  }
+  return u.href;
+}
+function catalogFromFiles(files,{remaining=()=>LIMITS.parseTimeoutMs}={}){
+  const groups=Object.fromEntries(CATEGORIES.map(type=>[type,[]])),ids=new Set(),repos=new Set();
+  runWorker(files,Math.min(LIMITS.parseTimeoutMs,remaining()));
+  for(const f of files){
+    remaining();
+    const [,type,name]=f.path.split('/'),record=parseEntry(f.text);
+    if(!safeLink(record.repo)||(record.homepage!==undefined&&!safeLink(record.homepage)))fail('Invalid catalog link: '+f.path);
+    if(type==='examples')continue;
+    const id=name.slice(0,-5),identity=repoIdentity(record.repo);
+    if(ids.has(id))fail('Duplicate published product ID: '+id);
+    if(repos.has(identity))fail('Duplicate published repository identity: '+id);
+    ids.add(id);repos.add(identity);groups[type].push({...record,_fileName:id});
+  }
+  remaining();
+  return {groups,count:ids.size,files:files.map(f=>f.path)};
 }
 function loadCatalog(root=ROOT){
   // All five published category directories must exist. Missing is an error,
@@ -18,19 +51,7 @@ function loadCatalog(root=ROOT){
     if(!fs.existsSync(dir)||!fs.lstatSync(dir).isDirectory()||fs.lstatSync(dir).isSymbolicLink())fail('Required category missing or invalid: '+type);
   }
   const files=allPaths(root),input=collect(root,files,true);
-  runWorker(input.files);
-  const groups=Object.fromEntries(CATEGORIES.map(type=>[type,[]])),ids=new Set();
-  // Same immutable bytes and same restricted parser as intake. The bounded
-  // worker has already parsed the entire input successfully.
-  for(const f of input.files){
-    const [,type,name]=f.path.split('/'),record=parseEntry(f.text);
-    if(!safeLink(record.repo)||(record.homepage!==undefined&&!safeLink(record.homepage)))fail('Invalid catalog link: '+f.path);
-    if(type==='examples')continue;
-    const id=name.slice(0,-5);
-    if(ids.has(id))fail('Duplicate published product ID: '+id);
-    ids.add(id);groups[type].push({...record,_fileName:id});
-  }
-  return {groups,count:ids.size,files};
+  return catalogFromFiles(input.files);
 }
 function renderReadme(catalog,root=ROOT){
   const template=utf8(boundedFile(path.join(root,'templates','README.template.md'),65536));
@@ -89,4 +110,4 @@ function exportRegistry({root=ROOT,outputPath=null,pretty=false}={}){
   if(outputPath)atomicWrite(outputPath,text,{createDirectory:true});
   return {text,count:catalog.count};
 }
-module.exports={ROOT,CATEGORIES,loadCatalog,renderReadme,renderRegistry,generateReadme,exportRegistry,realDirectory,atomicWrite};
+module.exports={ROOT,CATEGORIES,safeLink,repoIdentity,catalogFromFiles,loadCatalog,renderReadme,renderRegistry,generateReadme,exportRegistry,realDirectory,atomicWrite};

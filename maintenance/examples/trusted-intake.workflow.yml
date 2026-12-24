@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout exact trusted base (never PR checkout)
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           repository: awesome-opencode/awesome-opencode
           ref: ${{ github.event.pull_request.base.sha }}
@@ -23,13 +23,14 @@ jobs:
           fetch-depth: 1
           path: trusted
       - name: Set up Node from pinned action
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
-          node-version: '20'
+          node-version: '24.24.0'
+          package-manager-cache: false
       - name: Install trusted base lockfile without lifecycle scripts
         working-directory: trusted
         run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Validate GitHub merge identity and bounded data-only change set
+      - name: Validate GitHub merge identity and bounded merged catalog and route bulk changes to human review
         working-directory: trusted
         env:
           EXPECTED_BASE: ${{ github.event.pull_request.base.sha }}
