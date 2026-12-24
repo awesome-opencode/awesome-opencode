@@ -1,0 +1,12 @@
+name: teamlead
+repo: https://github.com/LittleChenLiya/teamlead
+tagline: Parallel goal plans and resumable runs driven by OpenCode CLI
+description: A CLI, MCP server and DSH plugin that splits one goal into dependency-aware task lines, runs them through the OpenCode CLI login already on the machine, checks declared artifacts, resumes interrupted runs from disk, and merges one report. OpenCode support is documented with `--backend opencode` and auto-discovers the CLI bundled with the desktop app on Windows.
+tags:
+  - multi-agent
+  - orchestration
+  - opencode
+  - cli
+  - mcp
+  - resume
+homepage: https://www.npmjs.com/package/@xiangyixie/teamlead
