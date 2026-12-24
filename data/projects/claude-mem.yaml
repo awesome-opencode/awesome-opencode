@@ -1,0 +1,57 @@
+name: Claude-Mem
+repo: https://github.com/thedotmack/claude-mem
+tagline: Persistent cross-session memory plugin and MCP server for OpenCode
+description: Captures tool usage and session summaries in a local SQLite and vector index, then injects relevant prior context back into new sessions. Supports OpenCode V1 and V2 (1.3.4+) via `npx -y claude-mem@17.18.1 install --ide opencode`, as well as opt-in MCP integration over local stdio (`npx -y claude-mem@17.18.1 mcp`, no API key required for local MCP reads) or hosted OAuth 2.1 Streamable HTTP (`https://cmem.ai/api/mcp`). Apache-2.0.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - memory
+  - context
+  - opencode
+  - local-first
+min_version: "1.3.4"
+homepage: https://github.com/thedotmack/claude-mem
+installation: |
+  Requires Node.js 20.19+ (or 22.12+) and Bun for local execution.
+
+  ### Option 1: OpenCode Plugin Installer (Recommended)
+
+  ```bash
+  npx -y claude-mem@17.18.1 install --ide opencode
+  ```
+
+  Restart OpenCode after installing.
+
+  ### Option 2: Opt-in Local Stdio MCP (`opencode.json`)
+
+  Add to `~/.config/opencode/opencode.json` or `.opencode/opencode.json` when you want to enable Claude-Mem MCP tools (zero API key required for local MCP reads):
+
+  ```json
+  {
+    "mcp": {
+      "claude-mem": {
+        "type": "local",
+        "command": ["npx", "-y", "claude-mem@17.18.1", "mcp"],
+        "enabled": true
+      }
+    }
+  }
+  ```
+
+  ### Option 3: Opt-in Hosted Streamable HTTP MCP (OAuth 2.1)
+
+  Connect to the hosted endpoint (`https://cmem.ai/api/mcp`, OAuth 2.1 PKCE `S256` with Dynamic Client Registration at `https://cmem.ai/oauth/register`; no static API key):
+
+  ```json
+  {
+    "mcp": {
+      "claude-mem": {
+        "type": "remote",
+        "url": "https://cmem.ai/api/mcp",
+        "enabled": true
+      }
+    }
+  }
+  ```
