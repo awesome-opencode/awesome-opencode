@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 20:25 UTC  
+**Last updated:** 2026-12-24 20:29 UTC  
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -14,7 +14,7 @@ This is the working control document. Update progress here after each meaningful
 | S0 Dependency security | DONE | PR #1202 merged independently; main now locks js-yaml 4.3.2 |
 | S1 Trusted ingestion & CI | IN PROGRESS | Bounded immutable whole-catalog validation, SHA-bound artifact and literal editorial renderer tested (115/115); staged activation runbook complete. Live runner transport, resource/protection verification and editorial publication review remain open |
 | C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
-| C2 Compatibility evidence | IN PROGRESS | 14/200 entries individually assessed against pinned source: 9 current V2, 1 confirmed V1 legacy, 1 V1/V2 unknown, 2 archive, 1 unverified; 186 remain unassessed. No runtime checks |
+| C2 Compatibility evidence | IN PROGRESS | 31/200 entries individually assessed: 26 current V2, 1 confirmed V1 legacy, 1 V1-supported/V2-unknown, 2 archive, 1 unverified; 169 remain unassessed. No runtime checks |
 | C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
 | C4 Public presentation | NOT STARTED | Review V2-first preview, legacy V1, unverified, archive and stable JSON contract before merge |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
@@ -27,6 +27,7 @@ This is the working control document. Update progress here after each meaningful
 
 - [Initial investigation and design](audit-2026-12-24.md)
 - [Published catalog: 200-row snapshot](catalog-audit-2026-12-24.tsv)
+- [C2 second plugin batch: 17 entries](compatibility-plugin-batch-2-2026-12-24.md), [structured records](../maintenance/assessments/2026-12-24-plugin-batch-2.json); combined 31 records validated in hosted V8 with documented shims.
 - [C2 compatibility pilot: 14 entries](compatibility-pilot-2026-12-24.md), [structured records](../maintenance/assessments/2026-12-24-pilot.json); exact offline CLI validation passed.
 - [PR queue: 176-row snapshot](pr-triage-2026-12-24.tsv)
 - [Offline maintenance foundation](../maintenance/README.md), [test checkpoint f11158a2](https://github.com/awesome-opencode/awesome-opencode/commit/f11158a24f644ae42068d509572c610d84a5b684)
@@ -84,6 +85,7 @@ Why now: old V1 plugin and client contracts do not run unchanged on V2. Other en
 - [x] Implement separate V1 and V2 states, lifecycle, evidence/date, review status, PR ledger validation and offline deterministic preview tooling. Initial 29/29 tests.
 - [ ] Review and freeze metadata schema semantics. Keep existing YAML record paths/IDs and existing dist/registry.json consumers stable. Existing minVersion is ambiguous without an OpenCode generation, so add explicit generation/range semantics. Separate source facts from reviewer judgments.
 - [x] Initial compatibility pilot: 14 pinned source assessments and a validated 200-ID dry-run view. [Source evidence and test result](compatibility-pilot-2026-12-24.md); 24/28 major slots source-reviewed; four unknown. Source/tag does not establish package artifact or runtime. Separate dual-entrypoint plugins, file-only skills, versioned external clients and editions.
+- [x] Second compatibility batch: 17 published plugins, 9 dual and 8 V2-only current editions, 34/34 major slots source-reviewed. Five old V1 release/branch options separately pinned and reviewed. Cloud Node executor disconnected; hosted V8 validator+views with read-only shims passed combined 31 IDs. [Batch evidence](compatibility-plugin-batch-2-2026-12-24.md).
 - [ ] Continue converting first-pass audit to structured assessments with exact source/release revision, observation date, reason and confidence. Never mechanically translate a README regex into supported. Use unverified where insufficient.
 - [ ] Canonicalize 18 redirects and inspect transferred/rebranded projects individually; review older head flags and explicitly archived/replaced cases. Preserve valid pin/edition links. Don't equate renamed with obsolete.
 - [ ] Continue auditing current V2 candidates in bounded batches (initial 14 done; adapt to risk and reviewer capacity). Report counts, evidence provenance and unresolved cases; next batch begins where last committed record ends.
@@ -151,6 +153,7 @@ Two maintainers cannot provide comprehensive continuous security assurance for h
 | 2026-12-24 | Validate entire immutable merged catalog before ordinary PR intake | Global bounded tree, stable ID and repository URL identity, conservative monorepo paths, explicit bulk review, 108/108 tests. Live runner transport/protections and editorial safety still open | Prototype, [969baecd](https://github.com/awesome-opencode/awesome-opencode/commit/969baecdceca532062a2659d760adf3173b39c12) |
 | 2026-12-24 | Render editorial data literally and define staged activation | 115/115 tests, 83 preview entry blocks changed deliberately while all 200 repo URLs, 196 badges and registry preserved. Actual production workflow settings inaccessible; explicit read-only pilot and rollback prerequisites | Prototype/runbook, [3ac09afd](https://github.com/awesome-opencode/awesome-opencode/commit/3ac09afd7b850a9074d1e94bfb68028cab4ec1b5) |
 | 2026-12-24 | Treat source-reviewed compatibility as major-version and edition-specific | 14-pilot records and controls verify dual hooks, portable files, external version gates, four unknown slots and archive precedence. No release artifact/runtime or security certification | [Pilot](compatibility-pilot-2026-12-24.md), [fc8ba81f](https://github.com/awesome-opencode/awesome-opencode/commit/fc8ba81f1e5e4dfef15aa7d18e22a2fb7a806dd2) |
+| 2026-12-24 | Preserve V1 legacy editions even while current product is V2-only | Second batch 17 source-reviewed plugins, five explicit old V1 release/branch paths; 31 total records and 200-ID projection validated in hosted V8 with shims, no Node rerun yet | [Batch 2](compatibility-plugin-batch-2-2026-12-24.md) |
 | 2026-12-24 | One stable canonical catalog; separate projections | Current 200-item JSON and generated README are useful contracts; don't break downstream consumers | Proposed, implementation review |
 | 2026-12-24 | Record unknown vs unsupported, separate lifecycle and review strength | Avoid misrepresenting projects; age and stars not conclusive | Dry-run foundation implemented |
 | 2026-12-24 | Close only reviewed, evidence-backed and approved batches | Lucas wants transparent reasons with apology and re-review path; policy not yet settled | No closures; draft policy |
