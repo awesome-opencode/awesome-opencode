@@ -1,0 +1,5 @@
+name: anclav
+repo: https://github.com/anclav-dev/anclav
+homepage: https://anclav.sh
+tagline: Isolated Linux microVMs for OpenCode with fail-closed networking, BLAKE3 sync, and an isolated browser.
+description: Open-source Rust desktop app and CLI that runs OpenCode (V1 and V2) alongside Claude Code, Codex, and Antigravity inside independent Debian 13 microVMs on macOS (Apple Silicon), Linux (KVM), Windows 11 (WSL2 + nested KVM), and remote VPS hosts. Each workspace gets bidirectional BLAKE3 project sync, fail-closed userspace networking (WireGuard, SOCKS5, HTTP, SSH, or Tor), multi-account switching, an isolated built-in browser, and an approval-gated MCP host-tools bridge. AGPL-3.0.
