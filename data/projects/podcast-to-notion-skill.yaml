@@ -1,0 +1,21 @@
+name: Podcast Agent Skill
+repo: https://github.com/JinghaoZhao/podcast-agent-skill
+tagline: Local-first podcast agent skill (15+ platforms, MLX + faster-whisper, 9 languages, Obsidian/Notion/Anki/Readwise).
+description: Universal local-first AI Agent Skill and Python CLI that discovers and ingests podcasts from 15+ platforms (Apple Podcasts, Spotify, Overcast, Pocket Casts, Substack, YouTube, Xiaoyuzhou, RSS/OPML, or local audio), runs fast local transcription (Apple Silicon MLX/CoreML ~75x RT or cross-platform faster-whisper, zero ASR keys), synthesizes structured & 9-language bilingual notes via your host agent or 14 AI providers, supports cross-episode Q&A, and exports to 11 formats (Obsidian, Notion MCP/API, Readwise, Logseq, Tana, Anki, Markdown, SRT/VTT, HTML).
+scope:
+- global
+- project
+tags:
+- skill
+- podcast
+- mlx
+- transcription
+- obsidian
+- notion
+- mcp
+installation: |
+  Install via the open skills CLI:
+
+  ```bash
+  npx skills add JinghaoZhao/podcast-agent-skill -g -a opencode
+  ```
