@@ -1,0 +1,33 @@
+name: "IMBA Wallet Agent MCP & Skill"
+repo: https://github.com/IMBAwallet/agent-mcp
+tagline: "Prepaid virtual Visa/Mastercard cards, 150+ country eSIMs, and 20,000+ gift cards via MCP & Skill"
+description: >-
+  MIT-licensed Streamable HTTP MCP servers (keyless hosted docs MCP at
+  https://imbawallet.com/mcp/docs and Ed25519-signed prepaid spend-only MCP at
+  https://imbawallet.com/mcp/spend with zero crypto-withdrawal endpoints),
+  OpenAPI 3.0.3 specification, and an Agent Skill enabling AI coding agents
+  to issue virtual Visa/Mastercard cards, purchase travel eSIMs for 150+
+  countries, and buy 20,000+ digital gift cards within strict prepaid limits.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - skills
+  - payments
+  - cards
+  - esim
+  - openapi
+homepage: https://api-docs.imbawallet.com/agent
+installation: |
+  Install the Agent Skill for OpenCode:
+
+  ```sh
+  npx skills add IMBAwallet/agent-mcp --skill imba-agent
+  ```
+
+  Or connect the keyless read-only docs MCP server directly:
+
+  ```sh
+  npx -y @imba_wallet/agent-mcp-docs@0.1.5
+  ```
