@@ -1,0 +1,5 @@
+name: GenMagic MCP & Agent Plugin
+repo: https://github.com/founden-bot/genmagic-plugin
+homepage: https://genmagic.co/mcp
+tagline: Pay-as-you-go MCP server and plugin giving OpenCode access to 460+ image, video, music, and speech models.
+description: Connects OpenCode (V1 and V2 via remote Streamable HTTP MCP at https://genmagic.co/api/mcp) to 460+ multimodal AI models (Veo 3.1, Seedance 2.5, Wan 3.0, FLUX 3.1, Nano Banana, GPT Image, Google Lyria 4, and ElevenLabs speech) under one API key and pay-as-you-go balance with per-run cost quotes and zero charge for failed renders.
