@@ -1,0 +1,10 @@
+name: OneCLI
+repo: https://github.com/onecli/onecli
+tagline: Run OpenCode through a gateway that holds your API keys
+description: "Credential vault and gateway for coding agents, for OpenCode V1. `onecli run -- opencode` starts OpenCode with an agent session on your vault. OpenCode calls APIs as usual with no real key, and the gateway checks permissions, adds the credential and logs the call. Over 100 connectors, per-tool permissions, and approval by a person when you want it. Open source (Apache-2.0), self-hosted or cloud."
+homepage: https://onecli.sh/docs/guides/coding-agents/opencode
+tags:
+  - security
+  - credentials
+  - gateway
+  - self-hosted
