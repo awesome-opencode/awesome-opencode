@@ -15,8 +15,8 @@ This is the working control document. Update progress here after each meaningful
 | S1 Trusted ingestion & CI | IN PROGRESS | Bounded immutable whole-catalog validation, SHA-bound artifact and literal editorial renderer tested (115/115); staged activation runbook complete. Live runner transport, resource/protection verification and editorial publication review remain open |
 | C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
 | C2 Compatibility evidence | FIRST PASS DONE | 200/200 individually assessed: 143 current V2, 20 confirmed V1 legacy, 18 V1-supported/V2-unknown, 3 archive, 16 assessed unverified; zero unassessed. Actual Node v24.24.0 schema validation and exact 200-ID dry-run projection passed; no upstream runtime checks or security certification |
-| C3 Catalog/data model | FOUNDATION DONE | 29/29 tests of offline assessment/ledger/views planner; integrate with real data safely next |
-| C4 Public presentation | NOT STARTED | Review V2-first preview, legacy V1, unverified, archive and stable JSON contract before merge |
+| C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; 119/119 regression tests. Published registry bytes unchanged; downstream consumer review still pending |
+| C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts and pinned records. Maintainer/mobile/downstream review before publication |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
 | P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; ten exact-head decisions and unsent drafts await maintainer review |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
@@ -111,13 +111,14 @@ Why now: old V1 plugin and client contracts do not run unchanged on V2. Other en
 - [ ] Continue auditing current V2 candidates in bounded batches (183 done; adapt to risk and reviewer capacity). Report counts, evidence provenance and unresolved cases; next batch begins where last committed record ends.
 - [ ] Audit legacy V1 entries. Preserve confirmed version ranges, actual working releases and historical context; V2 unknown is not V2 unsupported. Add a clear upgrade/legacy path.
 - [ ] Review category/relevance duplication beyond exact URL; differentiate native OpenCode functionality vs extensions vs unrelated/general tools. Reclassify rather than delete when applicable.
+- [x] Integrate the complete assessment overlay with deterministic, safe, compact branch-only Markdown views using existing validation/grouping/literal helpers; exact 200 detail IDs and 119/119 regression tests. [Preview home](preview/README.md) and [reproduce/check](../maintenance/README.md#compact-v2-first-preview). Published files remain byte-identical.
 - [ ] Unify loader, schema and generated views; validate IDs/fields and JSON compatibility with current consumers. Add fixtures for duplicates, V1-only, V2-only, dual support, unknown, inactive still useful, archived and redirects.
 
 **Exit gate:** every published ID has a recorded review disposition and evidence level or explicit unknown; no unexplained disappearance. Report verified counts by generation/status and tests of the actual exports.
 
 ## 4. Rebuild discovery and presentation (C4)
 
-- [ ] Draft a V2-first main README with a short official/current setup section, task-oriented navigation, visible compatibility and meaningful descriptions. Replace archived SDK links with current official build/client docs.
+- [x] Draft a branch-only V2-first [preview README](preview/README.md) with current official docs, indexed category navigation, compatibility labels and source/record links. Separate [current V2](preview/current-v2.md), [legacy V1](preview/legacy-v1.md), [unverified](preview/unverified.md) and [archive](preview/archive.md) detail pages. Source compatibility is not security or runtime certification; submitted descriptions and explicit review caveats are linked. Public README and registry remain unchanged.
 - [ ] Generate a linked legacy V1 catalog, unverified/in-review index, and historical archive from the same data. Keep search and older resources accessible; distinguish V1-confirmed/V2-unknown from V1-only.
 - [ ] Show what was checked, when and at what source/version; include clear "not a security certification" explanation and a request-review path.
 - [ ] Consider an optional searchable catalog frontend only after the core source, data and generated Markdown/JSON are stable. The repo remains useful standalone.
@@ -199,7 +200,9 @@ At each work session: read branch HEAD and this document; choose the next unbloc
 
 | 2026-12-24 | Complete the first full compatibility evidence pass, without publishing recommendations | All 200 stable records individually assessed and projected exactly once under the existing dry-run CLI; 143 current-v2, 20 confirmed V1 legacy, 18 V1-supported/V2-unknown, 16 unverified and 3 archive. Source-only scope; no runtime, account or public effects. | [Batch 12](compatibility-project-batch-12-2026-12-24.md) |
 
-**Next actionable checkpoint:** review the full C2 dry-run projection and propose C4 editorial/legacy presentation on this branch without changing public README or registry; then approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
+| 2026-12-24 | Generate compact V2-first preview with complete stable identity partition | Five deterministic Markdown files, 200 unique detail IDs, 143 current V2 / 20 confirmed V1 / 18 V1-supported V2-unverified / 16 unverified / 3 historical; 119/119 tests. Safe literal rendering, checked links and explicit scope/excerpt caveats; no publication or change to existing README/registry. | [Preview](preview/README.md), [reproduce/check](../maintenance/README.md#compact-v2-first-preview) |
+
+**Next actionable checkpoint:** review the generated [V2-first catalog preview](preview/README.md) for editorial discovery, legacy labels and mobile/downstream consumers; decide on production integration separately, without changing public README or registry now. Approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
 
 
 ### 21:00 UTC — Head-pinned backlog decision queue (proposal only)
