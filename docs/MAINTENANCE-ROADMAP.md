@@ -18,7 +18,7 @@ This is the working control document. Update progress here after each meaningful
 | C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; 119/119 regression tests. Published registry bytes unchanged; downstream consumer review still pending |
 | C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts and pinned records. Maintainer/mobile/downstream review before publication |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
-| P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; ten exact-head decisions and unsent drafts await maintainer review |
+| P2 Reviewed dispositions | PROPOSED PILOT READY | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch; 22 exact-head decisions and unsent drafts across two batches await maintainer review |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
 | G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent Rhighs/community drafts |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
@@ -202,7 +202,7 @@ At each work session: read branch HEAD and this document; choose the next unbloc
 
 | 2026-12-24 | Generate compact V2-first preview with complete stable identity partition | Five deterministic Markdown files, 200 unique detail IDs, 143 current V2 / 20 confirmed V1 / 18 V1-supported V2-unverified / 16 unverified / 3 historical; 119/119 tests. Safe literal rendering, checked links and explicit scope/excerpt caveats; no publication or change to existing README/registry. | [Preview](preview/README.md), [reproduce/check](../maintenance/README.md#compact-v2-first-preview) |
 
-**Next actionable checkpoint:** review the generated [V2-first catalog preview](preview/README.md) for editorial discovery, legacy labels and mobile/downstream consumers; decide on production integration separately, without changing public README or registry now. Approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
+**Next actionable checkpoint:** review the generated [V2-first catalog preview](preview/README.md) for editorial discovery, legacy labels and mobile/downstream consumers; decide on production integration separately, without changing public README or registry now. Approve or revise the bounded [head-pinned P2 decision pilot](pr-decision-pilot-2026-12-24.md) and [twelve-case second batch](pr-decision-batch-2-2026-12-24.md) (proposed dispositions and unsent messages only). Review S1 activation runbook and actual settings/hard resource boundaries in approved isolated runner. No active workflow, publication or public PR actions before separate approval.
 
 
 ### 21:00 UTC — Head-pinned backlog decision queue (proposal only)
@@ -218,3 +218,7 @@ Ten exact open PR heads match the prior proposed ledger. The decision packet pro
 
 ### 21:15 UTC — Maintainer policy and community review draft
 [Policy proposal](MAINTAINER-POLICY-PROPOSAL.md) now distinguishes the 52 initial traction-screened deferrals from genuine reviewer capacity, using #427 as a calibration case. Recommendation: maintain thresholds as priority signals with an explicit, narrow evidence-based emerging/exception lane; no weaker security or relevance rules. Draft includes review tiers and scope/risk gates, volunteer roles with least-privilege boundaries, private security reporting proposal, maintainer decision checklist, and unsent drafts for Rhighs/public call. Nothing has been accepted, closed, or posted. Await owner/co-maintainer policy review before applying a single backlog decision or activating workflows. Continue source-review prep on branch.
+
+### P2 decision batch 2 — 24 December 2026
+
+[12 further exact-open-head proposals](pr-decision-batch-2-2026-12-24.md), combined 22 distinct PRs in two packets. Four next-review candidates (#1021, #1033, #1056, #1061); eight require scoped updates or enhanced review. Tag/source review distinguishes V2 native integration, V1-specific legacy editions, parent app releases from published plugin packages, and hosted vs local service scopes. All twelve match the existing proposed ledger; no actual approvals, closures or messages. Manual YAML/path/required-field/tagline inspection only; trusted whole-catalog validation remains pending. The new maintainer-policy proposal governs eventual decision review, not automatic actions.
