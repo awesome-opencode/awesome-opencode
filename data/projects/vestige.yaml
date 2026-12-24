@@ -1,18 +1,20 @@
 name: Vestige
 repo: https://github.com/samvallad33/vestige
-tagline: Local persistent memory for OpenCode agents
-description: Adds local and project-scoped MCP memory to OpenCode, so agents can remember decisions, preferences, architecture context, and previous fixes across sessions.
+tagline: Deterministic nervous system for AI coding agents in Rust
+description: Replaces probabilistic guesswork with hard sub-millisecond code rules, signed Strata causal logs, and offline Ed25519 DSSE PR proofs over MCP and native hooks.
 scope:
   - global
   - project
 tags:
   - mcp
-  - memory
+  - security
+  - guardrails
+  - causal-memory
   - local-first
   - opencode
-  - ai-agents
+  - rust
 min_version: 1.16.2
 homepage: https://github.com/samvallad33/vestige
 installation: |
-  npm install -g vestige-mcp-server@latest
-  npx @vestige/init
+  npx -y vestige-mcp-server@latest
+  uvx vestige-mcp
