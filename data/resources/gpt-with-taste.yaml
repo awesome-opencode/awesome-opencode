@@ -1,0 +1,4 @@
+name: GPT with Taste
+repo: https://github.com/NB-Corp/gpt-with-taste
+tagline: Plain-language coding rules and turn-reminder setup for GPT-6.2 in OpenCode
+description: Open-source prompt ruleset for OpenCode V1 and V2 that keeps GPT-6.2 read-only on questions, verifies real code fixes, and removes routine sign-off boilerplate. Ships dedicated OpenCode setup docs (docs/harnesses/opencode.md) for opencode.json instructions and Agent Skills, with one-command uninstall.
