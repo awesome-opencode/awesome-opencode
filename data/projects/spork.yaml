@@ -1,0 +1,5 @@
+name: Spork
+repo: https://github.com/spork-run/spork-plugin
+homepage: https://spork.run
+tagline: More tools than you can shake a fork or spoon at — hosted OAuth 2.1 MCP server, CLI, and REST API for 8 web and media tools.
+description: Connect OpenCode to https://mcp.spork.run/mcp (OAuth 2.1 with per-connection tool allowlists and daily spend caps) or install the zero-dependency CLI (brew install spork-run/tap/spork) for website screenshots, URL to Markdown, schema-validated JSON extraction, HTML to PDF, background removal, image transforms, Whisper audio transcription, and FLUX.2 image generation on one credit balance. Includes official Agent Skills and 1,000 free starter credits. MIT plugin/SDKs.
