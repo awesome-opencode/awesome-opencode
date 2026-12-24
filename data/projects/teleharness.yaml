@@ -1,0 +1,11 @@
+name: Teleharness
+repo: https://github.com/al3x4kov/teleharness
+tagline: Self-hosted web UI and mobile PWA for OpenCode, Claude Code, Codex, and ACP CLIs
+description: Runs local opencode serve alongside Claude Code, Codex, and Gemini/ACP CLIs behind one self-hosted web UI and mobile PWA. Supports parallel git worktrees, an attention board, inline diff review with cross-model verification, a web PTY terminal, Telegram approval notifications, per-user OS sandboxing, and mid-thread CLI handoff when a usage limit hits. Supports OpenCode V1 and V2.
+tags:
+  - web-ui
+  - pwa
+  - self-hosted
+  - multi-agent
+  - worktrees
+homepage: https://al3x4kov.github.io/teleharness/
