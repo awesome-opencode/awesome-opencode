@@ -1,0 +1,106 @@
+# NON-ACTIVE DESIGN EXAMPLE. No actual push is implemented.
+# Require protected main/workflow paths, reviewed action pins, resource limits
+# and explicit activation review before placing this in .github/workflows.
+name: Trusted catalog artifact production and separate verification (prototype)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'awesome-opencode/awesome-opencode'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      source: ${{ steps.bundle.outputs.source }}
+      manifest_sha256: ${{ steps.bundle.outputs.manifest_sha256 }}
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Install only trusted pinned dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Produce complete SHA/run-bound artifact from unchanged trusted source
+        id: bundle
+        run: |
+          node scripts/maintenance/produce-artifact.cjs \
+            --source-sha "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID" --run-attempt "$GITHUB_RUN_ATTEMPT" \
+            --out "$RUNNER_TEMP/catalog-bundle" > "$RUNNER_TEMP/catalog-receipt.json"
+          printf 'source=%s\n' "$(jq -er .source_sha "$RUNNER_TEMP/catalog-receipt.json")" >> "$GITHUB_OUTPUT"
+          printf 'manifest_sha256=%s\n' "$(jq -er .manifest_sha256 "$RUNNER_TEMP/catalog-receipt.json")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        with:
+          name: catalog-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ runner.temp }}/catalog-bundle
+          if-no-files-found: error
+          retention-days: 1
+  verify-publisher:
+    if: github.ref == 'refs/heads/main' && github.repository == 'awesome-opencode/awesome-opencode'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Future publisher job only. No token persisted or used for a push here.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53 # v6.0.0
+        with:
+          name: catalog-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ runner.temp }}/catalog-bundle
+      - name: Verify only same-run fixed artifacts; no npm or repository/artifact scripts
+        env:
+          EXPECTED_SOURCE: ${{ needs.build.outputs.source }}
+          EXPECTED_MANIFEST_SHA256: ${{ needs.build.outputs.manifest_sha256 }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_SOURCE" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$EXPECTED_MANIFEST_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$EXPECTED_SOURCE" == "$GITHUB_SHA" ]]
+          [[ "$(git rev-parse HEAD)" == "$EXPECTED_SOURCE" ]]
+          [[ "$(GIT_TERMINAL_PROMPT=0 git ls-remote https://github.com/awesome-opencode/awesome-opencode.git refs/heads/main)" == "$EXPECTED_SOURCE"$'\trefs/heads/main' ]]
+          artifact="$RUNNER_TEMP/catalog-bundle"
+          [[ -d "$artifact" && ! -L "$artifact" && "$(realpath "$artifact")" == "$artifact" ]]
+          [[ -d "$artifact/dist" && ! -L "$artifact/dist" ]]
+          find -P "$artifact" -mindepth 1 -print0 > "$RUNNER_TEMP/catalog-files"
+          mapfile -d '' -t files < "$RUNNER_TEMP/catalog-files"
+          [[ "${#files[@]}" -eq 4 ]]
+          for f in "$artifact/manifest.json" "$artifact/README.md" "$artifact/dist/registry.json" package.json package-lock.json; do
+            [[ -f "$f" && ! -L "$f" && "$(stat -c %h "$f")" -eq 1 ]]
+          done
+          [[ "$(stat -c %s "$artifact/manifest.json")" -le 8192 ]]
+          [[ "$(sha256sum "$artifact/manifest.json" | cut -d' ' -f1)" == "$EXPECTED_MANIFEST_SHA256" ]]
+          pkg="$(sha256sum package.json | cut -d' ' -f1)"
+          lock="$(sha256sum package-lock.json | cut -d' ' -f1)"
+          jq -e --arg source "$EXPECTED_SOURCE" --arg run "$GITHUB_RUN_ID" --arg attempt "$GITHUB_RUN_ATTEMPT" \
+            --arg pkg "$pkg" --arg lock "$lock" '
+              (keys|sort)==(["schema_version","source_sha","run_id","run_attempt","package_sha256","lock_sha256","files"]|sort) and
+              .schema_version==1 and .source_sha==$source and .run_id==$run and .run_attempt==$attempt and
+              .package_sha256==$pkg and .lock_sha256==$lock and
+              (.files|length)==2 and .files[0].path=="README.md" and .files[1].path=="dist/registry.json" and
+              all(.files[]; (keys|sort)==(["path","bytes","sha256"]|sort) and (.bytes|type)=="number" and
+                .bytes>=1 and .bytes<=4194304 and (.bytes|floor)==.bytes and (.sha256|type)=="string" and (.sha256|test("^[a-f0-9]{64}$")))
+            ' "$artifact/manifest.json" >/dev/null
+          for i in 0 1; do
+            if [[ "$i" -eq 0 ]]; then f="$artifact/README.md"; else f="$artifact/dist/registry.json"; fi
+            [[ "$(stat -c %s "$f")" == "$(jq -er ".files[$i].bytes" "$artifact/manifest.json")" ]]
+            [[ "$(sha256sum "$f" | cut -d' ' -f1)" == "$(jq -er ".files[$i].sha256" "$artifact/manifest.json")" ]]
+          done
+          printf 'Verified same-run fixed output pair; no publication performed.\n'
+          # Future separately reviewed write step: recheck live main, construct
+          # a child commit of EXPECTED_SOURCE containing ONLY these two bytes
+          # after verification, confirm diff paths and parent, then non-force
+          # push to refs/heads/main with short-lived scoped credential. A raced
+          # push must fail, not regenerate with old dependencies or force.
