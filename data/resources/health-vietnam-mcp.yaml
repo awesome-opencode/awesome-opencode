@@ -1,0 +1,39 @@
+name: Health Vietnam
+repo: https://github.com/healthvietnam/healthvietnam.com
+tagline: 5 clinical/nutrition Agent Skills, 12-tool zero-auth MCP (60 calculators, 52 quizzes) & 15-language directory
+description: >-
+  Open 15-language evidence-based health directory (8 live site editions and 7
+  reference gateways) paired with 5 installable SKILL.md clinical and nutrition
+  skills, 60 free browser-private clinical calculators, 52 interactive health
+  quizzes, public methodology centers, and a zero-auth Remote Streamable HTTP
+  MCP server at https://healthvietnam.com/mcp (12 read-only tools, including
+  134,700+ Vietnam medical & BHYT facilities). Compatible with OpenCode V1 and
+  V2 via remote MCP or skills CLI; CC-BY-4.0 licensed; educational reference
+  only (Zero-PHI).
+scope:
+  - global
+  - project
+tags:
+  - mcp-server
+  - agent-skills
+  - healthcare
+  - nutrition
+homepage: https://healthvietnam.com/en/ai-agent
+installation: |
+  ## Agent Skills (OpenCode V1 and V2)
+  ```bash
+  npx skills add healthvietnam/healthvietnam.com --agent opencode
+  ```
+
+  ## Remote MCP in `opencode.json`
+  ```json
+  {
+    "mcp": {
+      "health-vietnam": {
+        "type": "remote",
+        "url": "https://healthvietnam.com/mcp",
+        "enabled": true
+      }
+    }
+  }
+  ```
