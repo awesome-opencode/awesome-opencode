@@ -1,0 +1,4 @@
+name: Favorite Commands
+repo: https://github.com/NivaldoSilveira/opencode-favorite-commands
+tagline: "Pin your favorite slash commands above the OpenCode Desktop composer"
+description: "Adds a Favorites pill to OpenCode Desktop. Click a command to fill the composer without sending. Includes a manage dialog with search and a favorites-only filter, English and Brazilian Portuguese UI. Install from npm."
