@@ -1,0 +1,5 @@
+name: Meridian
+repo: https://github.com/Undermove/meridian-browser
+homepage: https://meridianbrowser.app
+tagline: Open-source Arc-style Chromium browser whose built-in MCP server lets OpenCode work in your real, logged-in tabs
+description: Meridian is an MIT-licensed Chromium browser for macOS and Windows with a sidebar, spaces, pinned tabs, split view and Arc import. Its built-in MCP server gives OpenCode browser tools (tabs, page reading, clicks, typing, screenshots). Settings › AI › Connect adds it to opencode.json in one click, or you add it by hand as a local MCP server (see the README); models that can't take images get the tools without screenshots.
