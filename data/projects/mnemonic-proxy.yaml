@@ -1,0 +1,9 @@
+name: Mnemonic Proxy
+repo: https://github.com/lastreload/mnemonic-proxy
+tagline: Virtual context memory for local AI coding agents
+description: >
+  MIT-licensed local HTTP proxy that archives messages
+  verbatim, masks older tool outputs, enables on-demand
+  recall and supports engine state restoration.
+  Tested with OpenCode V1 (1.19.5) using a custom
+  OpenAI-compatible provider, without plugins.
