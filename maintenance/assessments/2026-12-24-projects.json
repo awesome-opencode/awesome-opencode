@@ -1,0 +1,1345 @@
+[
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agent-manager",
+    "repo_url": "https://github.com/YoanWai/agent-manager",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Current release explicitly defines OpenCode as V2; no historical V1 edition or reliable current V1 support established. Do not infer failure of every generic terminal-launch path.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/docs/configuration.md",
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v0.51.0 configuration guide defines OpenCode as major 2 (@opencode/cli) and launches each session with --standalone; also describes current-version support and built-in per-CLI launch/revive/fork rules."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "v0.51.0 has a documented OpenCode 2 standalone launch path and actual model-list integration. This is a multi-agent terminal/session orchestrator, not a V2 plugin. Exact minimum not established.",
+        "version_range": "OpenCode 2.x, current-release support",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/docs/configuration.md",
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v0.51.0 configuration guide defines OpenCode as major 2 (@opencode/cli) and launches each session with --standalone; also describes current-version support and built-in per-CLI launch/revive/fork rules."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/internal/catalog/opencode.go",
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source reads opencode models CLI rows with bounded retries for plugin-settling errors."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/wainmann/agent-manager/releases/tag/v0.51.0",
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v0.51.0, published 2026-12-22T20:15:03Z; exact tag commit a1b687a24cf8e2fc8a01043b59c80ea28aa373a1. Tag documentation and model catalog source inspected; package/binary not run."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Original YoanWai repository resolves to wainmann/agent-manager under stable repository ID; v0.51.0 release and recent source remain active. Update canonical URL separately without changing stable catalog ID.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/wainmann/agent-manager",
+          "revision": "cf2ea4030efa36941f0b40dd117ab30f0da6e7be",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to wainmann/agent-manager; GitHub repository ID 1301824521, archived=false; default main tip cf2ea4030efa36941f0b40dd117ab30f0da6e7be, committer timestamp 2026-12-22T21:04:46Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/wainmann/agent-manager/releases/tag/v0.51.0",
+          "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v0.51.0, published 2026-12-22T20:15:03Z; exact tag commit a1b687a24cf8e2fc8a01043b59c80ea28aa373a1. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agent-of-empires",
+    "repo_url": "https://github.com/njbrake/agent-of-empires",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released Agent of Empires v1.31.0 explicitly keeps V1 CLI/schema branches; its built-in Docker image pins OpenCode 1.18.35. Actual terminal runtime not tested.",
+        "version_range": "OpenCode 1.x; pinned Docker 1.18.35",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/agents.rs",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v1.31.0 implementation distinguishes major 1 and 2 CLI capabilities, fork endpoint namespace and standalone flag, and handles legacy versus current permission invocation."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/acp/acp_client/opencode.rs",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source has separate legacy and V2 SQLite error-recovery queries, including session_message storage."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/docker/Dockerfile",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "The sandbox image deliberately installs opencode-ai@1.18.35 and disables self-update; this is a V1 image pin, not proof of a V2 image."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Release includes separate V2 CLI paths, standalone detection and V2 SQLite store support for host-installed OpenCode. The default Docker path is still V1-pinned; do not promise V2 sandbox coverage.",
+        "version_range": "OpenCode 2.x host integration; exact minimum unknown",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/agents.rs",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v1.31.0 implementation distinguishes major 1 and 2 CLI capabilities, fork endpoint namespace and standalone flag, and handles legacy versus current permission invocation."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/acp/acp_client/opencode.rs",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source has separate legacy and V2 SQLite error-recovery queries, including session_message storage."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/docker/Dockerfile",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "The sandbox image deliberately installs opencode-ai@1.18.35 and disables self-update; this is a V1 image pin, not proof of a V2 image."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.31.0",
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v1.31.0, published 2026-12-23T21:00:26Z; exact tag commit 62dcab2be4792f95fb0962d923c3cb81abe115ae. Release source inspected; no execution."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Repository moved from njbrake to agent-of-empires organization with stable GitHub repo ID. Recent v1.31.0 release; distinct V1 Docker vs host V2 lanes need a catalog note.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/agent-of-empires/agent-of-empires",
+          "revision": "aab46f389bcea7bef4186224eb176814eae11ebd",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to agent-of-empires/agent-of-empires; GitHub repository ID 1131238324, archived=false; default main tip aab46f389bcea7bef4186224eb176814eae11ebd, committer timestamp 2026-12-24T18:58:33Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.31.0",
+          "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v1.31.0, published 2026-12-23T21:00:26Z; exact tag commit 62dcab2be4792f95fb0962d923c3cb81abe115ae. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "agent-sessions",
+    "repo_url": "https://github.com/jazzyalex/agent-sessions",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "v8.0.2 source contains read-only V1.2+ SQLite session format handling; no inference for every legacy JSON or resume scenario.",
+        "version_range": "OpenCode 1.2.x and later V1 SQLite history",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/jazzyalex/agent-sessions/blob/66cab1566c79f02a4113c378bc55ee1baeb526fb/AgentSessions/OpenCode/OpenCodeSqliteReader.swift",
+            "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Read-only SQLite reader identifies V1.2+ storage and branches for V2; source opens read-only, not performing migrations."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released v8.0.2 has a dedicated V2 message adapter for history and existing reader. Maintainer verification is best-effort; resume, all later schemas and live quota are not independently validated.",
+        "version_range": "OpenCode 2.x history adapter; maintainer checked 2.2.0",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/jazzyalex/agent-sessions/blob/66cab1566c79f02a4113c378bc55ee1baeb526fb/AgentSessions/OpenCode/OpenCodeSqliteReader.swift",
+            "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Read-only SQLite reader identifies V1.2+ storage and branches for V2; source opens read-only, not performing migrations."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/jazzyalex/agent-sessions/blob/66cab1566c79f02a4113c378bc55ee1baeb526fb/AgentSessions/OpenCode/OpenCodeV2MessageAdapter.swift",
+            "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "V2 session_message adaptation maps ordered typed rows to historical parser shape; references OpenCode v2.0.32 schema."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/jazzyalex/agent-sessions/blob/66cab1566c79f02a4113c378bc55ee1baeb526fb/STEWARDS.md",
+            "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer records Oct 27 OpenCode 2.2.0 format verification as best-effort, steward wanted; not our runtime result."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/jazzyalex/agent-sessions/releases/tag/v8.0.2",
+            "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v8.0.2, published 2026-12-16T20:17:36Z; exact tag commit 66cab1566c79f02a4113c378bc55ee1baeb526fb. Release source and stewardship record inspected."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Nonarchived repository with December v8.0.2 release; OpenCode format steward wanted, best-effort compatibility warrants an explicit caveat.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/jazzyalex/agent-sessions",
+          "revision": "818d2ddce5a27a64cf00dfb3a963408a46dff3ef",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to jazzyalex/agent-sessions; GitHub repository ID 1060421643, archived=false; default main tip 818d2ddce5a27a64cf00dfb3a963408a46dff3ef, committer timestamp 2026-12-19T03:52:48Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/jazzyalex/agent-sessions/releases/tag/v8.0.2",
+          "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v8.0.2, published 2026-12-16T20:17:36Z; exact tag commit 66cab1566c79f02a4113c378bc55ee1baeb526fb. Published release observed."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/jazzyalex/agent-sessions/blob/66cab1566c79f02a4113c378bc55ee1baeb526fb/STEWARDS.md",
+          "revision": "66cab1566c79f02a4113c378bc55ee1baeb526fb",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Maintainer records Oct 27 OpenCode 2.2.0 format verification as best-effort, steward wanted; not our runtime result."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "beads",
+    "repo_url": "https://github.com/steveyegge/beads",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released Beads v1.4.2 writes managed AGENTS.md instructions to integrate a standalone task CLI; this is the file/instructions contract, not the separate beads-plugin listing or an API plugin compatibility claim.",
+        "version_range": "OpenCode 1.x instruction-file workflow",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/docs/integrations/opencode.md",
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v1.4.2 docs describe managed AGENTS.md setup/check/remove, not an OpenCode plugin or API dependency."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/cmd/bd/setup/opencode.go",
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released setup integration uses shared AGENTS.md installer and checker for OpenCode."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official migration guide's Instruction files section confirms existing AGENTS.md files remain in place under V2, with documented discovery differences from V1. This establishes the file contract only."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "The same source-reviewed AGENTS.md integration is within the official V2 file-based instructions contract. It does not prove an old plugin works, nor every Beads action/security property.",
+        "version_range": "OpenCode 2.x instruction-file workflow",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/docs/integrations/opencode.md",
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v1.4.2 docs describe managed AGENTS.md setup/check/remove, not an OpenCode plugin or API dependency."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/cmd/bd/setup/opencode.go",
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released setup integration uses shared AGENTS.md installer and checker for OpenCode."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/instructions/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current official OpenCode instruction-loading documentation identifies AGENTS.md project guidance as supported."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official migration guide's Instruction files section confirms existing AGENTS.md files remain in place under V2, with documented discovery differences from V1. This establishes the file contract only."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Original steveyegge/beads URL redirects to gastownhall/beads; stable repo ID and v1.4.2 release. Keep project ID, review canonical URL and explicitly differentiate from beads-plugin.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/gastownhall/beads",
+          "revision": "d021f43ba033056bf87a02768f85747f418f96b8",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to gastownhall/beads; GitHub repository ID 1074561042, archived=false; default main tip d021f43ba033056bf87a02768f85747f418f96b8, committer timestamp 2026-12-18T07:03:54Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/gastownhall/beads/releases/tag/v1.4.2",
+          "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v1.4.2, published 2026-12-21T21:10:46Z; exact tag commit 581c4b783230bee1a89d4f4818922f19881697cc. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "bx",
+    "repo_url": "https://github.com/holtwick/bx-mac",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "Generic local command sandbox may launch OpenCode, but no version-specific V1 contract or integration verification found.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/holtwick/bx-mac/blob/99d191a2fb62cce0c9e283ab02c713d9acf6cee8/README.md",
+            "revision": "99d191a2fb62cce0c9e283ab02c713d9acf6cee8",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer explicitly retires this CLI and says the repository is preserved without future fixes/features; successor is BX.app with a different distribution model."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/holtwick/bx-mac/blob/d6c6cda3746876c4e3715040b6405abf6d20b849/src/index.ts",
+            "revision": "d6c6cda3746876c4e3715040b6405abf6d20b849",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Archived v2.0.1 CLI source is a generic macOS launcher; version identifies bx, not OpenCode major."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "The archived generic launcher is not evidence of a V2 plugin/API implementation. V2 command launch and sandbox behavior not tested; do not equate listed project version v2 with OpenCode V2.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/holtwick/bx-mac/blob/99d191a2fb62cce0c9e283ab02c713d9acf6cee8/README.md",
+            "revision": "99d191a2fb62cce0c9e283ab02c713d9acf6cee8",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer explicitly retires this CLI and says the repository is preserved without future fixes/features; successor is BX.app with a different distribution model."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/holtwick/bx-mac/blob/d6c6cda3746876c4e3715040b6405abf6d20b849/src/index.ts",
+            "revision": "d6c6cda3746876c4e3715040b6405abf6d20b849",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Archived v2.0.1 CLI source is a generic macOS launcher; version identifies bx, not OpenCode major."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "archived",
+      "reason": "Owner explicitly archived the CLI despite GitHub archived flag remaining false. Successor BX.app is a different product; retain historical listing, do not silently replace or recommend it as current.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/holtwick/bx-mac",
+          "revision": "99d191a2fb62cce0c9e283ab02c713d9acf6cee8",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to holtwick/bx-mac; GitHub repository ID 1194437430, archived=false; default master tip 99d191a2fb62cce0c9e283ab02c713d9acf6cee8, committer timestamp 2026-10-14T15:04:20Z."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/holtwick/bx-mac/blob/99d191a2fb62cce0c9e283ab02c713d9acf6cee8/README.md",
+          "revision": "99d191a2fb62cce0c9e283ab02c713d9acf6cee8",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Maintainer explicitly retires this CLI and says the repository is preserved without future fixes/features; successor is BX.app with a different distribution model."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/holtwick/bx-mac/releases/tag/v2.0.1",
+          "revision": "d6c6cda3746876c4e3715040b6405abf6d20b849",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v2.0.1, published 2026-08-18T15:41:59Z; exact tag commit d6c6cda3746876c4e3715040b6405abf6d20b849. Latest CLI release; archived README at tag also states retirement."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "claudexor",
+    "repo_url": "https://github.com/razzant/claudexor",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released v6.10.0 deliberately uses OpenCode 1.x harness, with version-specific install/update source and documented platform caveats. No independent execution.",
+        "version_range": "OpenCode 1.x; macOS/Linux installation paths",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/razzant/claudexor/blob/df63fb4ed0cc400bb1b82af2881e2d21830d7cce/README.md",
+            "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v6.10.0 documentation states OpenCode remains on 1.x, installation/update routes for macOS/Linux are 1.x and unattended Windows OpenCode install is not supported."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/razzant/claudexor/blob/df63fb4ed0cc400bb1b82af2881e2d21830d7cce/packages/harness-opencode/src/program.ts",
+            "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source points to opencode-ai npm 1.x and a pinned V1 installer; explicitly notes V2 now uses @opencode/cli and V1 installation refuses 2.x."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/razzant/claudexor/releases/tag/v6.10.0",
+            "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v6.10.0, published 2026-12-24T04:12:21Z; exact tag commit df63fb4ed0cc400bb1b82af2881e2d21830d7cce. Exact release source reviewed."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "reason": "Current released integration explicitly stays on OpenCode 1.x and its managed installer refuses 2.x. This is documented unsupported V2 provision of this harness, not a claim no manual future adapter is possible.",
+        "version_range": "v6.10.0 managed OpenCode harness",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/razzant/claudexor/blob/df63fb4ed0cc400bb1b82af2881e2d21830d7cce/README.md",
+            "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v6.10.0 documentation states OpenCode remains on 1.x, installation/update routes for macOS/Linux are 1.x and unattended Windows OpenCode install is not supported."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/razzant/claudexor/blob/df63fb4ed0cc400bb1b82af2881e2d21830d7cce/packages/harness-opencode/src/program.ts",
+            "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source points to opencode-ai npm 1.x and a pinned V1 installer; explicitly notes V2 now uses @opencode/cli and V1 installation refuses 2.x."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active December v6.10.0 release; clear V1-only OpenCode lane while other harness features continue. Preserve legacy and revisit when vendor adds a V2 path.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/razzant/claudexor",
+          "revision": "ad54f406197fe74a698cd49ea200c08878a3a3f3",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to razzant/claudexor; GitHub repository ID 1259999244, archived=false; default main tip ad54f406197fe74a698cd49ea200c08878a3a3f3, committer timestamp 2026-12-24T19:55:37Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/razzant/claudexor/releases/tag/v6.10.0",
+          "revision": "df63fb4ed0cc400bb1b82af2881e2d21830d7cce",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v6.10.0, published 2026-12-24T04:12:21Z; exact tag commit df63fb4ed0cc400bb1b82af2881e2d21830d7cce. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "codewalk",
+    "repo_url": "https://github.com/verseles/codewalk",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Separate CodeWalk 1 legacy edition v1.265.1 is explicitly for OpenCode V1; do not install CodeWalk 2 for V1.",
+        "version_range": "OpenCode 1.x, CodeWalk v1.265.1 legacy edition",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/verseles/codewalk/blob/a046da262dd91dfa7d157c6f3264368f32535528/README.md",
+            "revision": "a046da262dd91dfa7d157c6f3264368f32535528",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "CodeWalk v1.265.1 tag describes OpenCode V1 lane, explicitly states V2 edition changes support, and identifies v1 branch for legacy bug-fixes."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/verseles/codewalk/blob/a046da262dd91dfa7d157c6f3264368f32535528/test/contract/opencode_contract_test.dart",
+            "revision": "a046da262dd91dfa7d157c6f3264368f32535528",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Pinned V1 edition has session.status/selection contract tests; tests read only, not executed."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/verseles/codewalk/releases/tag/v1.265.1",
+            "revision": "a046da262dd91dfa7d157c6f3264368f32535528",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed Oct 2 V1 release; exact tag README and contract fixtures reviewed."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "CodeWalk 2 v2.63.0 release resolves to reviewed main source; dedicated OpenCode V2 wire package and minimum version policy. Newer features can need newer server versions.",
+        "version_range": "OpenCode 2.x >=2.0.20; run-now automation >=2.4.5 per release notes",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/verseles/codewalk/blob/4773c5da750dc055021f00b9566129fbea5a63a9/README.md",
+            "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v2.63.0 source documents CodeWalk 2 minimum OpenCode 2.0.20 and separate CodeWalk 1 channel."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/verseles/codewalk/blob/4773c5da750dc055021f00b9566129fbea5a63a9/packages/harness_opencode/README.md",
+            "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Independent V2 wire package documents endpoint/version policy, session readers and explicit minimum 2.0.20; package test evidence is maintainer documentation."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/verseles/codewalk/blob/4773c5da750dc055021f00b9566129fbea5a63a9/packages/harness_opencode/lib/src/version_policy.dart",
+            "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "V2 compatibility implementation source defines the OpenCode compatibility policy."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/verseles/codewalk/releases/tag/v2.63.0",
+            "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v2.63.0, published 2026-12-24T18:00:14Z; exact tag commit 4773c5da750dc055021f00b9566129fbea5a63a9. Release identifies new automation operations and minimum 2.4.5 for run-now."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Current December V2 release and separately retained V1 branch/channel. Keep both edition instructions clear; no package downloads or runtime validation.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/verseles/codewalk",
+          "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to verseles/codewalk; GitHub repository ID 268690468, archived=false; default main tip 4773c5da750dc055021f00b9566129fbea5a63a9, committer timestamp 2026-12-24T16:06:44Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/verseles/codewalk/releases/tag/v2.63.0",
+          "revision": "4773c5da750dc055021f00b9566129fbea5a63a9",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v2.63.0, published 2026-12-24T18:00:14Z; exact tag commit 4773c5da750dc055021f00b9566129fbea5a63a9. Published release observed."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/verseles/codewalk/blob/a046da262dd91dfa7d157c6f3264368f32535528/README.md",
+          "revision": "a046da262dd91dfa7d157c6f3264368f32535528",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "CodeWalk v1.265.1 tag describes OpenCode V1 lane, explicitly states V2 edition changes support, and identifies v1 branch for legacy bug-fixes."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "oc-monitor-share",
+    "repo_url": "https://github.com/Shlomob/ocmonitor-share",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released 1.0.6 explicitly handles V1.2+ SQLite and documents historical JSON support; read-only source review confirms V1 SQL layout, not all historical JSON edge cases.",
+        "version_range": "OpenCode 1.2+ V1 SQLite; pre-1.2 JSON documented",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/README.md",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "README identifies SQLite V1.2+ and V2 session_v2/session_message schemas, upgraded database history coverage and pre-V1.2 JSON compatibility."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/ocmonitor/utils/sqlite_utils.py",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Actual Python query adapter has V1 and V2 schema maps and V2 typed JSON tool extraction."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/pyproject.toml",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Manifest version 1.0.6; the GitHub release tag resolves to this exact commit."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Same release explicitly handles V2 session_v2/session_message and upgraded database history. Source has separate V2 queries; no DB was loaded or dashboard run.",
+        "version_range": "OpenCode 2.x storage schema; exact minimum unknown",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/README.md",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "README identifies SQLite V1.2+ and V2 session_v2/session_message schemas, upgraded database history coverage and pre-V1.2 JSON compatibility."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/ocmonitor/utils/sqlite_utils.py",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Actual Python query adapter has V1 and V2 schema maps and V2 typed JSON tool extraction."
+          },
+          {
+            "kind": "manifest",
+            "url": "https://github.com/Shlomob/ocmonitor-share/blob/34e0320b68c12e0b397585c335bde17892798070/pyproject.toml",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Manifest version 1.0.6; the GitHub release tag resolves to this exact commit."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/Shlomob/ocmonitor-share/releases/tag/1.0.6",
+            "revision": "34e0320b68c12e0b397585c335bde17892798070",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release 1.0.6, published 2026-12-09T10:29:46Z; exact tag commit 34e0320b68c12e0b397585c335bde17892798070. Latest release and source same commit."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active December 1.0.6 release. Current catalog ID oc-monitor-share and distribution opencode-monitor differ; keep stable ID and distinguish version/file-history coverage.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Shlomob/ocmonitor-share",
+          "revision": "34e0320b68c12e0b397585c335bde17892798070",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to Shlomob/ocmonitor-share; GitHub repository ID 1061807494, archived=false; default main tip 34e0320b68c12e0b397585c335bde17892798070, committer timestamp 2026-12-09T10:29:30Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Shlomob/ocmonitor-share/releases/tag/1.0.6",
+          "revision": "34e0320b68c12e0b397585c335bde17892798070",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release 1.0.6, published 2026-12-09T10:29:46Z; exact tag commit 34e0320b68c12e0b397585c335bde17892798070. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "ocx",
+    "repo_url": "https://github.com/kdcokenny/ocx",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Published OCX 2.0.15 is explicitly frozen for OpenCode V1; source launcher and legacy package/registry docs are available.",
+        "version_range": "OpenCode 1.x with OCX 2.0.15",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/legacy/README.md",
+            "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current main explicitly freezes OCX 2.0.15 for OpenCode V1 with archived V1 registries/plugins and separate profiles for OCX 3."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/kdcokenny/ocx/blob/62106fb05039beb1d10bc0ad689744a4db27db34/packages/cli/src/commands/opencode.ts",
+            "revision": "62106fb05039beb1d10bc0ad689744a4db27db34",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Published v2.0.15 source contains launcher and profile config/overlay implementation."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/kdcokenny/ocx/releases/tag/v2.0.15",
+            "revision": "62106fb05039beb1d10bc0ad689744a4db27db34",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v2.0.15, published 2026-08-17T22:54:21Z; exact tag commit 62106fb05039beb1d10bc0ad689744a4db27db34. Latest published stable release is frozen V1 edition."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "reason": "OCX 3 main is a substantial V2 preview with source and maintainer-native-test evidence. Stable latest release remains V1 2.0.15; do not place the published listing in confirmed current V2 solely on a checkout-only preview. Re-review published V2 release/channel separately.",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/README.md",
+            "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current main calls OCX 3 an OpenCode V2 preview, requires 2.0.3+, and directs V1 users to 2.0.15."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/docs/maintainers/opencode-v2-validation.md",
+            "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer records native probes against OpenCode 2.0.3, explicitly segregates legacy archives, documents test receipts/remaining caveats; not independently repeated."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/packages/cli/src/commands/opencode.ts",
+            "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Preview V2 launcher sets profile config and resolves V2 executable; current main source, not the latest tagged release."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "unknown",
+      "reason": "Repository is not marked archived, but last observed main Sep 28 and latest stable release Aug 17. Frozen V1 distribution and V2 preview are documented; active maintenance is not confirmed. Do not infer inactivity from age alone.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/kdcokenny/ocx",
+          "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to kdcokenny/ocx; GitHub repository ID 1124360434, archived=false; default main tip 3652ea80d9e5df9f4d619a43407a1c71f8c7b601, committer timestamp 2026-09-28T23:12:21Z."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/legacy/README.md",
+          "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Current main explicitly freezes OCX 2.0.15 for OpenCode V1 with archived V1 registries/plugins and separate profiles for OCX 3."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/kdcokenny/ocx/blob/3652ea80d9e5df9f4d619a43407a1c71f8c7b601/README.md",
+          "revision": "3652ea80d9e5df9f4d619a43407a1c71f8c7b601",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Current main calls OCX 3 an OpenCode V2 preview, requires 2.0.3+, and directs V1 users to 2.0.15."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/kdcokenny/ocx/releases/tag/v2.0.15",
+          "revision": "62106fb05039beb1d10bc0ad689744a4db27db34",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v2.0.15, published 2026-08-17T22:54:21Z; exact tag commit 62106fb05039beb1d10bc0ad689744a4db27db34. Frozen stable V1 release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "open-agent",
+    "repo_url": "https://github.com/Th0rgal/openagent",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Current Orb/Open Agent main has explicit OpenCode V1 compaction integration alongside the runner; support evidence is scoped to that source path, not every dashboard/Android distribution.",
+        "version_range": "OpenCode 1.x compaction/runner integration",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/opencode-v1.mjs",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Orb current source contains V1 compaction plugin with legacy session/messages and event hook contract."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/index.mjs",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Package entry explicitly exposes V2 definition and V1 server export for separate plugin loaders."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/docs/OPENCODE_RUNNER_LIFECYCLE.md",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer describes OpenCode runner PTY/input and lifecycle handling, including dated regression; not independently exercised."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Same pinned Orb main contains separate V2 compaction plugin contract and shared runner lifecycle. Source-only evidence; android release tag is not proof every deployment bundles this exact runtime.",
+        "version_range": "OpenCode 2.x compaction/runner integration",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/opencode-v2.mjs",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Separate V2 compaction implementation uses ctx.session.hook and context contract."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/index.mjs",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Package entry explicitly exposes V2 definition and V1 server export for separate plugin loaders."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/docs/OPENCODE_RUNNER_LIFECYCLE.md",
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer describes OpenCode runner PTY/input and lifecycle handling, including dated regression; not independently exercised."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Original Th0rgal/openagent redirects to Th0rgal/orb, same repository ID. Recent current main and Android-specific release; changed product scope/canonical name warrant editorial review, no replacement of ID.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Th0rgal/orb",
+          "revision": "76119567f577298953b475c5a65c733d820a5574",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to Th0rgal/orb; GitHub repository ID 1116744615, archived=false; default master tip 76119567f577298953b475c5a65c733d820a5574, committer timestamp 2026-12-24T19:46:36Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Th0rgal/orb/releases/tag/android-v1.118.0",
+          "revision": "9515bf62b2310486fecdea1534eac021c600726c",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release android-v1.118.0, published 2026-12-24T19:13:55Z; exact tag commit 9515bf62b2310486fecdea1534eac021c600726c. Android-specific release only, do not infer complete server bundle support."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "openchamber",
+    "repo_url": "https://github.com/btriapitsyn/openchamber",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Historical OpenChamber v1.24.2 uses OpenCode V1 SDK and its matching CLI. Current V2 edition requires major 2; retain legacy release as a distinct entry note.",
+        "version_range": "OpenCode 1.x; historical OpenChamber v1.24.2 SDK 1.18.31",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://github.com/openchamber/openchamber/blob/614d7f76e581a132a86575c03d3fa9aad5e624b6/packages/web/package.json",
+            "revision": "614d7f76e581a132a86575c03d3fa9aad5e624b6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Historical OpenChamber v1.24.2 manifest pins @opencode-ai/sdk 1.18.31."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/openchamber/openchamber/blob/614d7f76e581a132a86575c03d3fa9aad5e624b6/README.md",
+            "revision": "614d7f76e581a132a86575c03d3fa9aad5e624b6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Historical release uses installed OpenCode CLI for web/VS Code and bundles corresponding CLI for desktop."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/openchamber/openchamber/releases/tag/v1.24.2",
+            "revision": "614d7f76e581a132a86575c03d3fa9aad5e624b6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "September historical tag observed; exact source manifest inspected."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Latest v2.12.0 release declares V2 dependencies, minimum >=2.2.4 and major-2 guard in VS Code. No actual shipped desktop/native binaries or server tested.",
+        "version_range": "OpenCode >=2.2.4 within V2; bundled packages 2.6.7",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/web/package.json",
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released v2.12.0 manifest declares OpenCode >=2.2.4 and pins new @opencode/client/schema/plugin/server packages at 2.6.7."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/vscode/src/opencodeVersion.ts",
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released VS Code version check requires major 2."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/openchamber/openchamber/releases/tag/v2.12.0",
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v2.12.0, published 2026-12-24T12:31:23Z; exact tag commit 8b3079b45478bfd76d7d370b6588a8dcf0f2aa54. Release source inspected."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Original btriapitsyn/openchamber redirects to organization openchamber/openchamber, stable repo ID. Recent v2.12.0 release and older separately pinned V1 edition.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/openchamber/openchamber",
+          "revision": "e4c510179ea7ce3d8fbd5a99035f310f9fde4e92",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to openchamber/openchamber; GitHub repository ID 1054790989, archived=false; default main tip e4c510179ea7ce3d8fbd5a99035f310f9fde4e92, committer timestamp 2026-12-24T20:14:25Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/openchamber/openchamber/releases/tag/v2.12.0",
+          "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v2.12.0, published 2026-12-24T12:31:23Z; exact tag commit 8b3079b45478bfd76d7d370b6588a8dcf0f2aa54. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "opencode-neovim",
+    "repo_url": "https://github.com/NickvanDyke/opencode.nvim",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Latest historical tagged plugin v1.0.2 has the V1 server integration endpoints. Use pinned tag for legacy protocol rather than current main; exact supported V1 range unknown.",
+        "version_range": "OpenCode 1.x legacy API; opencode.nvim v1.0.2",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/84eabfbe65a44f452ee302fe360cea9fd9939f31/README.md",
+            "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Latest tagged plugin v1.0.2 describes connecting to OpenCode TUI/API; plugin version is not the OpenCode version."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/84eabfbe65a44f452ee302fe360cea9fd9939f31/lua/opencode/server/init.lua",
+            "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Historical release calls legacy /global/health, /tui/publish, /agent, /session and /event API paths; V1 protocol contract, not V2 compatibility."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official migration guide distinguishes file-based configuration/commands from changed V2 plugin and server API contracts; existing supported V1 file definitions are intended to remain compatible. No independent runtime test."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/releases/tag/v1.0.2",
+            "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v1.0.2, published 2026-09-14T14:30:32Z; exact tag commit 84eabfbe65a44f452ee302fe360cea9fd9939f31. Latest tag remains historical source; no tagged V2 build found."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Current main, which the README directly uses as Git-based plugin installation target, explicitly requires V2 and source has a major-2 health check and V2 daemon implementation. Not yet verified in latest tagged release.",
+        "version_range": "OpenCode >=2.0, current Git main source; Neovim >=0.12",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/README.md",
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current main installation instructions explicitly require OpenCode v2+ and Neovim 0.12+."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/lua/opencode/health.lua",
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current source defines minimum OpenCode 2.0 and performs version health check."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/lua/opencode/server/init.lua",
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current source models V2 daemon and updated server-client behavior."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Canonical owner renamed NickvanDyke to nickjvandyke; same repository ID. Main updated Dec 23 with V2 source; latest v1.0.2 September tag is legacy. Label source edition vs tagged release clearly.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/nickjvandyke/opencode.nvim",
+          "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to nickjvandyke/opencode.nvim; GitHub repository ID 1018547681, archived=false; default main tip 538cabf2f94fec9e7113faa641d2109b376f41ef, committer timestamp 2026-12-23T16:06:57Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/nickjvandyke/opencode.nvim/releases/tag/v1.0.2",
+          "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v1.0.2, published 2026-09-14T14:30:32Z; exact tag commit 84eabfbe65a44f452ee302fe360cea9fd9939f31. Latest tagged release predates reviewed current V2 main."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/README.md",
+          "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Current main installation instructions explicitly require OpenCode v2+ and Neovim 0.12+."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "opencode-sidebar",
+    "repo_url": "https://github.com/arnavpisces/opencode-sidebar",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Pinned main has explicit major-1 branch and old SDK contract. No public GitHub latest release found; npm package existence per README, distribution not inspected.",
+        "version_range": "OpenCode 1.x current source",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/README.md",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current docs explicitly advertise major 1 and 2, detect installed major and select matching API/terminal command."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/src/lib/opencode.ts",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Main source keeps V1 SDK client and selects major-dependent password/serve/client paths."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/test/opencode-v2.test.ts",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Fixture tests cover major 2 compatibility, /api session operations and V1/V2 command flags. Tests read, not run."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Pinned main has explicit V2 client and version-dependent API mechanisms, with source fixtures. npm publication bytes not independently verified.",
+        "version_range": "OpenCode 2.x current source",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/README.md",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Current docs explicitly advertise major 1 and 2, detect installed major and select matching API/terminal command."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/src/lib/opencode.ts",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Main source keeps V1 SDK client and selects major-dependent password/serve/client paths."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/src/lib/opencode-v2.ts",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Separate V2 client uses /api/session and event translation into V1-shaped app notifications."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/test/opencode-v2.test.ts",
+            "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Fixture tests cover major 2 compatibility, /api session operations and V1/V2 command flags. Tests read, not run."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Repository nonarchived, main Nov 10. No GitHub latest release returned, but main has explicit dual-generation code and docs. Keep source-only caveat; verify npm package version before recommending an exact install.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/arnavpisces/opencode-sidebar",
+          "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to arnavpisces/opencode-sidebar; GitHub repository ID 1203124541, archived=false; default main tip d3a06042db8b6f9e911cd942f4c29fb80a2703f6, committer timestamp 2026-11-10T19:55:16Z."
+        },
+        {
+          "kind": "docs",
+          "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/README.md",
+          "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Current docs explicitly advertise major 1 and 2, detect installed major and select matching API/terminal command."
+        },
+        {
+          "kind": "source",
+          "url": "https://github.com/arnavpisces/opencode-sidebar/blob/d3a06042db8b6f9e911cd942f4c29fb80a2703f6/src/lib/opencode-v2.ts",
+          "revision": "d3a06042db8b6f9e911cd942f4c29fb80a2703f6",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Separate V2 client uses /api/session and event translation into V1-shaped app notifications."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "opencode-telegram-bot",
+    "repo_url": "https://github.com/grinev/opencode-telegram-bot",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "v0.31.0 release implements the classic V1 client and version-configured selection; no actual bot or Telegram API tested.",
+        "version_range": "OpenCode 1.x",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/grinev/opencode-telegram-bot/blob/3841f74546898cbc2968809b02810dd96f6ccec3/README.md",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v0.31.0 release docs explicitly support classic V1 and OpenCode V2 and document different setup paths."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/grinev/opencode-telegram-bot/blob/3841f74546898cbc2968809b02810dd96f6ccec3/src/opencode/client.ts",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source selects configured V1 SDK or separate V2 adapter; no automatic switching."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Released v0.31.0 has dedicated V2 client adapter and explicit documentation/source. Version setup is configured; no network credential or runtime test performed.",
+        "version_range": "OpenCode 2.x",
+        "evidence": [
+          {
+            "kind": "docs",
+            "url": "https://github.com/grinev/opencode-telegram-bot/blob/3841f74546898cbc2968809b02810dd96f6ccec3/README.md",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "v0.31.0 release docs explicitly support classic V1 and OpenCode V2 and document different setup paths."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/grinev/opencode-telegram-bot/blob/3841f74546898cbc2968809b02810dd96f6ccec3/src/opencode/client.ts",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Release source selects configured V1 SDK or separate V2 adapter; no automatic switching."
+          },
+          {
+            "kind": "source",
+            "url": "https://github.com/grinev/opencode-telegram-bot/blob/3841f74546898cbc2968809b02810dd96f6ccec3/src/opencode/v2/client.ts",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "V2 adapter imports @opencode/client, Service and translates V2 session etc. to app contract."
+          },
+          {
+            "kind": "repository-metadata",
+            "url": "https://github.com/grinev/opencode-telegram-bot/releases/tag/v0.31.0",
+            "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Observed GitHub latest release v0.31.0, published 2026-12-16T17:01:38Z; exact tag commit 3841f74546898cbc2968809b02810dd96f6ccec3. Release notes include V2-specific Go usage."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active December v0.31.0 and recent main. Dual API support is explicit; remote messenger is not a security certification or permission recommendation.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/grinev/opencode-telegram-bot",
+          "revision": "ee54f005f278fb7c06aeeba30e3d84fc7d1f2877",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to grinev/opencode-telegram-bot; GitHub repository ID 1153494379, archived=false; default main tip ee54f005f278fb7c06aeeba30e3d84fc7d1f2877, committer timestamp 2026-12-24T18:48:06Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/grinev/opencode-telegram-bot/releases/tag/v0.31.0",
+          "revision": "3841f74546898cbc2968809b02810dd96f6ccec3",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v0.31.0, published 2026-12-16T17:01:38Z; exact tag commit 3841f74546898cbc2968809b02810dd96f6ccec3. Published release observed."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "projects",
+    "product_id": "openspec",
+    "repo_url": "https://github.com/Fission-AI/OpenSpec",
+    "reviewed_at": "2026-12-24T20:28:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "OpenSpec provides file-based OpenCode command generation rather than a V1 API/plugin. Actual released command adapter and official migration's existing-command compatibility contract establish this limited workflow, not all generated content/runtime.",
+        "version_range": "OpenCode 1.x command-file workflow",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Fission-AI/OpenSpec/blob/4f28a56a994ddbcdd647c1639036ab8c8b6d62a6/src/core/command-generation/adapters/opencode.ts",
+            "revision": "4f28a56a994ddbcdd647c1639036ab8c8b6d62a6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released OpenSpec v2.4.2 command generator emits .opencode/commands/opsx-<id>.md files with frontmatter and explicit argument placeholders."
+          },
+          {
+            "kind": "docs",
+            "url": "https://github.com/Fission-AI/OpenSpec/blob/cbd4eddfba9997ad58bdc51c69b3f1d39013a239/openspec/changes/archive/2026-10-19-fix-opencode-commands-directory/proposal.md",
+            "revision": "cbd4eddfba9997ad58bdc51c69b3f1d39013a239",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Maintainer proposal records singular-to-plural command directory correction and legacy cleanup strategy."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official migration guide distinguishes file-based configuration/commands from changed V2 plugin and server API contracts; existing supported V1 file definitions are intended to remain compatible. No independent runtime test."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "reason": "Current released generator writes the official V2 command directory and compatible file syntax. This is limited file-only integration; do not conflate OpenSpec product major 2 with OpenCode major 2 or claim server-plugin tests.",
+        "version_range": "OpenCode 2.x command-file workflow",
+        "evidence": [
+          {
+            "kind": "source",
+            "url": "https://github.com/Fission-AI/OpenSpec/blob/4f28a56a994ddbcdd647c1639036ab8c8b6d62a6/src/core/command-generation/adapters/opencode.ts",
+            "revision": "4f28a56a994ddbcdd647c1639036ab8c8b6d62a6",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Released OpenSpec v2.4.2 command generator emits .opencode/commands/opsx-<id>.md files with frontmatter and explicit argument placeholders."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/commands/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official V2 commands docs identify .opencode/commands/ and supported file-based command definitions."
+          },
+          {
+            "kind": "docs",
+            "url": "https://opencode.ai/docs/migrate-v1/",
+            "observed_at": "2026-12-24T20:28:00Z",
+            "note": "Official migration guide distinguishes file-based configuration/commands from changed V2 plugin and server API contracts; existing supported V1 file definitions are intended to remain compatible. No independent runtime test."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Active December OpenSpec v2.4.2. Directory listing should describe the scoped command-file integration, not imply a server/client or plugin version.",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Fission-AI/OpenSpec",
+          "revision": "cbd4eddfba9997ad58bdc51c69b3f1d39013a239",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Listed URL resolves to Fission-AI/OpenSpec; GitHub repository ID 1032459340, archived=false; default main tip cbd4eddfba9997ad58bdc51c69b3f1d39013a239, committer timestamp 2026-12-22T23:46:34Z."
+        },
+        {
+          "kind": "repository-metadata",
+          "url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.2",
+          "revision": "4f28a56a994ddbcdd647c1639036ab8c8b6d62a6",
+          "observed_at": "2026-12-24T20:28:00Z",
+          "note": "Observed GitHub latest release v2.4.2, published 2026-12-21T18:36:01Z; exact tag commit 4f28a56a994ddbcdd647c1639036ab8c8b6d62a6. Published release observed."
+        }
+      ]
+    }
+  }
+]
