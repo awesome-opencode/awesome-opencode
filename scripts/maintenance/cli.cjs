@@ -67,9 +67,9 @@ function plan(ledger,snapshot,asOf) {
   }
   return {mode:'dry-run-only',repository:snapshot.repository,snapshot_at:snapshot.observed_at,as_of:asOf,rows};
 }
-// Literal Markdown, not raw contributor text. Neutralize control/bidi characters.
-function literal(x){return String(x??'').replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]+/g,' ').replace(/[&<>\[\]()!*_#\x60|\\~]/g,c=>'&#'+c.codePointAt(0)+';');}
-function link(label,url){if(!v.httpsUrl(url))throw new Error('Unsafe URL');return '['+literal(label)+'](<'+new URL(url).href+'>)';}
+// Shared literal Markdown presentation boundary.
+const {literal,markdownHref}=require('../utils/presentation');
+function link(label,url){return '['+literal(label)+']('+markdownHref(url)+')';}
 const evidence=rows=>rows.map(x=>link(x.kind,x.url)+': '+literal(x.note)+' ('+literal(x.observed_at)+(x.revision?', '+literal(x.revision):'')+')').join('; ');
 function renderViews(groups,asOf){
   const headings={'current-v2':'Current V2 (evidence-backed support)','legacy-v1-confirmed':'Legacy V1 (documented V2 incompatibility)','legacy-v1-unverified-v2':'Legacy V1 (V2 migration not established)','legacy-v1-archived':'Legacy V1 (archived, superseded or unavailable)',unverified:'Unverified (not recommended as current)',archive:'Archive (historical records)'};

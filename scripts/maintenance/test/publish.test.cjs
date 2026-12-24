@@ -31,9 +31,25 @@ function rewriteManifest(f,mutate){
   const bytes=Buffer.from(JSON.stringify(m,null,2)+'\n');fs.writeFileSync(file,bytes);
   return {...f.expected,manifest_sha256:hash(bytes)};
 }
-test('shared renderer exactly matches published current README and registry',()=>{
-  const c=catalog.loadCatalog(repo);
-  assert.equal(catalog.renderReadme(c,repo),fs.readFileSync(path.join(repo,'README.md'),'utf8'));
+test('literal preview changes only 83 entry blocks; registry contract stays exactly published',()=>{
+  const c=catalog.loadCatalog(repo),before=fs.readFileSync(path.join(repo,'README.md'),'utf8'),after=catalog.renderReadme(c,repo);
+  const pattern=/<details>\n  <summary>.*?<\/details>/gs;
+  const a=[...before.matchAll(pattern)].map(m=>m[0]),b=[...after.matchAll(pattern)].map(m=>m[0]);
+  assert.equal(a.length,200);assert.equal(b.length,200);
+  assert.equal(a.filter((x,i)=>x!==b[i]).length,83);
+  assert.equal(before.replace(pattern,'ENTRY'),after.replace(pattern,'ENTRY'));
+  const attrs=(entries,pattern)=>entries.flatMap(x=>[...x.matchAll(pattern)].map(m=>m[1]));
+  // Existing authored HTML anchors in descriptions are deliberately literal,
+  // not additional navigable markup. Only fixed repo links and badges remain.
+  assert.equal(attrs(a,/<a href="([^"]+)"/g).length+attrs(a,/<a href='([^']+)'/g).length,202);
+  const links=attrs(b,/<a href="([^"]+)"/g);assert.equal(links.length,200);
+  const records=JSON.parse(catalog.renderRegistry(c,true));
+  assert.deepEqual([...links].sort(),records.map(r=>r.repoUrl).sort());
+  const images=attrs(b,/<img src="([^"]+)"/g);assert.equal(images.length,196);
+  assert.deepEqual(images,attrs(a,/<img src="([^"]+)"/g));
+  assert.ok(!after.includes('<prompt>'));
+  assert.equal(hash(Buffer.from(before)),'841325f5952f7bc515765414817dc2518c739669dfa21ef79b9f7a69050e581e');
+  assert.equal(hash(Buffer.from(after)),'b36724e6863aae8240a06bdf3ea43c5ccb038b98345312f9359f2b5e435a5501');
   assert.equal(catalog.renderRegistry(c,true),fs.readFileSync(path.join(repo,'dist/registry.json'),'utf8'));
 });
 test('malformed record causes both generator and export to abort with existing outputs unchanged',t=>{
@@ -63,7 +79,7 @@ test('restricted scalar parsing values stay consistent with intake, replacement 
   const c=catalog.loadCatalog(b.root),registry=JSON.parse(catalog.renderRegistry(c,true));assert.equal(registry[0].description,'true');
   assert.equal(typeof yaml.load('description: true').description,'boolean');
   b.put('data/plugins/example.yaml',entry.replace('Plain sample.',()=> 'Literal $& and {{PROJECTS}}'));
-  const text=catalog.renderReadme(catalog.loadCatalog(b.root),b.root);assert.ok(text.includes('Literal $& and {{PROJECTS}}'));
+  const text=catalog.renderReadme(catalog.loadCatalog(b.root),b.root);assert.ok(text.includes('Literal $&#38; and {{PROJECTS}}'));
 });
 test('missing template placeholder fails before writing README',t=>{
   const b=catalogFixture(t);b.put('templates/README.template.md',template.toString().replace('{{THEMES}}',''));assert.throws(()=>catalog.generateReadme(b.root),/placeholder/);assertUnchanged(b);

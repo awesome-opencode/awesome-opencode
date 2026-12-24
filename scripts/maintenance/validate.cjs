@@ -6,10 +6,7 @@ const TYPES = new Set(['plugins','themes','agents','projects','resources']);
 function fail(at, why) { throw new Error(at+': '+why); }
 const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const nonblank = x => typeof x === 'string' && x.trim().length > 0;
-function httpsUrl(x) {
-  if (!nonblank(x) || !/^https:\/\//.test(x) || /[\s<>]/.test(x)) return false;
-  try { const u = new URL(x); return u.protocol === 'https:' && !!u.hostname && !u.username && !u.password; } catch { return false; }
-}
+const {safeLink:httpsUrl}=require('../utils/presentation');
 function timestamp(x) {
   if (typeof x !== 'string' || !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(x)) return false;
   const ms = Date.parse(x);

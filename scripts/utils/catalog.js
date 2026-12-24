@@ -3,14 +3,10 @@ const fs=require('node:fs'),path=require('node:path');
 const {LIMITS,allPaths,collect,runWorker,boundedFile,utf8}=require('../maintenance/intake.cjs');
 const {parseEntry}=require('../maintenance/intake-worker.cjs');
 const {generateEntryHtml}=require('./template');
+const {safeLink}=require('./presentation');
 const CATEGORIES=['plugins','themes','agents','projects','resources'];
 const ROOT=path.resolve(__dirname,'../..');
 function fail(s){throw new Error(s);}
-function safeLink(s){
-  if(typeof s!=='string'||!/^https:\/\//.test(s)||/[\s<>"\\\u0000-\u001f\u007f]/.test(s))return false;
-  if(s.slice(8).split(/[/?#]/,1)[0].includes('@'))return false;
-  try{const u=new URL(s);return !!u.hostname&&u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}
-}
 function repoIdentity(s){
   if(!safeLink(s))fail('Invalid catalog link');
   const u=new URL(s);
