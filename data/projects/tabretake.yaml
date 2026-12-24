@@ -1,0 +1,12 @@
+name: TabRetake
+repo: gnawbit/tabretake
+tagline: Repeatable demo videos and README GIFs from JSON steps
+description: "Agent skill and local CLI that records web app flows with Playwright and re-renders them as README GIFs and 9:16 vertical demo videos from editable JSON steps or screen recordings."
+tags:
+  - skill
+  - video
+  - playwright
+  - demo
+scope:
+  - project
+  - global
