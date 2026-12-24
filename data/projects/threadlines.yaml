@@ -1,0 +1,11 @@
+name: Threadlines
+repo: https://github.com/Threadlines/threadlines
+tagline: Desktop app for OpenCode and other coding agents, with pull requests, CI and a browser beside the chat.
+description: Free, open-source (MIT) desktop app for macOS, Windows and Linux that runs OpenCode with the models you've connected. Supports plan mode, subagents, slash commands, steering, forks and resuming after a restart. Each thread can have its own Git worktree, and other agents such as Claude Code and Codex can join a thread to review the changes. OpenCode V2 only.
+min_version: "2.0.20"
+homepage: https://www.threadlines.dev/agents/opencode?ref=awesome-opencode
+tags:
+- desktop
+- client
+- orchestration
+- worktrees
