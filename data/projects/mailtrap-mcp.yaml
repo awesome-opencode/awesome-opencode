@@ -1,0 +1,31 @@
+name: Mailtrap MCP
+repo: https://github.com/mailtrap/mailtrap-mcp
+homepage: https://docs.mailtrap.io/integrations/ai-powered/opencode
+tagline: Send transactional and bulk email, manage templates and domains, and check delivery logs from OpenCode
+description: Official Mailtrap MCP server, a local stdio server run with `npx -y mcp-mailtrap`. OpenCode can send transactional and bulk email, manage templates, contacts, sending domains, webhooks and suppressions, and search email logs and sending stats to see why a message wasn't delivered. Mailtrap documents the OpenCode setup. Supports OpenCode V1 and V2. Needs Node.js 22+ and a Mailtrap API token. MIT.
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - email
+  - transactional-email
+installation: |
+  Add the server to `opencode.json` in your project (or `~/.config/opencode/opencode.json` for every project):
+  ```json
+  {
+    "mcp": {
+      "mailtrap": {
+        "type": "local",
+        "command": ["npx", "-y", "mcp-mailtrap"],
+        "environment": {
+          "MAILTRAP_API_TOKEN": "{env:MAILTRAP_API_TOKEN}",
+          "MAILTRAP_ACCOUNT_ID": "{env:MAILTRAP_ACCOUNT_ID}",
+          "DEFAULT_FROM_EMAIL": "{env:DEFAULT_FROM_EMAIL}"
+        },
+        "enabled": true
+      }
+    }
+  }
+  ```
+  `DEFAULT_FROM_EMAIL` must be on a verified sending domain. Full guide: https://docs.mailtrap.io/integrations/ai-powered/opencode
