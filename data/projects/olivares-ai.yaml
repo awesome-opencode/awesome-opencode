@@ -1,0 +1,17 @@
+name: Olivares AI
+repo: https://github.com/olivaresai/olivares
+homepage: https://docs.olivares.ai/reference/supported-tools/
+tagline: Self-hosted Linux server that installs OpenCode and runs its sessions in the browser, with approvals
+description: >-
+  Installs OpenCode on your own Linux server, signs it in, and runs it over ACP in sessions you
+  open from a browser. A session keeps running when you close the tab. Under the supervised
+  permission mode, tool requests wait for your answer in the web console. OpenCode can use its own
+  account, a provider key stored on the server, or a local model through Ollama. Sessions are
+  confined with Linux namespaces, Landlock and seccomp, so the server needs a kernel with Landlock
+  enabled. The same server also runs other coding CLIs, such as Claude Code and Codex. Supports
+  OpenCode V1 (1.18.34 or later). The server is Linux only. AGPL-3.0.
+min_version: "1.18.34"
+tags:
+  - self-hosted
+  - web-ui
+  - linux
