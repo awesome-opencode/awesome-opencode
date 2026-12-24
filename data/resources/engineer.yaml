@@ -1,0 +1,4 @@
+name: engineer
+repo: https://github.com/swingerman/engineer
+tagline: Disciplined Agentic Engineering skills, from idea to hardened PR
+description: An agentic SDLC as 30 skills (checkpoint pipeline from acceptance criteria to hardened PR, ATDD with mutation testing, CRAP change-risk analysis) plus stdlib-only Python guardrail scripts. Installs into the OpenCode skills directory with `npx skills add https://github.com/swingerman/engineer/tree/master/dist/engineer -a opencode`; setup docs in docs/opencode.md. Skills only on OpenCode (no Claude Code mods or role agents). Tested on OpenCode 1.18.18; needs python3.
