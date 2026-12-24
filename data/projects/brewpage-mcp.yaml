@@ -1,0 +1,36 @@
+name: BrewPage MCP
+repo: https://github.com/kochetkov-ma/claude-brewcode/tree/main/mcp/brewpage
+tagline: Remote MCP server that publishes HTML, Markdown, files and sites from OpenCode to shareable links, no signup
+description: Remote MCP server (https://brewpage.app/mcp, Streamable HTTP) for BrewPage free hosting. The agent publishes HTML pages, Markdown, files, static sites, JSON and key-value data and gets a shareable HTTPS link; it can update or delete them later. No signup or API key; publications expire. Added through OpenCode's MCP config, not a plugin, with setup for OpenCode V1 and V2. A local stdio server is also available as the brewpage-mcp npm package (MIT).
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - publishing
+  - hosting
+  - sharing
+homepage: https://brewpage.app/integrations
+installation: |
+  ## Installation
+
+  ```bash
+  opencode mcp add brewpage --url https://brewpage.app/mcp
+  ```
+
+  Add `--global` for every project. To configure it by hand in `opencode.jsonc` (OpenCode V2):
+
+  ```json
+  {
+    "mcp": {
+      "servers": {
+        "brewpage": { "type": "remote", "url": "https://brewpage.app/mcp" }
+      }
+    }
+  }
+  ```
+
+  OpenCode V1 puts `brewpage` directly under `mcp` with `"enabled": true`. Full setup: https://github.com/kochetkov-ma/claude-brewcode/tree/main/mcp/brewpage
+
+  ## Removal
+  Remove the `brewpage` server from your OpenCode config.
