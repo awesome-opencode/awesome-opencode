@@ -1,0 +1,6 @@
+name: trstctl
+repo: https://github.com/ctlplne/trstctl
+tagline: Check for stale service accounts from OpenCode using a self-hosted trstctl instance.
+description: >-
+  OpenCode V1 can start the trstctl CLI as a local MCP server. Look up a workload by inventory ID
+  and compare its findings with the CLI. The control plane limits the tool list to your permissions.
