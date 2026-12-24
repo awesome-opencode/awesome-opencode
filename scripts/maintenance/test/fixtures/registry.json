@@ -1,0 +1,50 @@
+[
+  {
+    "type": "plugins",
+    "productId": "both",
+    "displayName": "both",
+    "repoUrl": "https://example.org/both"
+  },
+  {
+    "type": "plugins",
+    "productId": "legacy-old",
+    "displayName": "legacy-old",
+    "repoUrl": "https://example.org/legacy-old"
+  },
+  {
+    "type": "plugins",
+    "productId": "legacy-unknown",
+    "displayName": "legacy-unknown",
+    "repoUrl": "https://example.org/legacy-unknown"
+  },
+  {
+    "type": "plugins",
+    "productId": "legacy-archived",
+    "displayName": "legacy-archived",
+    "repoUrl": "https://example.org/legacy-archived"
+  },
+  {
+    "type": "plugins",
+    "productId": "new-claim",
+    "displayName": "new-claim",
+    "repoUrl": "https://example.org/new-claim"
+  },
+  {
+    "type": "plugins",
+    "productId": "untouched",
+    "displayName": "untouched",
+    "repoUrl": "https://example.org/untouched"
+  },
+  {
+    "type": "plugins",
+    "productId": "gone",
+    "displayName": "gone",
+    "repoUrl": "https://example.org/gone"
+  },
+  {
+    "type": "plugins",
+    "productId": "opencode-ntfy.sh",
+    "displayName": "opencode-ntfy.sh",
+    "repoUrl": "https://example.org/opencode-ntfy.sh"
+  }
+]

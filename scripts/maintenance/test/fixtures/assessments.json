@@ -1,0 +1,243 @@
+[
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "both",
+    "repo_url": "https://example.org/both",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29 <2",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      },
+      "v2": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=2.0.0",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "legacy-old",
+    "repo_url": "https://example.org/legacy-old",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29 <2",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unsupported",
+        "level": "source-reviewed",
+        "version_range": ">=2.0.0",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "legacy-unknown",
+    "repo_url": "https://example.org/legacy-unknown",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29 <2",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "evidence": []
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "legacy-archived",
+    "repo_url": "https://example.org/legacy-archived",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "supported",
+        "level": "source-reviewed",
+        "version_range": ">=1.18.29 <2",
+        "evidence": [
+          {
+            "kind": "manifest",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "evidence": []
+      }
+    },
+    "lifecycle": {
+      "state": "archived",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "new-claim",
+    "repo_url": "https://example.org/new-claim",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "evidence": []
+      },
+      "v2": {
+        "state": "supported",
+        "level": "author-claim",
+        "evidence": [
+          {
+            "kind": "author-claim",
+            "url": "https://example.org/docs",
+            "observed_at": "2026-12-24T12:00:00Z",
+            "note": "Synthetic fixture, not a real upstream assessment."
+          }
+        ]
+      }
+    },
+    "lifecycle": {
+      "state": "active",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  },
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "gone",
+    "repo_url": "https://example.org/gone",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "compatibility": {
+      "v1": {
+        "state": "unknown",
+        "level": "unknown",
+        "evidence": []
+      },
+      "v2": {
+        "state": "unknown",
+        "level": "unknown",
+        "evidence": []
+      }
+    },
+    "lifecycle": {
+      "state": "archived",
+      "reason": "Synthetic fixture",
+      "evidence": [
+        {
+          "kind": "repository-metadata",
+          "url": "https://example.org/docs",
+          "observed_at": "2026-12-24T12:00:00Z",
+          "note": "Synthetic fixture, not a real upstream assessment."
+        }
+      ]
+    }
+  }
+]

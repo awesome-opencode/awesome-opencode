@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Maintainer catalog assessment (v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "type", "product_id", "repo_url", "reviewed_at", "compatibility", "lifecycle"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "type": {"enum": ["plugins", "themes", "agents", "projects", "resources"]},
+    "product_id": {"type": "string", "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"},
+    "repo_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "reviewed_at": {"type": "string", "format": "date-time"},
+    "compatibility": {
+      "type": "object", "additionalProperties": false, "required": ["v1", "v2"],
+      "properties": {"v1": {"$ref": "#/definitions/compatibility"}, "v2": {"$ref": "#/definitions/compatibility"}}
+    },
+    "lifecycle": {
+      "type": "object", "additionalProperties": false, "required": ["state", "reason", "evidence"],
+      "properties": {
+        "state": {"enum": ["active", "inactive", "archived", "unavailable", "superseded", "unknown"]},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 1000},
+        "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}}
+      }
+    }
+  },
+  "definitions": {
+    "compatibility": {
+      "type": "object", "additionalProperties": false, "required": ["state", "level", "evidence"],
+      "properties": {
+        "state": {"enum": ["supported", "unsupported", "unknown"]},
+        "level": {"enum": ["unknown", "author-claim", "source-reviewed", "runtime-tested"]},
+        "version_range": {"type": "string", "minLength": 1, "maxLength": 150},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 1000},
+        "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}}
+      }
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "url", "observed_at", "note"],
+      "properties": {
+        "kind": {"enum": ["author-claim", "docs", "manifest", "source", "runtime-test", "repository-metadata", "http-result"]},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "observed_at": {"type": "string", "format": "date-time"},
+        "revision": {"type": "string", "minLength": 1, "maxLength": 200},
+        "note": {"type": "string", "minLength": 1, "maxLength": 1000}
+      }
+    }
+  }
+}

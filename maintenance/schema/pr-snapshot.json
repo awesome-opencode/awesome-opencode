@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Read-only pull request snapshot (v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "repository", "observed_at", "pull_requests"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "repository": {"const": "awesome-opencode/awesome-opencode"},
+    "observed_at": {"type": "string", "format": "date-time"},
+    "pull_requests": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["number", "title", "pr_url", "head_sha", "state"],
+        "properties": {
+          "number": {"type": "integer", "minimum": 1},
+          "title": {"type": "string", "minLength": 1, "maxLength": 500},
+          "pr_url": {"type": "string", "pattern": "^https://github\\.com/awesome-opencode/awesome-opencode/pull/[1-9][0-9]*$"},
+          "head_sha": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+          "state": {"enum": ["open", "closed", "merged"]}
+        }
+      }
+    }
+  }
+}

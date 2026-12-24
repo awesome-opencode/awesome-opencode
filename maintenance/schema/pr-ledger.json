@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PR disposition record (v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "number", "title", "pr_url", "head_sha", "reviewed_at", "review_state", "decision", "reason_code", "reason", "evidence", "reopen_condition"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "number": {"type": "integer", "minimum": 1},
+    "title": {"type": "string", "minLength": 1, "maxLength": 500},
+    "pr_url": {"type": "string", "pattern": "^https://github\\.com/awesome-opencode/awesome-opencode/pull/[1-9][0-9]*$"},
+    "head_sha": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+    "reviewed_at": {"type": "string", "format": "date-time"},
+    "review_state": {"enum": ["proposed", "reviewed", "applied", "reopened"]},
+    "decision": {"enum": ["ready_for_review", "needs_update", "duplicate", "obsolete", "deferred", "unknown"]},
+    "reason_code": {"enum": ["documented_compatibility", "fix_submission", "missing_compatibility_evidence", "duplicate_existing", "duplicate_pr", "upstream_archived", "upstream_superseded", "irrelevant_to_opencode", "confirmed_unavailable", "review_capacity", "insufficient_evidence", "not_reviewed"]},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 2000},
+    "reopen_condition": {"type": "string", "minLength": 1, "maxLength": 2000},
+    "evidence": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "url", "observed_at", "note"],
+      "properties": {
+        "kind": {"enum": ["submission", "catalog-record", "duplicate-pr", "author-claim", "source", "docs", "manifest", "repository-metadata", "http-result", "maintainer-policy"]},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "observed_at": {"type": "string", "format": "date-time"},
+        "revision": {"type": "string", "minLength": 1, "maxLength": 200},
+        "note": {"type": "string", "minLength": 1, "maxLength": 1000}
+      }
+    }},
+    "observed_effect": {
+      "type": "object", "additionalProperties": false, "required": ["state", "observed_at", "url"],
+      "properties": {
+        "state": {"enum": ["closed", "open"]},
+        "observed_at": {"type": "string", "format": "date-time"},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"}
+      }
+    }
+  }
+}

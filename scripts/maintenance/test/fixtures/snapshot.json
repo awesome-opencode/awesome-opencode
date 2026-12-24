@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "repository": "awesome-opencode/awesome-opencode",
+  "observed_at": "2026-12-24T13:00:00Z",
+  "pull_requests": [
+    {
+      "number": 1,
+      "title": "Synthetic & <script> [PR] 1",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 2,
+      "title": "Synthetic & <script> [PR] 2",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/2",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 3,
+      "title": "Synthetic & <script> [PR] 3",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/3",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 4,
+      "title": "Synthetic & <script> [PR] 4",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/4",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 5,
+      "title": "Synthetic & <script> [PR] 5",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/5",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 6,
+      "title": "Synthetic & <script> [PR] 6",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/6",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 7,
+      "title": "Synthetic & <script> [PR] 7",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/7",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 8,
+      "title": "Synthetic & <script> [PR] 8",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/8",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 10,
+      "title": "Synthetic & <script> [PR] 10",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/10",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 11,
+      "title": "Synthetic & <script> [PR] 11",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/11",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "open"
+    },
+    {
+      "number": 12,
+      "title": "Synthetic & <script> [PR] 12",
+      "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/12",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "closed"
+    }
+  ]
+}

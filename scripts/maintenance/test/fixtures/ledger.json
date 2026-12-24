@@ -1,0 +1,238 @@
+[
+  {
+    "schema_version": 1,
+    "number": 1,
+    "title": "Synthetic & <script> [PR] 1",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 2,
+    "title": "Synthetic & <script> [PR] 2",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/2",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "proposed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_pr",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "duplicate-pr",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 3,
+    "title": "Synthetic & <script> [PR] 3",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/3",
+    "head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 4,
+    "title": "Synthetic & <script> [PR] 4",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/4",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "deferred",
+    "reason_code": "review_capacity",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "maintainer-policy",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 5,
+    "title": "Synthetic & <script> [PR] 5",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/5",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "ready_for_review",
+    "reason_code": "documented_compatibility",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "docs",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 6,
+    "title": "Synthetic & <script> [PR] 6",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/6",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 7,
+    "title": "Synthetic & <script> [PR] 7",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/7",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "unknown",
+    "reason_code": "insufficient_evidence",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 9,
+    "title": "Synthetic & <script> [PR] 9",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/9",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 10,
+    "title": "Synthetic & <script> [PR] 10",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/10",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "applied",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review.",
+    "observed_effect": {
+      "state": "closed",
+      "observed_at": "2026-12-24T12:00:00Z",
+      "url": "https://github.com/awesome-opencode/awesome-opencode/pull/10"
+    }
+  },
+  {
+    "schema_version": 1,
+    "number": 11,
+    "title": "Prior title",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/11",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  },
+  {
+    "schema_version": 1,
+    "number": 12,
+    "title": "Synthetic & <script> [PR] 12",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/12",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reviewed_at": "2026-12-24T12:00:00Z",
+    "review_state": "reviewed",
+    "decision": "duplicate",
+    "reason_code": "duplicate_existing",
+    "reason": "Synthetic reason",
+    "evidence": [
+      {
+        "kind": "catalog-record",
+        "url": "https://example.org/docs",
+        "observed_at": "2026-12-24T12:00:00Z",
+        "note": "Synthetic fixture, not a real upstream assessment."
+      }
+    ],
+    "reopen_condition": "Show updated evidence for re-review."
+  }
+]
