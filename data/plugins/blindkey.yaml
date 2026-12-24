@@ -1,0 +1,25 @@
+name: BlindKey
+repo: https://github.com/KotalaKishanReddy/blindkey
+tagline: Encrypted API key vault & blind MCP proxy so AI can use your keys without seeing them
+description: >-
+  BlindKey stores your API keys encrypted at rest with Argon2id + XChaCha20-Poly1305 and injects
+  them at the HTTP boundary so OpenCode agents can call authenticated APIs without ever reading
+  your raw keys. Includes a native OpenCode v2 sidebar panel with one-click developer presets
+  (GitHub, Vercel, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, and more), in-TUI overlay
+  dialogs, host/method allowlists, and secret scrubbing.
+scope:
+  - global
+tags:
+  - security
+  - api-keys
+  - mcp
+  - vault
+  - rust
+homepage: https://crates.io/crates/blindkey-mcp
+installation: |
+  Install via Cargo and run the automatic OpenCode setup:
+
+  ```sh
+  cargo install blindkey-mcp
+  blindkey-mcp install-opencode
+  ```
