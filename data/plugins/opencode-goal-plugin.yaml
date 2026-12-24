@@ -1,0 +1,21 @@
+name: opencode-goal-plugin
+repo: https://github.com/william-ricchiuti/OpenCode-goal-plugin
+tagline: Session-scoped /goal workflow with evidence-gated completion and an independent verifier
+description: |
+  A /goal command for OpenCode: set an objective and the plugin keeps it in
+  context, auto-continues the session whenever the assistant goes idle, and
+  stops when the goal is marked complete with evidence, a blocker is reported,
+  or a turn, time, token, or cost limit is reached. Completion can be gated
+  by an independent read-only verifier session. Supports multiple goals,
+  ordered goal sequences, agent tools, and Plan-mode holds on OpenCode V1
+  and OpenCode V2. Install by pinning opencode-goal-plugin@0.11.4 in
+  opencode.json. Maintenance mode: OpenCode 2.2.1 and later ship a built-in
+  /goal; use this plugin when you need the verifier, limits, or multi-goal
+  features the built-in command does not provide. MIT licensed.
+scope:
+  - global
+  - project
+tags:
+  - goals
+  - automation
+  - productivity
