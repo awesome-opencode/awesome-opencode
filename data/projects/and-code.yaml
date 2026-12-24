@@ -1,0 +1,11 @@
+name: AndCode
+repo: https://github.com/yuga-hashimoto/and-code
+tagline: Native Android GUI for running OpenCode locally on-device via PRoot or remotely on PC/Mac/Linux.
+description: Native Android Jetpack Compose app that runs OpenCode (V1) locally on-device inside an Alpine/PRoot Linux runtime or connects remotely to your desktop OpenCode server over LAN, Tailscale, mDNS, or QR code. Features mid-conversation runtime handoff, embedded PTY terminal, inline live preview, diff viewer, tool approvals, voice/TTS, scheduled prompts, and multi-agent support alongside Claude Code, Codex, and Antigravity.
+homepage: https://yuga-hashimoto.github.io/and-code/
+tags:
+- android
+- mobile
+- gui
+- client
+- on-device
