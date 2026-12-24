@@ -1,0 +1,35 @@
+name: AutoRAG
+repo: https://github.com/Marker-Inc-Korea/AutoRAG
+tagline: "Local-first MCP librarian for OpenCode: search PDFs, Office docs, Slack, mail & past OpenCode sessions."
+description: "Open-source (Apache-2.0) local-first, no-Docker MCP server and personal librarian that connects to OpenCode over stdio (npx -y @autorag/librarian) or Streamable HTTP. Gives OpenCode hybrid semantic (local EmbeddingGemma 2) + SPLADE search and ripgrep over pre-parsed PDF/DOCX/XLSX/HWP mirrors, Slack/Discord/email/Obsidian datasources, and native OpenCode + 19 other CLI agent session history indexing via wombat. Supports AUTORAG_MCP_READ_ONLY=1 for read-only agent access and works with OpenCode V1 and V2."
+homepage: https://autorag-docs.nomadamas.org/agents/mcp-server/
+scope:
+  - global
+  - project
+tags:
+  - mcp
+  - rag
+  - search
+  - local-first
+  - memory
+  - sessions
+installation: |
+  1. Initialize a local index:
+     `npm install -g @autorag/librarian && autorag lite init --search-paths "$HOME/Documents" --workspace "$HOME/.autorag/workspace" && autorag refresh`
+  2. Add `autorag` under `mcp` in `opencode.json`:
+     ```json
+     {
+       "mcp": {
+         "autorag": {
+           "type": "local",
+           "command": ["npx", "-y", "@autorag/librarian"],
+           "enabled": true,
+           "environment": {
+             "AUTORAG_CONFIG": "/absolute/path/to/.autorag/config.json",
+             "AUTORAG_MCP_READ_ONLY": "1"
+           }
+         }
+       }
+     }
+     ```
+  3. Optional: index past OpenCode sessions locally with `cargo install wombat-sessions` and add a `wombat` datasource (`agents: ["opencode"]`).
