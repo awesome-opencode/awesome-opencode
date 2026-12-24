@@ -1,0 +1,4 @@
+name: grasp
+repo: https://github.com/GidiGumDrop/grasp
+tagline: Turn AGENTS.md code rules into fast checks that guide and gate coding agents
+description: A single Rust binary (Apache-2.0) that turns repo-specific code rules into declarative .lp files. One rule file shows an agent what applies before it edits (grasp spec) and blocks violations afterward with an exit code (grasp check). Supports Python, Rust, TypeScript/JS, and Go, ships starter rule packs and SARIF output, and works with OpenCode V1 and V2 via CLI, hooks, or the built-in stdio MCP server (grasp mcp).
