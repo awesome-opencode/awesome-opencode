@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-24 21:42 UTC
+**Last updated:** 2026-12-24 21:47 UTC
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -18,12 +18,14 @@ This is the working control document. Update progress here after each meaningful
 | C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; 119/119 regression tests. Published registry bytes unchanged; downstream consumer review still pending |
 | C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts and pinned records. Maintainer/mobile/downstream review before publication |
 | P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
-| P2 Reviewed dispositions | PROPOSED SOURCE PASS DONE | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch. All 175 exact-head proposed decisions and unsent drafts across twelve packets are accounted for; maintainer policy/approval and fresh application checks remain open |
+| P2 Reviewed dispositions | PROPOSED SOURCE PASS DONE | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch. All 175 exact-head decisions/drafts independently verified across twelve packets; [consolidated review index](PR-REVIEW-INDEX.md) ready. Policy/approval, fresh heads and candidate validation remain open |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
 | G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent Rhighs/community drafts |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
 
 ### Existing evidence
+
+- [175-case detailed PR review index](PR-REVIEW-INDEX.md) and [machine-readable non-actionable index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json): source packet links, exact heads, reasons, flags and proposed labels; no approval or action implied.
 
 - [C2 twelfth/final project batch: 17 entries](compatibility-project-batch-12-2026-12-24.md), [structured records](../maintenance/assessments/2026-12-24-project-batch-12.json); all 200 individually assessed and validated on actual Node v24.24.0. All stable IDs preserved once in the dry-run views.
 - [Initial investigation and design](audit-2026-12-24.md)
@@ -263,3 +265,7 @@ Ten exact open PR heads match the prior proposed ledger. The decision packet pro
 ### P2 traction packet C and complete proposal inventory — 24 December 2026
 
 [18 further exact-head traction-screened proposals](pr-decision-traction-batch-c-2026-12-24.md); all 175 original open PRs now have distinct individual proposal records across twelve packets. Independently parsed all eleven existing packet inventories plus these eighteen IDs; compared with the 175-record original proposed ledger: 175 unique, zero missing, extras or duplicates. Refreshed stars are below 25 for 17 of these eighteen, 13 younger than 30 days, all recent/unarchived; anclav alone is age-only at 106 stars. Three emerging-lane suggestions pending policy (#1170, #1195, #1212), one neutral outreach-policy hold (#1185), fourteen eligibility holds with individualized updates/risk checks. #1194 tagline manually exceeds max length; #1203 backup/delete/import replacement corrects an absolute no-delete claim; #1193 tagged provider template does not produce the submitted drop-in JSON; #1223 V1-shaped setup docs postdate the package release. No actual closures, approvals, PR comments, accounts, upstream execution, service effects or media retrieval. All proposed states and replies remain unsent. Next: review policy, present concise maintainer decision and safe validation plan, recheck newly arrived/drifted PRs and whole-candidate validation before any separately authorized application. The original immutable snapshot remains intact.
+
+### P2 consolidated decision index — 24 December 2026
+
+[Human review index](PR-REVIEW-INDEX.md) and [machine-readable non-actionable index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) consolidate 175/175 records across twelve source packets. Independent exact-heading, SHA and reply audit at `4f7f3015b3610275a10003b981800dbc3828f696` found zero missing, extra or duplicate cases, and verified an individualized unsent contributor reply with apology for every PR. Primary proposed labels: 21 next-review candidates (including six conditional emerging cases), 68 scoped updates, 34 enhanced reviews, 43 policy/eligibility holds, five existing-listing corrections, three generator/source fixes and one duplicate proposal. These are not actionable approvals; mixed flags and precise evidence remain in records/packets. Original head and initial-proposal snapshots are immutable; traction-derived capacity labels are historical and must not be used as closure reasons. Index verification independently checked record IDs, exact heads and proposed state. Before any application, refresh heads, run trusted whole-catalog validation and obtain maintainer policy/action approval. No public PR, registry or workflow changes.
