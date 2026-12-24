@@ -1,0 +1,36 @@
+name: opencode-openrouter-media
+repo: https://github.com/HamonCoffee/opencode-openrouter-media
+tagline: Native video and audio input for OpenRouter models in OpenCode V2
+description: >-
+  Lets OpenRouter models that accept video and/or audio input actually
+  perceive your media in OpenCode V2 only: attach files with the standard
+  @ autocomplete or mention a filename/path in plain text, and the plugin
+  injects native video_url/input_audio parts in-process instead of
+  OpenCode's frame/blob serialization. It auto-discovers 120+ video/audio
+  models from the OpenRouter catalog (no hard-coded model list, 24h cache),
+  uses Single-Turn Delivery so multi-step agent loops don't resend heavy
+  base64 media on every tool step, and auto-compresses oversized files via
+  ffmpeg when available. Fail-open throughout.
+scope:
+  - global
+tags:
+  - openrouter
+  - video
+  - audio
+  - multimodal
+  - vision
+min_version: "2.5.1"
+homepage: https://www.npmjs.com/package/opencode-openrouter-media
+installation: |
+  Add the plugin once to your global OpenCode config (`~/.config/opencode/opencode.jsonc` on Linux/macOS, `%USERPROFILE%\.config\opencode\opencode.jsonc` on Windows):
+
+  ```jsonc
+  {
+    "$schema": "https://opencode.ai/config.json",
+    "plugins": [
+      { "package": "opencode-openrouter-media", "options": { "maxBytes": 20971520 } }
+    ]
+  }
+  ```
+
+  Note: OpenRouter currently requires a workspace balance and API-key daily limit of at least $1.00 to serve video, even on :free models.
