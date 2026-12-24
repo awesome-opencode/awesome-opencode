@@ -1,0 +1,4 @@
+name: design-guard
+repo: https://github.com/madhav669/design-guard
+tagline: AST design system governance, codemods, and MCP server for 8 UI frameworks
+description: Deterministic AST governance CLI, LSP, and MCP server (`@madhavsharmaofficial/design-guard-mcp`) that exposes live design tokens and component registries to OpenCode agents (documented in the README under OpenCode MCP Setup) and auto-fixes raw HTML tags, hardcoded colors, and legacy framework patterns across React, Next.js, React Native, Svelte, Vue, SwiftUI, Jetpack Compose, and Flutter.
