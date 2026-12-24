@@ -1,0 +1,6 @@
+name: Evo Agents
+repo: https://github.com/maycuatroi1/evo-agents
+homepage: https://evoagent.dev/
+tagline: Run OpenCode in a Git worktree and rerun the tests it reports before approving a plan step.
+description: A self-hosted worker starts opencode serve for a run, streams progress to the hub and reruns the verification commands the agent reports. The adapter targets OpenCode V1. V2 compatibility is unverified.
+min_version: "1.18.34"
