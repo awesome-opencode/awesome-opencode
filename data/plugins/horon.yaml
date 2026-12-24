@@ -1,0 +1,4 @@
+name: Horon
+repo: https://github.com/Dataojitori/horon
+tagline: Graph memory plus hooks, so your agent's own rules remind or block it at the right moment
+description: Long-term memory for AI agents, kept as a concept graph that the agent reads and writes through a CLI. When the agent learns a lesson, it can wire it to an event (your message, a tool call, a tool result), and the OpenCode plugin shows the reminder at that moment or blocks the tool call before it runs. Python 3.10+ with a local SQLite database. Supports OpenCode V1 (setup in docs/INSTALL.md); also works with Claude Code, Codex, Antigravity and pi.
