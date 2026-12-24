@@ -1,0 +1,4 @@
+name: TestMu Embody
+repo: https://github.com/LambdaTest/embody
+tagline: Lease real phones, Macs and Linux desktops for your OpenCode agent over one remote MCP server
+description: Hosted agent sandbox from TestMu AI. Add the remote MCP server (https://embody-mcp.lambdatest.com/mcp) under "mcp" in opencode.json with type "remote" and sign in with OAuth; the agent can then lease a macOS VM with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phone or real iPhone, look at the screen, tap, type, run commands and read device logs, and release the machine, which is wiped. The repo holds docs, agent skills and the setup CLI; the service itself is closed source and billed per minute with a free plan. Works with any OpenCode version that supports remote MCP servers.
