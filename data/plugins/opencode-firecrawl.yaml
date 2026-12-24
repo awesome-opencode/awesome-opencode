@@ -1,0 +1,28 @@
+name: Firecrawl for OpenCode
+repo: https://github.com/firecrawl/opencode-firecrawl
+homepage: https://firecrawl.dev
+tagline: Developer index search, Firecrawl Alexandria data providers, and web skills for OpenCode
+description: Connects OpenCode to Firecrawl Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor via bundled CLI skills returning clean Markdown or structured data, alongside keyless developer index search and Firecrawl Alexandria data providers (https://alexandria.firecrawl.dev/categories/developer). Supports OpenCode V1 (1.18.29+) and V2 from one package (@firecrawl/opencode). ISC license.
+scope:
+  - global
+  - project
+tags:
+  - search
+  - scraping
+  - data
+  - documentation
+  - skills
+min_version: "1.18.29"
+installation: |
+  ## OpenCode 2
+  ```bash
+  opencode plugin add @firecrawl/opencode
+  ```
+
+  ## OpenCode 1 (1.18.29 or later)
+  Add `@firecrawl/opencode` to the `plugin` array in `opencode.json`.
+
+  For the bundled CLI web skills, install the Firecrawl CLI:
+  ```bash
+  npx -y firecrawl-cli@latest init -y --browser
+  ```
