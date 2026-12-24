@@ -1,0 +1,11 @@
+name: Agent Primitives (ap)
+repo: https://github.com/xgbtxy/ap
+tagline: Zero-dependency Rust 37-tool MCP server and CLI for AST edits, FTS5 log sieving, and headless CDP verification
+description: Single-binary Rust MCP server (stdio) and CLI compatible with OpenCode, Claude Code, Codex, and Antigravity. Provides tree-sitter AST symbol reading and atomic edits, SQLite FTS5 log compression, cross-session handoff snapshots, and zero-dependency headless Chrome DevTools Protocol verification.
+tags:
+  - mcp
+  - cli
+  - rust
+  - tree-sitter
+  - opencode
+  - developer-tools
