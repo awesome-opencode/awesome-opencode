@@ -1,0 +1,4 @@
+name: MCPMails
+repo: https://github.com/FlicLabs/mcpmails-mcp
+tagline: Remote Streamable HTTP MCP server & agent skills for real physical USPS mail and custom-domain email
+description: Give OpenCode and AI coding agents 85+ MCP tools (https://mcpmails.com/mcp) and installable skills (npx skills add FlicLabs/mcpmails-mcp) to design, CASS-verify, proof, pay for, and dispatch real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM street drops) plus manage bare-metal custom-domain email fleets with Stripe or autonomous HTTP x402 Base USDC settlement.
