@@ -1,0 +1,5 @@
+name: Diting
+repo: https://github.com/yinnho/diting
+homepage: https://diting.aginx.net
+tagline: Local single-binary Rust + V8 browser & web-extraction MCP server for OpenCode (zero Chromium, zero Node.js).
+description: Self-hosted Rust + V8 web engine that connects directly to OpenCode via local stdio MCP (`diting mcp` in `opencode.json`, zero Node.js or Chromium required). Exposes 16 built-in tools covering token-saving Markdown/citation/RAG-chunk/JSON-table extraction, symlink-safe downloads, 21-engine meta-search, stateful JS sessions, native WebMCP, and 0-token replayable flows, alongside HTTP/CDP/Firecrawl v1/v2 faces (7.1 MB cold footprint, 88.02% across 47 upstream WPT Tier-A suites). Works with OpenCode V1 and V2 via standard local MCP configuration. Apache-2.0.
