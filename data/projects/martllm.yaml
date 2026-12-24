@@ -1,0 +1,10 @@
+name: MartLLM
+repo: https://github.com/AL-Global-Org/martllm
+tagline: OpenCode provider setup, one command, plus image and video generation over MCP
+description: >-
+  `npx martllm init --tool opencode` signs in, stores the key and writes the
+  provider block into ~/.config/opencode/opencode.json, so OpenCode talks to a
+  multi-vendor model API through @ai-sdk/openai-compatible. Setup and manual
+  steps at https://martllm.com/docs/opencode. The same repo also exposes an MCP
+  server and a skill for image, five-second video, voice-over and music
+  generation with a cost quote before each call. Paid API, no free tier.
