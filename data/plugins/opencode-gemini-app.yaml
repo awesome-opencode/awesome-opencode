@@ -1,0 +1,22 @@
+name: opencode-gemini-app
+repo: https://github.com/ShawTim/gemini-app2api
+tagline: Zero-dependency native Gemini App provider plugin for OpenCode V1/V2 & Magpie over direct OAuth HTTP/2
+description: >-
+  Native in-process Google Gemini provider plugin supporting OpenCode V1 and V2 (plus Magpie) over direct Google OAuth HTTP/2 with zero external runtime dependencies and no proxy server required. Supports verified Gemini 4 models (gemini-neon, gemini-carbon, gemini-helium, gemini-auto), up to 256 tools, parallel multimodal image and PDF uploads, 1014 RAM prefix caching, and optional native Nano Banana image, Lyria 3.5 music, Veo video, and Google Search workflows.
+scope:
+  - global
+tags:
+  - provider
+  - gemini
+  - oauth
+  - multimodal
+  - opencode-v2
+homepage: https://www.npmjs.com/package/opencode-gemini-app
+installation: |
+  OpenCode V2:
+
+  ```sh
+  opencode plugin add opencode-gemini-app
+  ```
+
+  Then run `/connect` and select `gemini-app` to sign in with Google OAuth. Full V1/V2 and Magpie instructions are in [extensions/opencode/README.md](https://github.com/ShawTim/gemini-app2api/blob/main/extensions/opencode/README.md).
