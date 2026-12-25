@@ -1,0 +1,5 @@
+name: Moonglade
+repo: https://github.com/ixjosemi/Moonglade
+tagline: "macOS notch indicator for OpenCode sessions: see which need you and jump to their terminal"
+description: Native macOS app that shows running, waiting and blocked OpenCode sessions around the notch and focuses their terminal on click. Local only, no telemetry. OpenCode V2 only.
+homepage: https://moonglade.josemi.me
