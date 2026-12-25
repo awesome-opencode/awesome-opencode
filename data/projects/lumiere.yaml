@@ -1,0 +1,4 @@
+name: Lumiere
+repo: https://github.com/aduverger/lumiere
+tagline: Fast side-by-side terminal diff viewer with live two-way review threads for OpenCode and other coding agents
+description: A Rust terminal diff viewer for reviewing code changes with your coding agent. Comment on lines or hunks and read the agent's Markdown replies live inside the diff thread. Includes a built-in OpenCode skill (`lumiere skill setup`), hunks-only default view, multi-repo workspaces, Jujutsu support, and GitHub PR review.
