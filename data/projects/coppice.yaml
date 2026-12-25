@@ -1,0 +1,5 @@
+name: Coppice
+repo: https://github.com/fertile-org/coppice
+homepage: https://getcoppice.app
+tagline: Local desktop app for multi-agent coding with OpenCode, with plan approval and in-app diff review
+description: Local desktop app that runs OpenCode, Claude Code, Codex, Cursor and other agent CLIs side by side on one board (OpenCode V1 and V2), so you see what each agent is doing and what's waiting on you. A PM agent writes the plan and nothing gets built until you approve it. Agents build in their own git worktrees, other agents review and test, and you comment on the diff in the app. Each role can use a different CLI and model. Runs on macOS and Linux, and on Windows via WSL. Apache-2.0.
