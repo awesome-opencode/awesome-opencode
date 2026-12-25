@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-25 15:03 UTC
+**Last updated:** 2026-12-25 15:04 UTC
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -15,13 +15,17 @@ This is the working control document. Update progress here after each meaningful
 | S1 Trusted ingestion & CI | IN PROGRESS | Bounded worker structured-result (single YAML parse), immutable catalog validator and read-only exact artifact-ID verifier: 124/124 tests, 206 inputs, baseline hashes and 200-row seven-file preview exact. Live runner transport/resource bounds and check identity/protection/settings gates remain open |
 | C1 Inventory | FIRST PASS DONE | 200/200 published IDs indexed; 193 readmes, 195 repo/ref timestamps, 18 redirects, 15 older-than-90-day head flags |
 | C2 Compatibility evidence | FIRST PASS DONE | 200/200 individually assessed: 143 current V2, 20 confirmed V1 legacy, 18 V1-supported/V2-unknown, 3 archive, 16 assessed unverified; zero unassessed. Actual Node v24.24.0 schema validation and exact 200-ID dry-run projection passed; no upstream runtime checks or security certification |
-| C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; 119/119 regression tests. Published registry bytes unchanged; downstream consumer review still pending |
-| C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts and pinned records. Maintainer/mobile/downstream review before publication |
-| P1 PR intake/backlog | FIRST PASS DONE | 176/176 PRs inventoried; #1202 merged later; current open count must be re-read, not calculated from stale snapshot |
-| P2 Reviewed dispositions | PROPOSED SOURCE PASS DONE | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch. All 175 exact-head decisions/drafts independently verified across twelve packets; [consolidated review index](PR-REVIEW-INDEX.md) ready. Policy/approval, fresh heads and candidate validation remain open |
+| C3 Catalog/data model | PREVIEW INTEGRATED | Complete assessment overlay + deterministic compact projection: 200/200 stable IDs exactly once; seven-page preview reproduced in 124/124 regression suite. Published registry bytes unchanged; downstream consumer review still pending |
+| C4 Public presentation | PREVIEW READY — NOT PUBLISHED | [V2-first branch preview](preview/README.md), split legacy/unknown/archive, complete 200-ID detail partition; scope/evidence excerpts, pinned records and [edition guide](preview/edition-guides.md). Maintainer/mobile/downstream review before publication |
+| P1 PR intake/backlog | FIRST PASS DONE | 176/176 initial PRs inventoried; #1202 merged; 175 frozen + 3 separate delta proposals, 178 open last observed Dec25 13:00 UTC; re-read before action |
+| P2 Reviewed dispositions | PROPOSED SOURCE PASS DONE | All 176 prior PR heads re-observed; 175 open proposed records, 1 merged security patch. All 175 exact-head decisions/drafts verified across twelve packets; [index](PR-REVIEW-INDEX.md) and [3-case delta](pr-intake-delta-2026-12-25.md). 21 next-review and 3 delta candidate-data validation passed in separate combined runs. Live CI, fresh-head review and policy approval remain open |
 | P3 Closures/migrations | NOT STARTED | No mass closure approved; no closure messages posted |
-| G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent Rhighs/community drafts |
+| G1 Community governance | POLICY DRAFT READY | [Maintainer policy proposal](MAINTAINER-POLICY-PROPOSAL.md): review tiers, traction options, volunteer roles, unsent outreach; [New Year sign-off sheet](NEW-YEAR-MAINTAINER-SIGNOFF.md) ready |
 | G2 Ongoing maintenance | PLANNED | Read-only recurring watch and versioned branch progress; no auto-merge/close by default |
+
+### New Year review
+
+[One-page maintainer sign-off](NEW-YEAR-MAINTAINER-SIGNOFF.md): six choices, five-case review pilot, separate infrastructure/editorial/public-action gates. Lucas will contact Rhighs personally after New Year. Aim to prepare remaining reversible work by December 31; no outreach or public change before specific approval.
 
 ### Existing evidence
 
@@ -291,3 +295,8 @@ Ten exact open PR heads match the prior proposed ledger. The decision packet pro
 Read-only review identified a second YAML parse outside the bounded worker and an inert verification job using unnecessary contents-write plus name-only artifact selection. The worker now parses only in the isolated bounded child, supports an internal 13 MiB maximum structured-result mode, and the receiver validates canonical JSON, exact path/order/count, permitted flat field types and schema before semantic processing. Count-only public dry-run remains 64 KiB. The inert artifact example now binds the producer's exact artifact ID, validates its digest receipt format before same-run download, uses contents-read only and checks canonical manifests. No live artifact digest, transfer/extraction cap, trusted workflow identity, required-check enforcement or actual settings are inferred.
 
 Actual Node v24.24.0 on isolated local test candidate: **124/124** tests passed, 206 YAML inputs, 200 assessments and all seven committed preview files exact at snapshot 2026-12-24T21:08:00Z, local producer/verifier passed. Safe README SHA256 b36724e6863aae8240a06bdf3ea43c5ccb038b98345312f9359f2b5e435a5501; registry SHA256 84521e19b3d543bd16bca388f99b1c7e5d9a4cb45c159858452a956fa371ac75 byte-identical. Published README stays 841325f5952f7bc515765414817dc2518c739669dfa21ef79b9f7a69050e581e. js-yaml locked 4.3.2. The local Git commit is synthetic for producer identity; 258 unchanged relevant code/data/preview source blobs matched remote parent, and the seven intended changed/new source/fixture/example files were tested. No source data, public output files, policy, active workflows, accounts or PR states changed. [S1 activation runbook and pilot gates](../maintenance/S1-ACTIVATION.md). Next: Rhighs/maintainer review of a narrow code-only change and separate approved live settings/isolated runner pilot; no publication or backlog action before review.
+ 
+
+### 25 December — New Year sign-off sheet
+
+The [maintainer sign-off sheet](NEW-YEAR-MAINTAINER-SIGNOFF.md) consolidates the six proposed policy decisions, representative review pilot and independent activation/publication/action gates with pinned evidence. The sheet references the exact tested branch-only security receipt and edition guide, credits the prior contributor-led V1/V2 guidance, and leaves all decisions proposed. No outreach, permission, workflow activation, catalog publication or PR state action.
