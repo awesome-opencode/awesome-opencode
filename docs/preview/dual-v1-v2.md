@@ -43,7 +43,7 @@ The two major-version assessments may describe different editions, versions or i
 - [Micode](current-v2.md#catalog-plugins-micode)
 - [Morph Fast Apply](current-v2.md#catalog-plugins-morph-fast-apply)
 - [Oh My Cassette](current-v2.md#catalog-plugins-oh-my-cassette)
-- [Oh My Opencode](current-v2.md#catalog-plugins-oh-my-opencode)
+- [Oh My OpenCode &#40;OmO Ultimate&#41;](current-v2.md#catalog-plugins-oh-my-opencode)
 - [open-plan-annotator](current-v2.md#catalog-plugins-open-plan-annotator)
 - [Boffin](current-v2.md#catalog-plugins-opencode-boffin)
 - [OpenCode Claude Code Plugin](current-v2.md#catalog-plugins-opencode-claude-code-plugin)

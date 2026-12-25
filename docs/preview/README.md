@@ -18,6 +18,10 @@ A curated map of OpenCode integrations, with compatibility evidence alongside ea
 
 **Using V1 too?** [V1 and V2 support index](dual-v1-v2.md) — 112 of the 143 Current V2 candidates also have recorded V1 support. This is a navigation subset, not additional catalog entries.
 
+### Renamed projects and editions
+
+- [Oh My OpenCode &#40;OmO Ultimate&#41;](edition-guides.md#edition-plugins-oh-my-opencode) — version and edition navigation; source scope only.
+
 ### Current V2 by catalog kind
 
 - [Plugins](current-v2.md#plugins-80) — 80

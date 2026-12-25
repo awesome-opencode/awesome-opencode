@@ -14,6 +14,8 @@ Use these as historical or V1 resources, not V2 recommendations. Unknown V2 supp
 
 Looking for integrations with support recorded for both generations? [V1 and V2 support index](dual-v1-v2.md) links to 112 Current V2 candidates that also state V1 support. The index is a navigation aid; review the scoped compatibility evidence in each canonical row.
 
+Looking for a historical edition of a current project? [Renamed projects and editions](edition-guides.md) keeps version-specific source links without adding duplicate listings.
+
 ## Confirmed V1-only
 
 ### Plugins (12)

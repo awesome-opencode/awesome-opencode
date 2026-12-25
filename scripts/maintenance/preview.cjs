@@ -8,7 +8,7 @@ const {literal,markdownHref}=require('../utils/presentation');
 
 const KINDS=['plugins','projects','agents','themes','resources'];
 const KIND_LABEL={plugins:'Plugins',projects:'Projects and integrations',agents:'Agents',themes:'Themes',resources:'Resources'};
-const FILES=['README.md','current-v2.md','legacy-v1.md','unverified.md','archive.md','dual-v1-v2.md'];
+const FILES=['README.md','current-v2.md','legacy-v1.md','unverified.md','archive.md','dual-v1-v2.md','edition-guides.md'];
 const ASSESSMENT_FILE=/^20\d\d-\d\d-\d\d-[a-z0-9]+(?:-[a-z0-9]+)*\.json$/;
 const MAX_BYTES=2*1024*1024;
 const compare=(a,b)=>a<b?-1:a>b?1:0;
@@ -66,18 +66,92 @@ function anchor(key){
   if(!/^(plugins|projects|agents|themes|resources)\/[a-z0-9.-]+$/.test(key))throw new Error('Invalid preview anchor identity');
   return 'catalog-'+key.replace('/','-');
 }
-function renderDualIndex(rows){
+// Optional editor-owned navigation overlay. It cannot change the catalog,
+// compatibility grouping, canonical IDs or evidence. Every cited link must
+// match an existing pinned assessment observation for this exact identity.
+const EDITION_SCOPES=new Set(['opencode-v1-v2','opencode-v1-only','opencode-v2-only','standalone-not-plugin']);
+function exactFields(x,fields){
+  return !!x&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype
+    &&Object.keys(x).length===fields.length&&fields.every(k=>Object.hasOwn(x,k));
+}
+function editorText(x,max){
+  return typeof x==='string'&&x===x.trim()&&x.length>0&&x.length<=max&&!/[\u0000-\u001f\u007f]/.test(x);
+}
+function validateEditionOverlays(overlays,current){
+  if(!Array.isArray(overlays)||overlays.length>64)throw new Error('Invalid edition overlays');
+  const byKey=new Map(current.map(x=>[x.key,x])),result=new Map();
+  for(const o of overlays){
+    if(!exactFields(o,['schema_version','type','product_id','repo_url','display_label','aliases','summary','editions'])||o.schema_version!==1)
+      throw new Error('Invalid edition overlay record');
+    if(typeof o.type!=='string'||typeof o.product_id!=='string')throw new Error('Invalid edition overlay key');
+    const key=o.type+'/'+o.product_id,row=byKey.get(key);
+    if(!row||row.record.repoUrl!==o.repo_url||result.has(key))throw new Error('Edition overlay identity must match a unique Current V2 row');
+    if(!editorText(o.display_label,120)||!editorText(o.summary,600)||!Array.isArray(o.aliases)||o.aliases.length>8||
+      !o.aliases.every(x=>editorText(x,120))||new Set(o.aliases).size!==o.aliases.length||
+      !Array.isArray(o.editions)||o.editions.length<2||o.editions.length>8)throw new Error('Invalid edition overlay text or lanes');
+    const assessment=row.assessment;
+    const known=[...assessment.compatibility.v1.evidence,...assessment.compatibility.v2.evidence,...assessment.lifecycle.evidence];
+    const labels=new Set();
+    for(const edition of o.editions){
+      if(!exactFields(edition,['label','host_scope','reviewed_source','summary','evidence'])||
+        !editorText(edition.label,120)||labels.has(edition.label)||!EDITION_SCOPES.has(edition.host_scope)||
+        !editorText(edition.reviewed_source,120)||!editorText(edition.summary,600)||
+        !Array.isArray(edition.evidence)||!edition.evidence.length||edition.evidence.length>6)
+        throw new Error('Invalid edition lane');
+      labels.add(edition.label);
+      if((edition.host_scope==='opencode-v1-v2'||edition.host_scope==='opencode-v1-only')&&assessment.compatibility.v1.state!=='supported')
+        throw new Error('Edition overlay cannot assert unassessed V1 support');
+      if((edition.host_scope==='opencode-v1-v2'||edition.host_scope==='opencode-v2-only')&&assessment.compatibility.v2.state!=='supported')
+        throw new Error('Edition overlay cannot assert unassessed V2 support');
+      const refs=new Set();
+      for(const ref of edition.evidence){
+        if(!exactFields(ref,['label','url'])||!editorText(ref.label,120)||typeof ref.url!=='string'||refs.has(ref.url))
+          throw new Error('Invalid edition evidence');
+        const knownRef=known.find(e=>e.url===ref.url&&/^[0-9a-f]{40}$/.test(e.revision||'')&&
+          (e.url.includes('/blob/'+e.revision+'/')||
+            (e.kind==='repository-metadata'&&/^https:\/\/github\.com\/[a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+\/releases\/tag\/[^/?#]+$/.test(e.url))));
+        if(!knownRef)throw new Error('Edition evidence must match a pinned assessment observation');
+        // Reuse the public URL safety helper; never trust an overlay link.
+        markdownHref(ref.url);refs.add(ref.url);
+      }
+    }
+    result.set(key,o);
+  }
+  return new Map([...result].sort(([a],[b])=>compare(a,b)));
+}
+const editionAnchor=key=>'edition-'+anchor(key).slice('catalog-'.length);
+const editionHref=key=>'edition-guides.md#'+editionAnchor(key);
+const labelFor=(row,editions)=>editions.get(row.key)?.display_label||row.record.displayName;
+const editionScopeLabel={'opencode-v1-v2':'OpenCode V1/V2 source scope','opencode-v1-only':'Historical OpenCode V1 scope','opencode-v2-only':'OpenCode V2 source scope','standalone-not-plugin':'Standalone; not an OpenCode plugin'};
+function editionSections(editions){
+  const lines=[];
+  for(const [key,o] of editions){
+    lines.push('<a name="'+editionAnchor(key)+'"></a>','## '+esc(o.display_label,120),'',
+      o.aliases.length?'Also known as: '+o.aliases.map(x=>esc(x,120)).join(' · '):'',
+      '', '[Canonical listing](current-v2.md#'+anchor(key)+') · '+link('Original catalog repository',o.repo_url),'',
+      esc(o.summary,600),'');
+    for(const lane of o.editions){
+      lines.push('### '+esc(lane.label,120),'',
+        '**Scope:** '+esc(editionScopeLabel[lane.host_scope],120)+' · '+esc(lane.reviewed_source,120),'',
+        esc(lane.summary,600),'',
+        lane.evidence.map(e=>link(e.label,e.url)).join(' · '),'');
+    }
+  }
+  if(!lines.length)lines.push('No edition overlays are currently supplied.','');
+  return lines;
+}
+function renderDualIndex(rows,editions){
   const lines=[];
   for(const k of KINDS){
     const subset=rows.filter(x=>x.record.type===k);
     if(!subset.length)continue;
     lines.push('## '+KIND_LABEL[k]+' ('+subset.length+')','',
-      ...subset.map(x=>'- ['+esc(x.record.displayName,100)+'](current-v2.md#'+anchor(x.key)+')'),'');
+      ...subset.map(x=>'- ['+esc(labelFor(x,editions),100)+'](current-v2.md#'+anchor(x.key)+')'),'');
   }
   if(!rows.length)lines.push('No current candidates also have recorded V1 support.','');
   return lines;
 }
-function renderRow(row,mode,fileByKey){
+function renderRow(row,mode,fileByKey,editions){
   const {record:r,assessment:a,key}=row;
   const description=esc(r.tagline||r.description||'Submitted listing',150);
   const supports=a?[supportLabel(a.compatibility.v2,'v2'),supportLabel(a.compatibility.v1,'v1')]:['V2: unassessed','V1: unassessed'];
@@ -102,22 +176,25 @@ function renderRow(row,mode,fileByKey){
   // key is already validated by catalogMap + views. No raw contributor text
   // outside literal(), and no untrusted string in a relative destination.
   const target=mode==='current'?'<a name="'+anchor(key)+'"></a>':'';
-  return '| '+target+link(compact(r.displayName,100),r.repoUrl)+'<br>`'+key+'` | '+description+' | '+support+' | '+notes.map(x=>esc(x,1100)).join('<br>')+' | '+(evidence.join('<br>')||'—')+' |';
+  const editorial=mode==='current'&&editions.get(key);
+  const listing=editorial?'['+esc(editorial.display_label,120)+']('+editionHref(key)+')<br>'+link('Repository',r.repoUrl):link(compact(r.displayName,100),r.repoUrl);
+  if(editorial){notes.unshift('Edition guide: '+editorial.summary);evidence.unshift('[editions]('+editionHref(key)+')');}
+  return '| '+target+listing+'<br>`'+key+'` | '+description+' | '+support+' | '+notes.map(x=>esc(x,1100)).join('<br>')+' | '+(evidence.join('<br>')||'—')+' |';
 }
-function table(rows,mode,fileByKey){
+function table(rows,mode,fileByKey,editions){
   return ['| Listing / stable ID | Submitted summary | OpenCode support / evidence | Scope and review notes | Evidence |',
-    '| --- | --- | --- | --- | --- |',...rows.map(x=>renderRow(x,mode,fileByKey))];
+    '| --- | --- | --- | --- | --- |',...rows.map(x=>renderRow(x,mode,fileByKey,editions))];
 }
-function kindSections(rows,mode,fileByKey,headingLevel=2){
+function kindSections(rows,mode,fileByKey,headingLevel=2,editions=new Map()){
   const lines=[];
   for(const k of KINDS){
     const subset=rows.filter(x=>x.record.type===k);
     if(!subset.length)continue;
-    lines.push('#'.repeat(headingLevel)+' '+KIND_LABEL[k]+' ('+subset.length+')','',...table(subset,mode,fileByKey),'');
+    lines.push('#'.repeat(headingLevel)+' '+KIND_LABEL[k]+' ('+subset.length+')','',...table(subset,mode,fileByKey,editions),'');
   }
   return lines;
 }
-function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
+function renderPreview(registry,assessments,asOf,fileByKey=new Map(),editionOverlays=[]){
   if(!timestamp(asOf))throw new Error('Preview requires explicit UTC --as-of timestamp');
   const groups=views(registry,assessments,asOf);
   const ids=[...catalogMap(registry).keys()].sort(compare);
@@ -126,6 +203,7 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
   const count=k=>groups[k].length;
   const current=groups['current-v2'],confirmed=groups['legacy-v1-confirmed'],unknownV2=groups['legacy-v1-unverified-v2'];
   const dual=current.filter(x=>x.assessment?.compatibility?.v1?.state==='supported');
+  const editions=validateEditionOverlays(editionOverlays,current);
   const historical=groups['legacy-v1-archived'],archive=groups.archive;
   const allArchive=[...historical,...archive];
   const front=[
@@ -141,6 +219,7 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
     '| [Archive](archive.md) | '+allArchive.length+' | Historical, superseded or unavailable records; includes any archived V1 material. |',
     '| **Total stable IDs** | **'+ids.length+'** | Exactly one detail-row per registry identity. |','',
     '**Using V1 too?** [V1 and V2 support index](dual-v1-v2.md) — '+dual.length+' of the '+current.length+' Current V2 candidates also have recorded V1 support. This is a navigation subset, not additional catalog entries.','',
+    ...(editions.size?['### Renamed projects and editions','',...Array.from(editions,([key,o])=>'- ['+esc(o.display_label,120)+']('+editionHref(key)+') — version and edition navigation; source scope only.'),'']:[]),
     '### Current V2 by catalog kind','',
     ...KINDS.filter(k=>current.some(x=>x.record.type===k)).map(k=>'- ['+KIND_LABEL[k]+'](current-v2.md#'+KIND_LABEL[k].toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/ /g,'-')+'-'+current.filter(x=>x.record.type===k).length+') — '+current.filter(x=>x.record.type===k).length),
     '', '## Official OpenCode documentation','',
@@ -157,10 +236,11 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
   ];
   const currentLines=[...head('Current V2 candidates',asOf),
     'These listings have source-reviewed or runtime-tested V2 support at the scope recorded. Preview/experimental and portable-only support is marked in the version range or notes.','',
-    ...kindSections(current,'current',fileByKey)];
+    ...kindSections(current,'current',fileByKey,2,editions)];
   const legacyLines=[...head('Legacy V1 integrations',asOf),
     'Use these as historical or V1 resources, not V2 recommendations. Unknown V2 support is deliberately separate from documented incompatibility.','',
     'Looking for integrations with support recorded for both generations? [V1 and V2 support index](dual-v1-v2.md) links to '+dual.length+' Current V2 candidates that also state V1 support. The index is a navigation aid; review the scoped compatibility evidence in each canonical row.','',
+    ...(editions.size?['Looking for a historical edition of a current project? [Renamed projects and editions](edition-guides.md) keeps version-specific source links without adding duplicate listings.','']:[]),
     '## Confirmed V1-only','',...kindSections(confirmed,'legacy',fileByKey,3),
     '## V1 supported, V2 unverified','',...kindSections(unknownV2,'legacy',fileByKey,3)];
   const unspecified=[...head('Unverified integrations',asOf),
@@ -173,8 +253,10 @@ function renderPreview(registry,assessments,asOf,fileByKey=new Map()){
     dual.length+' of '+current.length+' Current V2 candidates also have recorded V1 support. Each link takes you to its **single canonical Current V2 detail row**. This is a navigation subset, not an additional catalog collection.','',
     'The two major-version assessments may describe different editions, versions or integration surfaces and may have different evidence levels. Check the complete row; this index does not imply drop-in compatibility, an independently tested runtime or a security recommendation.','',
     '[Legacy V1-only or V2 unverified](legacy-v1.md) · [All Current V2 candidates](current-v2.md)','','',
-    ...renderDualIndex(dual)];
-  return new Map(FILES.map((f,i)=>[f,[front,currentLines,legacyLines,unspecified,archiveLines,dualLines][i].join('\n').trimEnd()+'\n']));
+    ...renderDualIndex(dual,editions)];
+  const guideLines=[...head('Renamed projects and edition guides',asOf),
+    'Editor-reviewed navigation for existing catalog identities whose names or product editions changed. This is not a separate catalog, compatibility assessment, installation endorsement, or security certification. Source links are pinned to the existing assessment evidence.','',...editionSections(editions)];
+  return new Map(FILES.map((f,i)=>[f,[front,currentLines,legacyLines,unspecified,archiveLines,dualLines,guideLines][i].join('\n').trimEnd()+'\n']));
 }
 function realDir(p){
   const st=fs.lstatSync(p);
@@ -201,7 +283,15 @@ function readInputs(root){
     }
     assessments.push(...batch);
   }
-  return {registry,assessments,fileByKey};
+  const presentation=path.join(maintenance,'presentation'),editionFile=path.join(presentation,'editions.json');
+  let editionOverlays=[];
+  if(fs.existsSync(presentation)){
+    realDir(presentation);
+    const files=fs.readdirSync(presentation);
+    if(files.length!==1||files[0]!=='editions.json')throw new Error('Unexpected presentation file');
+    editionOverlays=readJson(editionFile,65536);
+  }
+  return {registry,assessments,fileByKey,editionOverlays};
 }
 function checkFiles(root,outputs,write){
   const docs=path.join(root,'docs'), out=path.join(docs,'preview');realDir(docs);
@@ -224,9 +314,9 @@ function checkFiles(root,outputs,write){
 }
 function run(argv,root=path.resolve(__dirname,'../..')){
   if(argv.length!==3||!['--check','--write'].includes(argv[0])||argv[1]!=='--as-of'||!timestamp(argv[2]))throw new Error('Use --check or --write --as-of UTC-ISO-timestamp');
-  const {registry,assessments,fileByKey}=readInputs(root);
+  const {registry,assessments,fileByKey,editionOverlays}=readInputs(root);
   if(assessments.length!==registry.length)throw new Error('Compact published preview requires full assessment coverage');
-  const outputs=renderPreview(registry,assessments,argv[2],fileByKey);
+  const outputs=renderPreview(registry,assessments,argv[2],fileByKey,editionOverlays);
   checkFiles(root,outputs,argv[0]==='--write');
   return {mode:argv[0]==='--write'?'preview-write':'preview-check',registry:registry.length,assessments:assessments.length,files:Object.fromEntries([...outputs].map(([f,s])=>[f,Buffer.byteLength(s)]))};
 }

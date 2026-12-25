@@ -1,0 +1,65 @@
+[
+  {
+    "schema_version": 1,
+    "type": "plugins",
+    "product_id": "oh-my-opencode",
+    "repo_url": "https://github.com/code-yeongyu/oh-my-opencode",
+    "display_label": "Oh My OpenCode (OmO Ultimate)",
+    "aliases": [
+      "OmO",
+      "Oh My Opencode",
+      "Oh My OpenAgent"
+    ],
+    "summary": "For OpenCode 2, use the Ultimate OpenCode plugin edition, not the standalone Native harness. The v5.1.184 adapter has V2 setup in source; the exact installed package version and minimum host are not verified. The historical v4.19.4 adapter is V1-only.",
+    "editions": [
+      {
+        "label": "Ultimate — OpenCode plugin",
+        "host_scope": "opencode-v1-v2",
+        "reviewed_source": "v5.1.184 source tag",
+        "summary": "Adapter exports V1 server and V2 setup. Use the upstream Ultimate section for the OpenCode-specific setup path. This is reviewed source, not a verified installation or assertion of an exact V2 host floor or matching npm artifact.",
+        "evidence": [
+          {
+            "label": "Ultimate edition guide",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/docs/guide/installation.md"
+          },
+          {
+            "label": "V2 adapter source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/packages/omo-opencode/src/index.ts"
+          },
+          {
+            "label": "Source release",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.184"
+          }
+        ]
+      },
+      {
+        "label": "Historical OpenCode plugin",
+        "host_scope": "opencode-v1-only",
+        "reviewed_source": "v4.19.4 source tag",
+        "summary": "V1 server-only adapter; do not assume it can be loaded by OpenCode 2. Exact V1 host floor and published package not independently verified.",
+        "evidence": [
+          {
+            "label": "Legacy adapter source",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/b072d279110bdda2c6ac2525d0d24dc54d16148a/packages/omo-opencode/src/index.ts"
+          },
+          {
+            "label": "Legacy package manifest",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/b072d279110bdda2c6ac2525d0d24dc54d16148a/package.json"
+          }
+        ]
+      },
+      {
+        "label": "OmO Native — standalone",
+        "host_scope": "standalone-not-plugin",
+        "reviewed_source": "v5.1.184 documentation",
+        "summary": "Separate standalone harness documented as omo-ai. It is not the OpenCode plugin and is not counted as an additional compatible catalog listing. Migration and provider/configuration boundaries require separate review.",
+        "evidence": [
+          {
+            "label": "Native migration guide",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/docs/guide/migrating-from-opencode.md"
+          }
+        ]
+      }
+    ]
+  }
+]
