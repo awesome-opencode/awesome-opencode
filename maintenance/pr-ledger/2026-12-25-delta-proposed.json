@@ -155,5 +155,48 @@
       }
     ],
     "reopen_condition": "Confirm exact supported OpenCode V2 host, intended metadata retention and permissions/termination boundaries; update listing to identify wider native actions, installation footprint and release provenance. Do not imply safe runtime, install or certify."
+  },
+  {
+    "schema_version": 1,
+    "number": 1228,
+    "title": "docs: add coppice to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1228",
+    "head_sha": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+    "reviewed_at": "2026-12-25T19:03:06Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Scoped description and enhanced authorization review proposed. Tagged source distinguishes V1 HTTP/SSE and V2 ACP/CLI, but precise author-tested versions and isolation limitations must remain visible. Plan approval and isolated worktrees do not establish full runtime permission enforcement or sandboxing. No malware finding or acceptance/closure recommendation.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1228",
+        "observed_at": "2026-12-25T19:03:06Z",
+        "revision": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+        "note": "Open exact-head sole added data/projects/coppice.yaml, UTF-8 blob 26bb4d17100a9301cff4b73d942d338a8b6f9bb0 independently recomputed. Separate actual trusted bounded worker whole-catalog data validation passed individually and with the four delta candidates; no live merge ref/tree-mode/required-check or project runtime verification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/fertile-org/coppice/commit/5d19d23224d64b88416aa686f11187ada253eadb",
+        "observed_at": "2026-12-25T19:03:06Z",
+        "revision": "5d19d23224d64b88416aa686f11187ada253eadb",
+        "note": "Public unarchived repository, observed 185 stars. Release history lists Nov 14; exact creation timestamp and push date metadata not independently captured here. No exact canonical URL collision in main README, original ledger or preceding delta."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/fertile-org/coppice/blob/1f2dc7e0c002fd6bd2842292b2eb89479b34c836/docs/providers/opencode.md",
+        "observed_at": "2026-12-25T19:03:06Z",
+        "revision": "1f2dc7e0c002fd6bd2842292b2eb89479b34c836",
+        "note": "v0.1.20 tagged guide: V1 HTTP/SSE; V2 ACP/separate CLI paths. Author reports scoped 1.19.0 and 2.0.20 checks, records limitations to read-only tool/network enforcement. No independent runtime."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/fertile-org/coppice/blob/1f2dc7e0c002fd6bd2842292b2eb89479b34c836/docs/milestones/M13-security-and-sandbox.md",
+        "observed_at": "2026-12-25T19:03:06Z",
+        "revision": "1f2dc7e0c002fd6bd2842292b2eb89479b34c836",
+        "note": "Security milestone documents then-current permissive/default isolation and future enforcement design; not proof proposed controls are implemented or enabled."
+      }
+    ],
+    "reopen_condition": "Clarify supported host versions and transport, distinguish plan gate/worktrees from actual authorization and sandbox limits, scoped provider/data access, release provenance and permission handling; re-review exact head with trusted data validation and enhanced review before any listing decision."
   }
 ]
