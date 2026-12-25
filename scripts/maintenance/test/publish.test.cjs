@@ -151,12 +151,21 @@ test('actual reviewed installed lock metadata matches source lock',()=>{
 });
 test('inert publisher example pins actions and never executes artifact or repository scripts in publisher',()=>{
   const wf=yaml.load(fs.readFileSync(path.join(repo,'maintenance/examples/publish-catalog.workflow.yml'),'utf8'));
-  assert.equal(wf.permissions.contents,'read');assert.equal(wf.jobs['verify-publisher'].permissions.contents,'write');
+  assert.equal(wf.permissions.contents,'read');assert.equal(wf.jobs['verify-publisher'].permissions.contents,'read');
   const build=wf.jobs.build.steps,publisher=wf.jobs['verify-publisher'].steps;
   assert.ok([...build,...publisher].filter(s=>s.uses).every(s=>/@[a-f0-9]{40}$/.test(s.uses)));
   assert.equal(build[0].with['persist-credentials'],false);assert.equal(build[1].with['package-manager-cache'],false);
   assert.equal(build[1].with['node-version'],'24.24.0');assert.equal(publisher[0].with['persist-credentials'],false);
-  const script=publisher[2].run.split('\n').filter(l=>!l.trim().startsWith('#')).join('\n');
+  const upload=build.find(s=>s.id==='upload'),download=publisher.find(s=>s.uses?.startsWith('actions/download-artifact@'));
+  assert.ok(upload?.uses?.startsWith('actions/upload-artifact@'));
+  assert.equal(wf.jobs.build.outputs.artifact_id,'${{ steps.upload.outputs.artifact-id }}');
+  assert.equal(wf.jobs.build.outputs.artifact_digest,'${{ steps.upload.outputs.artifact-digest }}');
+  assert.equal(download.with['artifact-ids'],'${{ needs.build.outputs.artifact_id }}');
+  assert.ok(!Object.hasOwn(download.with,'name')&&!Object.hasOwn(download.with,'github-token')&&!Object.hasOwn(download.with,'run-id'));
+  const check=publisher.find(s=>s.name==='Check trusted upload receipt before same-run download');
+  assert.ok(publisher.indexOf(check)<publisher.indexOf(download));
+  assert.match(check.run,/EXPECTED_ARTIFACT_ID/);assert.match(check.run,/EXPECTED_ARTIFACT_DIGEST/);
+  const script=publisher.at(-1).run.split('\n').filter(l=>!l.trim().startsWith('#')).join('\n');
   assert.ok(!/\bnpm\b|\bnode\b|git push|scripts\//.test(script));assert.match(script,/git ls-remote/);assert.match(script,/EXPECTED_MANIFEST_SHA256/);
 });
 test('reviewed inline publisher filesystem/hash/manifest checks run offline on complete and corrupted bundles',t=>{
@@ -166,13 +175,17 @@ test('reviewed inline publisher filesystem/hash/manifest checks run offline on c
   const identity={...meta,package_sha256:hash(fs.readFileSync(pkg)),lock_sha256:hash(fs.readFileSync(lock))};
   const dir=path.join(b.root,'catalog-bundle'),r=writeBundle(dir,identity,output);
   const wf=yaml.load(fs.readFileSync(path.join(repo,'maintenance/examples/publish-catalog.workflow.yml'),'utf8'));
-  const script=wf.jobs['verify-publisher'].steps[2].run;
+  const script=wf.jobs['verify-publisher'].steps.at(-1).run;
   const start=script.indexOf('artifact="$RUNNER_TEMP/catalog-bundle"');
   assert.ok(start>0);
-  const run=()=>spawnSync('bash',['-euo','pipefail','-c',script.slice(start)],{
+  const run=(manifestSha=r.manifest_sha256)=>spawnSync('bash',['-euo','pipefail','-c',script.slice(start)],{
     cwd:b.root,encoding:'utf8',shell:false,env:{PATH:process.env.PATH,RUNNER_TEMP:b.root,
-      EXPECTED_SOURCE:identity.source_sha,EXPECTED_MANIFEST_SHA256:r.manifest_sha256,GITHUB_RUN_ID:identity.run_id,GITHUB_RUN_ATTEMPT:identity.run_attempt}});
+      EXPECTED_SOURCE:identity.source_sha,EXPECTED_MANIFEST_SHA256:manifestSha,GITHUB_RUN_ID:identity.run_id,GITHUB_RUN_ATTEMPT:identity.run_attempt}});
   const good=run();assert.equal(good.status,0,good.stderr);assert.match(good.stdout,/no publication performed/);
+  const manifest=path.join(dir,'manifest.json'), original=fs.readFileSync(manifest,'utf8');
+  const duplicate=original.replace('"schema_version": 1,','"schema_version": 1,\n  "schema_version": 1,');
+  fs.writeFileSync(manifest,duplicate);assert.notEqual(run(hash(Buffer.from(duplicate))).status,0);
+  fs.writeFileSync(manifest,original);
   fs.writeFileSync(path.join(dir,'README.md'),'corrupted');assert.notEqual(run().status,0);
 });
 test('noncanonical duplicate-key manifest rejected even with independently supplied matching digest',t=>{

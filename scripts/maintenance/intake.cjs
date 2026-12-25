@@ -8,12 +8,13 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { TextDecoder } = require('node:util');
+const { validateRecord } = require('./intake-record.cjs');
 
 const LIMITS = Object.freeze({
   files: 300, fileBytes: 32768, totalBytes: 2 * 1024 * 1024,
   manifestBytes: 65536, pathBytes: 200, parseTimeoutMs: 10000,
   heapMiB: 64, resultBytes: 65536, depth: 8, arrayItems: 32, stringChars: 16384,
-  workerInputBytes: 13 * 1024 * 1024
+  workerInputBytes: 13 * 1024 * 1024, workerRecordResultBytes: 13 * 1024 * 1024
 });
 const CATEGORIES = new Set(['plugins', 'themes', 'agents', 'projects', 'resources']);
 const entries = /^data\/([a-z]+)\/[a-z0-9]+(?:[.-][a-z0-9]+)*\.yaml$/;
@@ -125,25 +126,61 @@ function collect(root, values, examples = false) {
   }
   return { files, bytes };
 }
-function runWorker(files, timeoutMs = LIMITS.parseTimeoutMs) {
-  // timeoutMs is a trusted test hook, not an option accepted from a manifest
-  // or from the entrypoint. Worker gets neither caller NODE_OPTIONS nor keys.
+// Worker results are also an IPC boundary. Never reopen raw YAML in the parent.
+function exactKeys(obj, expected) {
+  return obj && typeof obj === 'object' && !Array.isArray(obj) &&
+    Object.getPrototypeOf(obj) === Object.prototype &&
+    Object.keys(obj).length === expected.length && expected.every(k => Object.hasOwn(obj,k));
+}
+function validateWorkerResult(bytes, files, records = false) {
+  const cap = records ? LIMITS.workerRecordResultBytes : LIMITS.resultBytes;
+  if (!Buffer.isBuffer(bytes) || bytes.length > cap) error('Parser worker result exceeds bound');
+  let output;
+  try { output = JSON.parse(utf8(bytes)); } catch { error('Parser worker returned no valid result'); }
+  const canonical = () => {
+    // Only serialize after the shape is known to be flat and bounded.
+    if (!Buffer.from(JSON.stringify(output)+'\n').equals(bytes)) error('Parser worker returned noncanonical result');
+  };
+  const expected = records ? ['ok','validated','records'] : ['ok','validated'];
+  if (!exactKeys(output,expected) || output.ok !== true || output.validated !== files.length)
+    error('Parser worker returned malformed or incomplete result');
+  if (!records) { canonical(); return output.validated; }
+  if (!Array.isArray(output.records) || output.records.length !== files.length)
+    error('Parser worker returned malformed record list');
+  let parsed;
+  try {
+    parsed = output.records.map((row, i) => {
+      if (!exactKeys(row,['path','record']) || row.path !== files[i].path ||
+          !isEntryPath(row.path,true)) throw new Error('Record identity');
+      validateRecord(row.record,LIMITS);
+      return row;
+    });
+  } catch { error('Parser worker returned invalid record'); }
+  canonical();
+  return parsed;
+}
+function runWorker(files, timeoutMs = LIMITS.parseTimeoutMs, { records = false } = {}) {
+  // timeoutMs and records are trusted internal controls, not candidate options.
   const input = JSON.stringify(files);
   if (Buffer.byteLength(input) > LIMITS.workerInputBytes) error('Worker input exceeds bound');
+  const maxBuffer = records ? LIMITS.workerRecordResultBytes : LIMITS.resultBytes;
   const result = spawnSync(process.execPath,
-    ['--max-old-space-size=' + LIMITS.heapMiB, path.join(__dirname, 'intake-worker.cjs')], {
+    ['--max-old-space-size=' + LIMITS.heapMiB, path.join(__dirname, 'intake-worker.cjs'),
+      ...(records ? ['--records'] : [])], {
       cwd: __dirname, env: { LANG: 'C', PATH: path.dirname(process.execPath) },
-      input, encoding: 'utf8', timeout: timeoutMs, maxBuffer: LIMITS.resultBytes, killSignal: 'SIGKILL'
+      input, timeout: timeoutMs, maxBuffer, killSignal: 'SIGKILL'
     });
   if (result.error || result.signal) error('Parser worker failed, timed out or exceeded output budget');
-  let output;
-  try { output = JSON.parse(result.stdout); } catch { error('Parser worker returned no valid result'); }
-  if (result.status !== 0 || output.ok !== true || output.validated !== files.length) {
-    // Never echo parser messages, YAML snippets or untrusted log text.
-    const failed = Number.isSafeInteger(output.failed) && output.failed >= 0 && output.failed < files.length ? output.failed : null;
+  if (result.status !== 0) {
+    let output;
+    try {
+      if (!Buffer.isBuffer(result.stdout) || result.stdout.length > maxBuffer) throw new Error();
+      output = JSON.parse(utf8(result.stdout));
+    } catch { error('Parser worker returned no valid result'); }
+    const failed = Number.isSafeInteger(output?.failed) && output.failed >= 0 && output.failed < files.length ? output.failed : null;
     error('Parser rejected candidate data or failed validation' + (failed === null ? '' : ' at entry ' + (failed + 1)));
   }
-  return output.validated;
+  return validateWorkerResult(result.stdout, files, records);
 }
 function options(argv) {
   const opt = {};
@@ -174,4 +211,4 @@ if (require.main === module) {
     process.exitCode = 1;
   }
 }
-module.exports = { LIMITS, isEntryPath, validatePaths, collect, runWorker, run, utf8, boundedFile, allPaths };
+module.exports = { LIMITS, isEntryPath, validatePaths, collect, runWorker, validateWorkerResult, run, utf8, boundedFile, allPaths };

@@ -16,6 +16,8 @@ jobs:
     outputs:
       source: ${{ steps.bundle.outputs.source }}
       manifest_sha256: ${{ steps.bundle.outputs.manifest_sha256 }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      artifact_digest: ${{ steps.upload.outputs.artifact-digest }}
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
@@ -37,6 +39,7 @@ jobs:
           printf 'source=%s\n' "$(jq -er .source_sha "$RUNNER_TEMP/catalog-receipt.json")" >> "$GITHUB_OUTPUT"
           printf 'manifest_sha256=%s\n' "$(jq -er .manifest_sha256 "$RUNNER_TEMP/catalog-receipt.json")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+        id: upload
         with:
           name: catalog-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
           path: ${{ runner.temp }}/catalog-bundle
@@ -47,18 +50,27 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    # Future publisher job only. No token persisted or used for a push here.
+    # Verification only; a future separately authorized writer is not this job.
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
           fetch-depth: 1
+      - name: Check trusted upload receipt before same-run download
+        env:
+          EXPECTED_ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          EXPECTED_ARTIFACT_DIGEST: ${{ needs.build.outputs.artifact_digest }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_ARTIFACT_ID" =~ ^[1-9][0-9]{0,19}$ ]]
+          [[ "$EXPECTED_ARTIFACT_DIGEST" =~ ^[a-f0-9]{64}$ ]]
+          # Digest format is a receipt check, not independent archive verification.
       - uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53 # v6.0.0
         with:
-          name: catalog-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
           path: ${{ runner.temp }}/catalog-bundle
       - name: Verify only same-run fixed artifacts; no npm or repository/artifact scripts
         env:
@@ -93,6 +105,9 @@ jobs:
               all(.files[]; (keys|sort)==(["path","bytes","sha256"]|sort) and (.bytes|type)=="number" and
                 .bytes>=1 and .bytes<=4194304 and (.bytes|floor)==.bytes and (.sha256|type)=="string" and (.sha256|test("^[a-f0-9]{64}$")))
             ' "$artifact/manifest.json" >/dev/null
+          # Require the producer's canonical manifest representation, including key order.
+          jq '{schema_version,source_sha,run_id,run_attempt,package_sha256,lock_sha256,files:[.files[]|{path,bytes,sha256}]}' "$artifact/manifest.json" > "$RUNNER_TEMP/catalog-canonical-manifest"
+          cmp -s "$artifact/manifest.json" "$RUNNER_TEMP/catalog-canonical-manifest"
           for i in 0 1; do
             if [[ "$i" -eq 0 ]]; then f="$artifact/README.md"; else f="$artifact/dist/registry.json"; fi
             [[ "$(stat -c %s "$f")" == "$(jq -er ".files[$i].bytes" "$artifact/manifest.json")" ]]

@@ -1,7 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
 const {LIMITS,allPaths,collect,runWorker,boundedFile,utf8}=require('../maintenance/intake.cjs');
-const {parseEntry}=require('../maintenance/intake-worker.cjs');
 const {generateEntryHtml}=require('./template');
 const {safeLink}=require('./presentation');
 const CATEGORIES=['plugins','themes','agents','projects','resources'];
@@ -25,11 +24,11 @@ function repoIdentity(s){
 }
 function catalogFromFiles(files,{remaining=()=>LIMITS.parseTimeoutMs}={}){
   const groups=Object.fromEntries(CATEGORIES.map(type=>[type,[]])),ids=new Set(),repos=new Set();
-  runWorker(files,Math.min(LIMITS.parseTimeoutMs,remaining()));
-  for(const f of files){
+  const parsed=runWorker(files,Math.min(LIMITS.parseTimeoutMs,remaining()),{records:true});
+  for(const {path:entryPath,record} of parsed){
     remaining();
-    const [,type,name]=f.path.split('/'),record=parseEntry(f.text);
-    if(!safeLink(record.repo)||(record.homepage!==undefined&&!safeLink(record.homepage)))fail('Invalid catalog link: '+f.path);
+    const [,type,name]=entryPath.split('/');
+    if(!safeLink(record.repo)||(record.homepage!==undefined&&!safeLink(record.homepage)))fail('Invalid catalog link: '+entryPath);
     if(type==='examples')continue;
     const id=name.slice(0,-5),identity=repoIdentity(record.repo);
     if(ids.has(id))fail('Duplicate published product ID: '+id);

@@ -1,6 +1,6 @@
 'use strict';
 const test=require('node:test'), assert=require('node:assert/strict'), fs=require('node:fs'), os=require('node:os'), path=require('node:path'), {spawnSync}=require('node:child_process'), yaml=require('js-yaml');
-const {LIMITS,isEntryPath,validatePaths,collect,runWorker,utf8}=require('../intake.cjs'), {parseEntry}=require('../intake-worker.cjs');
+const {LIMITS,isEntryPath,validatePaths,collect,runWorker,validateWorkerResult,utf8}=require('../intake.cjs'), {parseEntry}=require('../intake-worker.cjs');
 const repo=path.resolve(__dirname,'../../..'),cli=path.join(__dirname,'../intake.cjs');
 const valid='name: Example\nrepo: https://github.com/example/project\ntagline: Simple example\ndescription: |\n  Plain multiline content.\n  Preserve punctuation: & and * are text.\nscope: [global]\ntags: [example]\n';
 function sandbox(t){
@@ -58,3 +58,33 @@ test('real entrypoint rejects malformed YAML without replaying input snippets',t
 test('worker timeout fails closed',()=>assert.throws(()=>runWorker([{path:'data/plugins/example.yaml',text:valid}],1),/worker failed, timed out/));
 test('baseline-only mode rejects unexpected category',t=>{const b=sandbox(t);b.put('data/plugins/example.yaml',valid);b.put('data/other/example.yaml',valid);rejected(execute(['--root',b.root,'--all']));});
 test('entrypoint refuses combined modes and unknown flags',t=>{const b=sandbox(t);b.put('data/plugins/example.yaml',valid);rejected(execute(['--root',b.root,'--all','--manifest',b.manifest(['data/plugins/example.yaml'])]));rejected(execute(['--root',b.root,'--all','--timeout-ms','100000']));});
+
+test('count and structured worker results preserve exact input order and decoded values',()=>{
+  const files=[{path:'data/plugins/example.yaml',text:valid},{path:'data/projects/second.yaml',text:valid}];
+  assert.equal(runWorker(files),2);
+  assert.deepEqual(runWorker(files,LIMITS.parseTimeoutMs,{records:true}),
+    files.map(f=>({path:f.path,record:parseEntry(f.text)})));
+});
+test('structured worker receiver rejects incomplete, reordered, unknown and malformed data',()=>{
+  const files=[{path:'data/plugins/example.yaml',text:valid},{path:'data/projects/second.yaml',text:valid}];
+  const good={ok:true,validated:2,records:files.map(f=>({path:f.path,record:parseEntry(f.text)}))};
+  const encode=x=>Buffer.from(JSON.stringify(x)+'\n');
+  assert.deepEqual(validateWorkerResult(encode(good),files,true),good.records);
+  const rejected=[
+    {...good,validated:1}, {...good,records:good.records.slice(0,1)}, {...good,records:[...good.records].reverse()},
+    {...good,unexpected:'private'}, {...good,records:[{...good.records[0],extra:'private'},good.records[1]]},
+    {...good,records:[{...good.records[0],record:{...good.records[0].record,secret:'private'}},good.records[1]]},
+    {...good,records:[{...good.records[0],record:{...good.records[0].record,tags:[['bad']]}},good.records[1]]},
+    {...good,records:[{...good.records[0],record:{...good.records[0].record,name:[]}},good.records[1]]},
+  ];
+  for(const value of rejected)assert.throws(()=>validateWorkerResult(encode(value),files,true));
+  assert.throws(()=>validateWorkerResult(Buffer.from(JSON.stringify(good).replace('"ok":true','"ok":true,"ok":true')+'\n'),files,true),/noncanonical/);
+  assert.throws(()=>validateWorkerResult(Buffer.alloc(LIMITS.workerRecordResultBytes+1),files,true),/exceeds bound/);
+  assert.throws(()=>validateWorkerResult(Buffer.from([0xff]),files,true),/no valid result/);
+  assert.throws(()=>validateWorkerResult(encode(good),files),/malformed/);
+});
+test('catalog production does not load YAML parser module in the parent process',()=>{
+  const catalog=fs.readFileSync(path.join(__dirname,'../../utils/catalog.js'),'utf8');
+  assert.doesNotMatch(catalog,/intake-worker|parseEntry\(/);
+  assert.match(catalog,/runWorker\(files,Math.min\(LIMITS.parseTimeoutMs,remaining\(\)\),\{records:true\}\)/);
+});
