@@ -1,0 +1,11 @@
+name: BoxZ Office
+repo: https://github.com/Atomheart-Father/BOXZ-Office
+homepage: https://boxzstudio.xyz/projects/boxz-office/
+tagline: "One back office for OpenCode, Claude Code and Codex: roles, messages, work records, Skills and MCP"
+description: Free Mac app and local service that gives OpenCode sessions a lasting role and lets them write to sessions in Claude Code, Codex and other coding agents, take jobs and hand them back for review. A global OpenCode plugin adds the tools and starts an idle session when a letter arrives. One switch turns a Skill or MCP server on in every tool. OpenCode V2 only. macOS 14+, preview, MIT.
+tags:
+  - orchestration
+  - multi-agent
+  - macos
+  - mcp
+  - skills
