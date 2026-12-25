@@ -1,0 +1,2791 @@
+{
+  "schema_version": 1,
+  "kind": "catalog_redirect_freshness_review",
+  "review_state": "proposed",
+  "observed_at": "2026-12-25T19:05:21Z",
+  "source_catalog_audit": "docs/catalog-audit-2026-12-24.tsv",
+  "source_commit": "847c5a950adba2499a63f9cb193903453dc595c2",
+  "snapshot": {
+    "registry": 200,
+    "redirect_flags": 18,
+    "older_head_flags": 15,
+    "overlap": 2,
+    "unique_records": 31,
+    "actual_older_90d": 15,
+    "counts": {
+      "url_editorial": 10,
+      "retain": 13,
+      "scope_hold": 4,
+      "transfer_hold": 4
+    }
+  },
+  "verification": {
+    "node": "v24.24.0",
+    "registry_git_blob": "38fa18928d346af5f86bedc0c48477795f58f727",
+    "deterministic_compact_record_sha256": "ca163b24e38d83ae7419c19c530f940ffca6144736d0c9c665afd957c3105522"
+  },
+  "records": [
+    {
+      "stable_id": "agents/nerv",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/juanmanueldaza/nerv",
+      "canonical_url_observed": "https://github.com/juanmanueldaza/n3rv",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/juanmanueldaza/nerv",
+        "canonical_api_url": "https://api.github.com/repos/juanmanueldaza/n3rv",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1227768646,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "64db2af31003f520cb2d95be090ced08de23185b",
+        "default_head_url": "https://github.com/juanmanueldaza/n3rv/commit/64db2af31003f520cb2d95be090ced08de23185b",
+        "default_head_date": "2026-10-13T02:58:06Z",
+        "age_days": 73,
+        "older_90d": false,
+        "pushed_at": "2026-10-13T03:08:38Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v0.1.2",
+        "published_at": "2026-10-13T01:57:28Z",
+        "source_sha": "4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+        "release_source_url": "https://github.com/juanmanueldaza/n3rv/tree/4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-agent-resource-theme-batch-5.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x historical v0.1.0 scaffold",
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x in v0.1.2 hook templates; full workflow range unknown",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/n3rv/init/templates/opencode/plugins/n3rv-lifecycle.js.j2",
+          "previous": {
+            "revision": "4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa/src/n3rv/init/templates/opencode/plugins/n3rv-lifecycle.js.j2",
+            "blob_sha": "cc8a69146ea454a41732b2b0fd2590a77df3068f"
+          },
+          "default_head": {
+            "revision": "64db2af31003f520cb2d95be090ced08de23185b",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/64db2af31003f520cb2d95be090ced08de23185b/src/n3rv/init/templates/opencode/plugins/n3rv-lifecycle.js.j2",
+            "blob_sha": "cc8a69146ea454a41732b2b0fd2590a77df3068f",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa/src/n3rv/init/templates/opencode/plugins/n3rv-lifecycle.js.j2",
+            "blob_sha": "cc8a69146ea454a41732b2b0fd2590a77df3068f",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "src/n3rv/init/templates/opencode/plugins/n3rv-shell-env.js.j2",
+          "previous": {
+            "revision": "4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa/src/n3rv/init/templates/opencode/plugins/n3rv-shell-env.js.j2",
+            "blob_sha": "48d9a9239208cdee1ceca5a8a49b85eba28d646b"
+          },
+          "default_head": {
+            "revision": "64db2af31003f520cb2d95be090ced08de23185b",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/64db2af31003f520cb2d95be090ced08de23185b/src/n3rv/init/templates/opencode/plugins/n3rv-shell-env.js.j2",
+            "blob_sha": "48d9a9239208cdee1ceca5a8a49b85eba28d646b",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa",
+            "url": "https://github.com/juanmanueldaza/n3rv/blob/4f10764d079c2fb40fac81b9fd3ab2dc87e24dfa/src/n3rv/init/templates/opencode/plugins/n3rv-shell-env.js.j2",
+            "blob_sha": "48d9a9239208cdee1ceca5a8a49b85eba28d646b",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/juanmanueldaza/n3rv",
+        "retained_listing_url": "https://github.com/juanmanueldaza/nerv",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "NERV → N3RV; v0.1.2 lifecycle and shell templates at both source refs are byte-identical to prior pin, explicit V2 setup. Preserve historical v0.1.0 V1 scaffold, no full workflow/runtime claim. Review stale background setting, memory/exec and provider boundaries."
+      }
+    },
+    {
+      "stable_id": "agents/opencode-agents",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/darrenhinde/opencode-agents",
+      "canonical_url_observed": "https://github.com/darrenhinde/OpenAgentsControl",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/darrenhinde/opencode-agents",
+        "canonical_api_url": "https://api.github.com/repos/darrenhinde/OpenAgentsControl",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1038251341,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+        "default_head_url": "https://github.com/darrenhinde/OpenAgentsControl/commit/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+        "default_head_date": "2026-10-19T20:51:59Z",
+        "age_days": 66,
+        "older_90d": false,
+        "pushed_at": "2026-11-24T23:27:35Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v0.7.1",
+        "published_at": "2026-01-30T17:26:25Z",
+        "source_sha": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+        "release_source_url": "https://github.com/darrenhinde/OpenAgentsControl/tree/e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-pilot.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x; exact minimum unknown",
+        "v2_state": "unknown",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/README.md",
+            "blob_sha": "21ab623563ac2cbffa10405adfb7a37fb913a7c0"
+          },
+          "default_head": {
+            "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/README.md",
+            "blob_sha": "21ab623563ac2cbffa10405adfb7a37fb913a7c0",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/e8497372eb16ea0e93c251aabac3b96cd82c7c16/README.md",
+            "blob_sha": "8837eff4b90a316f66e8bd3ad1dc5aab58c603e3",
+            "matches_previous": false
+          }
+        },
+        {
+          "path": "package.json",
+          "previous": {
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/e8497372eb16ea0e93c251aabac3b96cd82c7c16/package.json",
+            "blob_sha": "1ebe005c98c9c0ff5e60cc0fac86564bd27f8fe8"
+          },
+          "default_head": {
+            "revision": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590/package.json",
+            "blob_sha": "7e744fc7abacd8770651fe3702a1026c54d2cf48",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "e8497372eb16ea0e93c251aabac3b96cd82c7c16",
+            "url": "https://github.com/darrenhinde/OpenAgentsControl/blob/e8497372eb16ea0e93c251aabac3b96cd82c7c16/package.json",
+            "blob_sha": "1ebe005c98c9c0ff5e60cc0fac86564bd27f8fe8",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/darrenhinde/OpenAgentsControl",
+        "retained_listing_url": "https://github.com/darrenhinde/opencode-agents",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "OpenAgentsControl rename is the same repository; current README explicitly calls itself V1 and announces coming migration. Latest v0.7.1 January release is separate from October default. Retain V1 and V2 unknown; future migration is not proof."
+      }
+    },
+    {
+      "stable_id": "plugins/caspian-opencode-plugin",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/TryCaspian/caspian-sdk/tree/main/packages/opencode",
+      "canonical_url_observed": "https://github.com/TryCaspian/caspian-sdk/tree/main/packages/opencode",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/TryCaspian/caspian-sdk",
+        "canonical_api_url": "https://api.github.com/repos/TryCaspian/caspian-sdk",
+        "listed_status": "resolved",
+        "repository_id": 1306503677,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+        "default_head_url": "https://github.com/TryCaspian/caspian-sdk/commit/718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+        "default_head_date": "2026-08-25T05:28:30Z",
+        "age_days": 122,
+        "older_90d": true,
+        "pushed_at": "2026-08-25T05:28:36Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v0.1.2",
+        "published_at": "2026-07-21T06:56:34Z",
+        "source_sha": "436aa42d22be5941e6b1be6a5e83b9b1c151e4cf",
+        "release_source_url": "https://github.com/TryCaspian/caspian-sdk/tree/436aa42d22be5941e6b1be6a5e83b9b1c151e4cf",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-4.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/opencode/src/index.ts",
+          "previous": {
+            "revision": "718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/718a96d6d04cb76c7ccce942d2532fd4adbfd545/packages/opencode/src/index.ts",
+            "blob_sha": "d6060a77e13d3568b5eb63951ae87ae6b0d36875"
+          },
+          "default_head": {
+            "revision": "718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/718a96d6d04cb76c7ccce942d2532fd4adbfd545/packages/opencode/src/index.ts",
+            "blob_sha": "d6060a77e13d3568b5eb63951ae87ae6b0d36875",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "436aa42d22be5941e6b1be6a5e83b9b1c151e4cf",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/436aa42d22be5941e6b1be6a5e83b9b1c151e4cf/packages/opencode/src/index.ts",
+            "blob_sha": null,
+            "matches_previous": false
+          }
+        },
+        {
+          "path": "packages/opencode/README.md",
+          "previous": {
+            "revision": "718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/718a96d6d04cb76c7ccce942d2532fd4adbfd545/packages/opencode/README.md",
+            "blob_sha": "483ec687bf6fa90330c97e56ac059f321c7eecc7"
+          },
+          "default_head": {
+            "revision": "718a96d6d04cb76c7ccce942d2532fd4adbfd545",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/718a96d6d04cb76c7ccce942d2532fd4adbfd545/packages/opencode/README.md",
+            "blob_sha": "483ec687bf6fa90330c97e56ac059f321c7eecc7",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "436aa42d22be5941e6b1be6a5e83b9b1c151e4cf",
+            "url": "https://github.com/TryCaspian/caspian-sdk/blob/436aa42d22be5941e6b1be6a5e83b9b1c151e4cf/packages/opencode/README.md",
+            "blob_sha": null,
+            "matches_previous": false
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/TryCaspian/caspian-sdk/tree/main/packages/opencode",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Monorepo subpath packages/opencode is material. August default source/README match prior V1-only nested 0.1.7 evidence; July parent v0.1.2 tag lacks both selected subpath files. Keep exact nested source pin and do not substitute parent release or standalone MCP; external message/credential review."
+      }
+    },
+    {
+      "stable_id": "plugins/cc-safety-net",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/kenryu42/claude-code-safety-net",
+      "canonical_url_observed": "https://github.com/kenryu42/cc-safety-net",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/kenryu42/claude-code-safety-net",
+        "canonical_api_url": "https://api.github.com/repos/kenryu42/cc-safety-net",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1122873619,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "8faf07666761e44aaa2bad63ed92b26596a6bbb1",
+        "default_head_url": "https://github.com/kenryu42/cc-safety-net/commit/8faf07666761e44aaa2bad63ed92b26596a6bbb1",
+        "default_head_date": "2026-12-25T17:36:05Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:07:58Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v2.11.1",
+        "published_at": "2026-12-24T11:10:37Z",
+        "source_sha": "67413393a2208786d728497f3093783d13ddf54c",
+        "release_source_url": "https://github.com/kenryu42/cc-safety-net/tree/67413393a2208786d728497f3093783d13ddf54c",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-4.json",
+        "v1_state": "supported",
+        "v1_range": ">=1.18.29 peer SDK; exact host floor unverified",
+        "v2_state": "supported",
+        "v2_range": "V2 effect SDK ^2.0.6; exact host floor unverified",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/hosts/opencode/v2.ts",
+          "previous": {
+            "revision": "67413393a2208786d728497f3093783d13ddf54c",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/67413393a2208786d728497f3093783d13ddf54c/src/hosts/opencode/v2.ts",
+            "blob_sha": "3b9b130fe6298ee383e8683b943f7d19f24edeac"
+          },
+          "default_head": {
+            "revision": "8faf07666761e44aaa2bad63ed92b26596a6bbb1",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/8faf07666761e44aaa2bad63ed92b26596a6bbb1/src/hosts/opencode/v2.ts",
+            "blob_sha": "3b9b130fe6298ee383e8683b943f7d19f24edeac",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "67413393a2208786d728497f3093783d13ddf54c",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/67413393a2208786d728497f3093783d13ddf54c/src/hosts/opencode/v2.ts",
+            "blob_sha": "3b9b130fe6298ee383e8683b943f7d19f24edeac",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "67413393a2208786d728497f3093783d13ddf54c",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/67413393a2208786d728497f3093783d13ddf54c/README.md",
+            "blob_sha": "c70a10bce8ef36f45373586f958c4d010a4ee30e"
+          },
+          "default_head": {
+            "revision": "8faf07666761e44aaa2bad63ed92b26596a6bbb1",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/8faf07666761e44aaa2bad63ed92b26596a6bbb1/README.md",
+            "blob_sha": "1c7c8a93b1027268e548335874fc0cc9ec98db59",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "67413393a2208786d728497f3093783d13ddf54c",
+            "url": "https://github.com/kenryu42/cc-safety-net/blob/67413393a2208786d728497f3093783d13ddf54c/README.md",
+            "blob_sha": "c70a10bce8ef36f45373586f958c4d010a4ee30e",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/kenryu42/cc-safety-net",
+        "retained_listing_url": "https://github.com/kenryu42/claude-code-safety-net",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Canonical renamed repo, tagged v2.11.1 V2 Effect adapter unchanged at current default; latest README differs, not a new release. Prior V1 server retained in that release's assessed source. Command gating is not safety certification; enhanced enforcement/failure review."
+      }
+    },
+    {
+      "stable_id": "plugins/command-inject",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/shihyuho/opencode-command-inject",
+      "canonical_url_observed": "https://github.com/shihyuho/opencode-command-inject",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/shihyuho/opencode-command-inject",
+        "canonical_api_url": "https://api.github.com/repos/shihyuho/opencode-command-inject",
+        "listed_status": "resolved",
+        "repository_id": 1170315021,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "14787ebc26c950c3410330837be2314971218ea4",
+        "default_head_url": "https://github.com/shihyuho/opencode-command-inject/commit/14787ebc26c950c3410330837be2314971218ea4",
+        "default_head_date": "2026-08-19T01:07:51Z",
+        "age_days": 128,
+        "older_90d": true,
+        "pushed_at": "2026-08-19T01:08:01Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v1.3.1",
+        "published_at": "2026-08-19T01:08:01Z",
+        "source_sha": "14787ebc26c950c3410330837be2314971218ea4",
+        "release_source_url": "https://github.com/shihyuho/opencode-command-inject/tree/14787ebc26c950c3410330837be2314971218ea4",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-4.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/plugin.ts",
+          "previous": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/src/plugin.ts",
+            "blob_sha": "bc301bacb55865e5d55e9a6907ed24573d46d970"
+          },
+          "default_head": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/src/plugin.ts",
+            "blob_sha": "bc301bacb55865e5d55e9a6907ed24573d46d970",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/src/plugin.ts",
+            "blob_sha": "bc301bacb55865e5d55e9a6907ed24573d46d970",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/README.md",
+            "blob_sha": "a7d3a6c799ae9adb951d90b56f6d963f7998c3d2"
+          },
+          "default_head": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/README.md",
+            "blob_sha": "a7d3a6c799ae9adb951d90b56f6d963f7998c3d2",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "14787ebc26c950c3410330837be2314971218ea4",
+            "url": "https://github.com/shihyuho/opencode-command-inject/blob/14787ebc26c950c3410330837be2314971218ea4/README.md",
+            "blob_sha": "a7d3a6c799ae9adb951d90b56f6d963f7998c3d2",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/shihyuho/opencode-command-inject",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v1.3.1 source and README identical to original pin; V1 Plugin function, no reviewed V2 setup. Project command discovery changes agent context; retain V1 scoped record and review maintenance/authority."
+      }
+    },
+    {
+      "stable_id": "plugins/ditto",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/ohad6k/ditto",
+      "canonical_url_observed": "https://github.com/ohad6k/emulo",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/ohad6k/ditto",
+        "canonical_api_url": "https://api.github.com/repos/ohad6k/emulo",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1293528352,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe",
+        "default_head_url": "https://github.com/ohad6k/emulo/commit/5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe",
+        "default_head_date": "2026-10-02T12:13:11Z",
+        "age_days": 84,
+        "older_90d": false,
+        "pushed_at": "2026-10-12T14:39:47Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v0.6.7",
+        "published_at": "2026-09-25T16:01:32Z",
+        "source_sha": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+        "release_source_url": "https://github.com/ohad6k/emulo/tree/496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-pilot.json",
+        "v1_state": "unknown",
+        "v1_range": null,
+        "v2_state": "unknown",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+            "url": "https://github.com/ohad6k/emulo/blob/496d5a23e3b777df62cbd2ab7c38f47986d0f6f0/README.md",
+            "blob_sha": "5277e3c79d10c39035bfb1170c304474a1c8aeae"
+          },
+          "default_head": {
+            "revision": "5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe",
+            "url": "https://github.com/ohad6k/emulo/blob/5b6745f0ecbb11027d5dfdc3c97778b0fbd273fe/README.md",
+            "blob_sha": "8defcfeaa7d06e6b99d6d970ce1471f4db5670c2",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "496d5a23e3b777df62cbd2ab7c38f47986d0f6f0",
+            "url": "https://github.com/ohad6k/emulo/blob/496d5a23e3b777df62cbd2ab7c38f47986d0f6f0/README.md",
+            "blob_sha": "5277e3c79d10c39035bfb1170c304474a1c8aeae",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "scope_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/ohad6k/ditto",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Renamed Emulo is a standalone session-log/profile miner, not the old hypothetical native plugin. Current README still documents OpenCode log extraction and instruction loading without exact host major; generic files are not native compatibility. Keep old identity and historical pin pending category/scope/data review, no automatic relabel."
+      }
+    },
+    {
+      "stable_id": "plugins/gemini-auth",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/jenslys/opencode-gemini-auth",
+      "canonical_url_observed": "https://github.com/jenslys/opencode-gemini-auth",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/jenslys/opencode-gemini-auth",
+        "canonical_api_url": "https://api.github.com/repos/jenslys/opencode-gemini-auth",
+        "listed_status": "resolved",
+        "repository_id": 1087304134,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+        "default_head_url": "https://github.com/jenslys/opencode-gemini-auth/commit/0836e2024c42142804e6aa9ee0a007d9693670a1",
+        "default_head_date": "2026-09-23T08:41:13Z",
+        "age_days": 93,
+        "older_90d": true,
+        "pushed_at": "2026-09-23T08:41:36Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v2.0.1",
+        "published_at": "2026-09-23T08:41:37Z",
+        "source_sha": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+        "release_source_url": "https://github.com/jenslys/opencode-gemini-auth/tree/0836e2024c42142804e6aa9ee0a007d9693670a1",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-4.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": "Targets V2 SDK and OpenCode 2.0.14; not all releases verified",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/plugin-v2.ts",
+          "previous": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/src/plugin-v2.ts",
+            "blob_sha": "e498fb447ab3fbcd56cc7bf80f0b8a642fa136c5"
+          },
+          "default_head": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/src/plugin-v2.ts",
+            "blob_sha": "e498fb447ab3fbcd56cc7bf80f0b8a642fa136c5",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/src/plugin-v2.ts",
+            "blob_sha": "e498fb447ab3fbcd56cc7bf80f0b8a642fa136c5",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/README.md",
+            "blob_sha": "480b7f25cd53bf13d7bdc24e8d42d5aa6cdf4310"
+          },
+          "default_head": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/README.md",
+            "blob_sha": "480b7f25cd53bf13d7bdc24e8d42d5aa6cdf4310",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "0836e2024c42142804e6aa9ee0a007d9693670a1",
+            "url": "https://github.com/jenslys/opencode-gemini-auth/blob/0836e2024c42142804e6aa9ee0a007d9693670a1/README.md",
+            "blob_sha": "480b7f25cd53bf13d7bdc24e8d42d5aa6cdf4310",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/jenslys/opencode-gemini-auth",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v2.0.1 and default same source; explicit V2 setup and V1/V2 docs, prior V2 target 2.0.14 not universal host floor. Account authentication/provider terms and credential boundary still unresolved; no account use or bypass guidance."
+      }
+    },
+    {
+      "stable_id": "plugins/godmode",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/arbazkhan971/godmode",
+      "canonical_url_observed": "https://github.com/arbazkhan971/godmode",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/arbazkhan971/godmode",
+        "canonical_api_url": "https://api.github.com/repos/arbazkhan971/godmode",
+        "listed_status": "resolved",
+        "repository_id": 1186185215,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "master",
+        "default_head": "18bfc31d669804856ba232f04cdbd172afbdc379",
+        "default_head_url": "https://github.com/arbazkhan971/godmode/commit/18bfc31d669804856ba232f04cdbd172afbdc379",
+        "default_head_date": "2026-08-28T15:18:03Z",
+        "age_days": 119,
+        "older_90d": true,
+        "pushed_at": "2026-08-28T15:18:04Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v2.0.0",
+        "published_at": "2026-08-27T18:07:43Z",
+        "source_sha": "fb9eb17c140726a60129eba85e6d71b5493758c8",
+        "release_source_url": "https://github.com/arbazkhan971/godmode/tree/fb9eb17c140726a60129eba85e6d71b5493758c8",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-4.json",
+        "v1_state": "unknown",
+        "v1_range": null,
+        "v2_state": "unknown",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "adapters/opencode/plugin.json",
+          "previous": {
+            "revision": "fb9eb17c140726a60129eba85e6d71b5493758c8",
+            "url": "https://github.com/arbazkhan971/godmode/blob/fb9eb17c140726a60129eba85e6d71b5493758c8/adapters/opencode/plugin.json",
+            "blob_sha": "71573e9fc7fba9c2a9f691057b5ec0e21690d604"
+          },
+          "default_head": {
+            "revision": "18bfc31d669804856ba232f04cdbd172afbdc379",
+            "url": "https://github.com/arbazkhan971/godmode/blob/18bfc31d669804856ba232f04cdbd172afbdc379/adapters/opencode/plugin.json",
+            "blob_sha": "71573e9fc7fba9c2a9f691057b5ec0e21690d604",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "fb9eb17c140726a60129eba85e6d71b5493758c8",
+            "url": "https://github.com/arbazkhan971/godmode/blob/fb9eb17c140726a60129eba85e6d71b5493758c8/adapters/opencode/plugin.json",
+            "blob_sha": "71573e9fc7fba9c2a9f691057b5ec0e21690d604",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "adapters/opencode/README.md",
+          "previous": {
+            "revision": "fb9eb17c140726a60129eba85e6d71b5493758c8",
+            "url": "https://github.com/arbazkhan971/godmode/blob/fb9eb17c140726a60129eba85e6d71b5493758c8/adapters/opencode/README.md",
+            "blob_sha": "b846075607aef8a499fee79647c6f16c1cec1822"
+          },
+          "default_head": {
+            "revision": "18bfc31d669804856ba232f04cdbd172afbdc379",
+            "url": "https://github.com/arbazkhan971/godmode/blob/18bfc31d669804856ba232f04cdbd172afbdc379/adapters/opencode/README.md",
+            "blob_sha": "b846075607aef8a499fee79647c6f16c1cec1822",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "fb9eb17c140726a60129eba85e6d71b5493758c8",
+            "url": "https://github.com/arbazkhan971/godmode/blob/fb9eb17c140726a60129eba85e6d71b5493758c8/adapters/opencode/README.md",
+            "blob_sha": "b846075607aef8a499fee79647c6f16c1cec1822",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/arbazkhan971/godmode",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v2.0.0 custom manifest and host README identical to August default evidence despite differing head SHA. Native V1/V2 host adapter not established; portable files and autonomous workflow are distinct. Preserve unknowns, permission/rollback review."
+      }
+    },
+    {
+      "stable_id": "plugins/magic-context",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/cortexkit/opencode-magic-context",
+      "canonical_url_observed": "https://github.com/cortexkit/magic-context",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/cortexkit/opencode-magic-context",
+        "canonical_api_url": "https://api.github.com/repos/cortexkit/magic-context",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1192646696,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "master",
+        "default_head": "99b8360149b662bb0846e548cdca12cff349ae41",
+        "default_head_url": "https://github.com/cortexkit/magic-context/commit/99b8360149b662bb0846e548cdca12cff349ae41",
+        "default_head_date": "2026-12-25T18:35:59Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:36:04Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v0.49.169",
+        "published_at": "2026-12-25T14:40:09Z",
+        "source_sha": "6fce84394aff2470df81fffeb33d1379d3c8615a",
+        "release_source_url": "https://github.com/cortexkit/magic-context/tree/6fce84394aff2470df81fffeb33d1379d3c8615a",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-6.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/plugin/src/v2/server.ts",
+          "previous": {
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/packages/plugin/src/v2/server.ts",
+            "blob_sha": "9758b5802283fb54d9633d760b5af35adcc8eb9d"
+          },
+          "default_head": {
+            "revision": "99b8360149b662bb0846e548cdca12cff349ae41",
+            "url": "https://github.com/cortexkit/magic-context/blob/99b8360149b662bb0846e548cdca12cff349ae41/packages/plugin/src/v2/server.ts",
+            "blob_sha": "9758b5802283fb54d9633d760b5af35adcc8eb9d",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "6fce84394aff2470df81fffeb33d1379d3c8615a",
+            "url": "https://github.com/cortexkit/magic-context/blob/6fce84394aff2470df81fffeb33d1379d3c8615a/packages/plugin/src/v2/server.ts",
+            "blob_sha": "9758b5802283fb54d9633d760b5af35adcc8eb9d",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "d5f4ed5b8bb531019fc942052f141a5f801d759d",
+            "url": "https://github.com/cortexkit/magic-context/blob/d5f4ed5b8bb531019fc942052f141a5f801d759d/README.md",
+            "blob_sha": "6aac3aa4f6d5f531d51f0c22b3a6dbc623bca5af"
+          },
+          "default_head": {
+            "revision": "99b8360149b662bb0846e548cdca12cff349ae41",
+            "url": "https://github.com/cortexkit/magic-context/blob/99b8360149b662bb0846e548cdca12cff349ae41/README.md",
+            "blob_sha": "6aac3aa4f6d5f531d51f0c22b3a6dbc623bca5af",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "6fce84394aff2470df81fffeb33d1379d3c8615a",
+            "url": "https://github.com/cortexkit/magic-context/blob/6fce84394aff2470df81fffeb33d1379d3c8615a/README.md",
+            "blob_sha": "6aac3aa4f6d5f531d51f0c22b3a6dbc623bca5af",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/cortexkit/magic-context",
+        "retained_listing_url": "https://github.com/cortexkit/opencode-magic-context",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v0.49.169 release and current tip preserve exact assessed V2 server and README blobs from 0.49.164; dual source scope retained, nested package publication and exact host floor unverified. Compaction/history/remote model and cost review."
+      }
+    },
+    {
+      "stable_id": "plugins/neuralyzer",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/gintasz/neuralyzer",
+      "canonical_url_observed": "https://github.com/gintasz/neuralyzer",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/gintasz/neuralyzer",
+        "canonical_api_url": "https://api.github.com/repos/gintasz/neuralyzer",
+        "listed_status": "resolved",
+        "repository_id": 1274618325,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+        "default_head_url": "https://github.com/gintasz/neuralyzer/commit/5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+        "default_head_date": "2026-06-20T14:32:54Z",
+        "age_days": 188,
+        "older_90d": true,
+        "pushed_at": "2026-08-07T09:18:33Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "@gintasz/opencode-neuralyzer@0.1.1",
+        "published_at": "2026-06-20T12:05:32Z",
+        "source_sha": null,
+        "release_source_url": null,
+        "tag_file_comparison": {
+          "source": "d9421ef2d4ff8c2a6f90bf3541f4f44efabb3aa6",
+          "readme": "434e089b6f4d37f1d1f83705d47481398b080a4f",
+          "tag_ref": "@gintasz/opencode-neuralyzer@0.1.1"
+        },
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-6.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/opencode-neuralyzer/src/index.ts",
+          "previous": {
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/src/index.ts",
+            "blob_sha": "d9421ef2d4ff8c2a6f90bf3541f4f44efabb3aa6"
+          },
+          "default_head": {
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/packages/opencode-neuralyzer/src/index.ts",
+            "blob_sha": "d9421ef2d4ff8c2a6f90bf3541f4f44efabb3aa6",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/README.md",
+            "blob_sha": "434e089b6f4d37f1d1f83705d47481398b080a4f"
+          },
+          "default_head": {
+            "revision": "5d5cf3ea206307f31c8592d1e79f4037c00a94d0",
+            "url": "https://github.com/gintasz/neuralyzer/blob/5d5cf3ea206307f31c8592d1e79f4037c00a94d0/README.md",
+            "blob_sha": "434e089b6f4d37f1d1f83705d47481398b080a4f",
+            "matches_previous": true
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/gintasz/neuralyzer",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Default 5d5cf3e source still V1 PluginModule and identical prior pin. Scoped release @gintasz/opencode-neuralyzer@0.1.1 tag file read matches default blob; commit resolution unavailable, so retain exact default source rather than invent tag commit. Context wipe and instruction retention risk."
+      }
+    },
+    {
+      "stable_id": "plugins/oh-my-opencode",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/code-yeongyu/oh-my-opencode",
+      "canonical_url_observed": "https://github.com/code-yeongyu/oh-my-openagent",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/code-yeongyu/oh-my-opencode",
+        "canonical_api_url": "https://api.github.com/repos/code-yeongyu/oh-my-openagent",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1108837393,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "dev",
+        "default_head": "e44d0de4182e2a13329872376d19b60920dce33b",
+        "default_head_url": "https://github.com/code-yeongyu/oh-my-openagent/commit/e44d0de4182e2a13329872376d19b60920dce33b",
+        "default_head_date": "2026-12-25T17:36:14Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T17:40:22Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v5.1.193",
+        "published_at": "2026-12-25T09:55:52Z",
+        "source_sha": "21e2dc7adf4efdd850f4c27708a1d06ffd78ac16",
+        "release_source_url": "https://github.com/code-yeongyu/oh-my-openagent/tree/21e2dc7adf4efdd850f4c27708a1d06ffd78ac16",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-pilot.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x; legacy edition and later dual source; exact floor unverified",
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x plugin edition; exact floor/published package unverified",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/omo-opencode/src/index.ts",
+          "previous": {
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/packages/omo-opencode/src/index.ts",
+            "blob_sha": "e648643c51c2dee7fffc99b6f4dc919be48ae4f5"
+          },
+          "default_head": {
+            "revision": "e44d0de4182e2a13329872376d19b60920dce33b",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/e44d0de4182e2a13329872376d19b60920dce33b/packages/omo-opencode/src/index.ts",
+            "blob_sha": "e648643c51c2dee7fffc99b6f4dc919be48ae4f5",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "21e2dc7adf4efdd850f4c27708a1d06ffd78ac16",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/21e2dc7adf4efdd850f4c27708a1d06ffd78ac16/packages/omo-opencode/src/index.ts",
+            "blob_sha": "e648643c51c2dee7fffc99b6f4dc919be48ae4f5",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "script/build-nodes.ts",
+          "previous": {
+            "revision": "a644ce06a64b83ddfaa618a617df42c74d78a87d",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/a644ce06a64b83ddfaa618a617df42c74d78a87d/script/build-nodes.ts",
+            "blob_sha": "7f738ea04b16150d6819ee209fe8c0d8aed239cc"
+          },
+          "default_head": {
+            "revision": "e44d0de4182e2a13329872376d19b60920dce33b",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/e44d0de4182e2a13329872376d19b60920dce33b/script/build-nodes.ts",
+            "blob_sha": "7f738ea04b16150d6819ee209fe8c0d8aed239cc",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "21e2dc7adf4efdd850f4c27708a1d06ffd78ac16",
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/21e2dc7adf4efdd850f4c27708a1d06ffd78ac16/script/build-nodes.ts",
+            "blob_sha": "7f738ea04b16150d6819ee209fe8c0d8aed239cc",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "scope_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/code-yeongyu/oh-my-opencode",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Latest v5.1.193 and current default adapter/build blobs are identical to previously reviewed v5.1.184; Ultimate dual source remains distinct from standalone omo-ai Native and historical v4.19.4 V1-only. Preserve existing issue #714 edition overlay and exact pin; no switch to umbrella-first install or artifact/host-floor claim."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-cursor",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/ephraimduncan/opencode-cursor",
+      "canonical_url_observed": "https://github.com/ephraimduncan/opencode-cursor",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/ephraimduncan/opencode-cursor",
+        "canonical_api_url": "https://api.github.com/repos/ephraimduncan/opencode-cursor",
+        "listed_status": "resolved",
+        "repository_id": 1186682803,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+        "default_head_url": "https://github.com/ephraimduncan/opencode-cursor/commit/621116dcbdc797611cfb53982c7cbc805eb8ef21",
+        "default_head_date": "2026-08-21T17:58:10Z",
+        "age_days": 126,
+        "older_90d": true,
+        "pushed_at": "2026-08-21T17:58:10Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v0.1.1",
+        "published_at": "2026-07-29T17:00:44Z",
+        "source_sha": "a37a6ba9a6d6d8d176bb68248f59240271f46767",
+        "release_source_url": "https://github.com/ephraimduncan/opencode-cursor/tree/a37a6ba9a6d6d8d176bb68248f59240271f46767",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-6.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": "V2 beta, exact minimum unverified",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/v2.ts",
+          "previous": {
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/src/v2.ts",
+            "blob_sha": "389e29a39deedd7662dd4acd78b8a424cd714698"
+          },
+          "default_head": {
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/src/v2.ts",
+            "blob_sha": "389e29a39deedd7662dd4acd78b8a424cd714698",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "a37a6ba9a6d6d8d176bb68248f59240271f46767",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/a37a6ba9a6d6d8d176bb68248f59240271f46767/src/v2.ts",
+            "blob_sha": null,
+            "matches_previous": false
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/README.md",
+            "blob_sha": "35e3f62c007726d4033d605e6eada5a234973e7e"
+          },
+          "default_head": {
+            "revision": "621116dcbdc797611cfb53982c7cbc805eb8ef21",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/621116dcbdc797611cfb53982c7cbc805eb8ef21/README.md",
+            "blob_sha": "35e3f62c007726d4033d605e6eada5a234973e7e",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "a37a6ba9a6d6d8d176bb68248f59240271f46767",
+            "url": "https://github.com/ephraimduncan/opencode-cursor/blob/a37a6ba9a6d6d8d176bb68248f59240271f46767/README.md",
+            "blob_sha": "100326967308900a6a3e1203a5d9650619dd25f9",
+            "matches_previous": false
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/ephraimduncan/opencode-cursor",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "August default retains prior 0.2.0 source V2 beta adapter; latest July v0.1.1 GitHub release lacks that V2 file and README differs. Keep exact beta/source pin distinct from stable release; provider auth/subscription and authorization gate."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-goopspec",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/hffmnnj/opencode-goopspec",
+      "canonical_url_observed": "https://github.com/hffmnnj/goopspec",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/hffmnnj/opencode-goopspec",
+        "canonical_api_url": "https://api.github.com/repos/hffmnnj/goopspec",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1146469007,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "67241a66e316c50080aba2271e72a31dd0664d9e",
+        "default_head_url": "https://github.com/hffmnnj/goopspec/commit/67241a66e316c50080aba2271e72a31dd0664d9e",
+        "default_head_date": "2026-12-01T14:35:44Z",
+        "age_days": 24,
+        "older_90d": false,
+        "pushed_at": "2026-12-01T14:35:44Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-8.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/opencode-plugin/src/index.ts",
+          "previous": {
+            "revision": "67241a66e316c50080aba2271e72a31dd0664d9e",
+            "url": "https://github.com/hffmnnj/goopspec/blob/67241a66e316c50080aba2271e72a31dd0664d9e/packages/opencode-plugin/src/index.ts",
+            "blob_sha": "a12e522b155f9c2ff1ff683136cdfc677a02e695"
+          },
+          "default_head": {
+            "revision": "67241a66e316c50080aba2271e72a31dd0664d9e",
+            "url": "https://github.com/hffmnnj/goopspec/blob/67241a66e316c50080aba2271e72a31dd0664d9e/packages/opencode-plugin/src/index.ts",
+            "blob_sha": "a12e522b155f9c2ff1ff683136cdfc677a02e695",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "67241a66e316c50080aba2271e72a31dd0664d9e",
+            "url": "https://github.com/hffmnnj/goopspec/blob/67241a66e316c50080aba2271e72a31dd0664d9e/README.md",
+            "blob_sha": "fed7c30f4b3ea9acd381d2317602b805291bb3c5"
+          },
+          "default_head": {
+            "revision": "67241a66e316c50080aba2271e72a31dd0664d9e",
+            "url": "https://github.com/hffmnnj/goopspec/blob/67241a66e316c50080aba2271e72a31dd0664d9e/README.md",
+            "blob_sha": "fed7c30f4b3ea9acd381d2317602b805291bb3c5",
+            "matches_previous": true
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/hffmnnj/goopspec",
+        "retained_listing_url": "https://github.com/hffmnnj/opencode-goopspec",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "GoopSpec same repo rename; December default source/README match prior nested 1.0.0 dual setup/legacy function and docs, latest GitHub release not observed. Keep prior source pin, no package publication claim; workflow config/enforcement and tool authorization review."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-openai-compact",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/partment/opencode-openai-compact",
+      "canonical_url_observed": "https://github.com/partment/opencode-openai-compact",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/partment/opencode-openai-compact",
+        "canonical_api_url": "https://api.github.com/repos/partment/opencode-openai-compact",
+        "listed_status": "resolved",
+        "repository_id": 1274165943,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "1076564fcbbed0fd0fafc1a29b01cd8bd865d137",
+        "default_head_url": "https://github.com/partment/opencode-openai-compact/commit/1076564fcbbed0fd0fafc1a29b01cd8bd865d137",
+        "default_head_date": "2026-09-20T04:14:32Z",
+        "age_days": 96,
+        "older_90d": true,
+        "pushed_at": "2026-12-20T00:22:23Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v1.4.0",
+        "published_at": "2026-09-07T12:27:39Z",
+        "source_sha": "58d892ee19c89f4ae13fcf068683e63db942d3df",
+        "release_source_url": "https://github.com/partment/opencode-openai-compact/tree/58d892ee19c89f4ae13fcf068683e63db942d3df",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-8.json",
+        "v1_state": "supported",
+        "v1_range": ">=1.18.7 (maintainer reports 1.18.23)",
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "58d892ee19c89f4ae13fcf068683e63db942d3df",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/58d892ee19c89f4ae13fcf068683e63db942d3df/src/index.ts",
+            "blob_sha": "e192ddfb74b8ff4d8b23bbcd05476dd8084e2272"
+          },
+          "default_head": {
+            "revision": "1076564fcbbed0fd0fafc1a29b01cd8bd865d137",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/1076564fcbbed0fd0fafc1a29b01cd8bd865d137/src/index.ts",
+            "blob_sha": "e192ddfb74b8ff4d8b23bbcd05476dd8084e2272",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "58d892ee19c89f4ae13fcf068683e63db942d3df",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/58d892ee19c89f4ae13fcf068683e63db942d3df/src/index.ts",
+            "blob_sha": "e192ddfb74b8ff4d8b23bbcd05476dd8084e2272",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "58d892ee19c89f4ae13fcf068683e63db942d3df",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/58d892ee19c89f4ae13fcf068683e63db942d3df/README.md",
+            "blob_sha": "f1091098e93d363a92e5c47ea44cac80f4f6c8f7"
+          },
+          "default_head": {
+            "revision": "1076564fcbbed0fd0fafc1a29b01cd8bd865d137",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/1076564fcbbed0fd0fafc1a29b01cd8bd865d137/README.md",
+            "blob_sha": "d882e0c92be897ae3bdb839f2dcec1bbf79b2cc8",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "58d892ee19c89f4ae13fcf068683e63db942d3df",
+            "url": "https://github.com/partment/opencode-openai-compact/blob/58d892ee19c89f4ae13fcf068683e63db942d3df/README.md",
+            "blob_sha": "f1091098e93d363a92e5c47ea44cac80f4f6c8f7",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/partment/opencode-openai-compact",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v1.4.0 V1 server hook exact same at September default; README changed. Upstream wording 'compaction v2' describes provider API, not OpenCode V2. Keep legacy scope; provider/transcript/cost review."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-review",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/sun-praise/opencode-review",
+      "canonical_url_observed": "https://github.com/sun-praise/opencode-review",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/sun-praise/opencode-review",
+        "canonical_api_url": "https://api.github.com/repos/sun-praise/opencode-review",
+        "listed_status": "resolved",
+        "repository_id": 1239767365,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "e8ecabe3c1b209118eb0ad4574d681156e9a36ca",
+        "default_head_url": "https://github.com/sun-praise/opencode-review/commit/e8ecabe3c1b209118eb0ad4574d681156e9a36ca",
+        "default_head_date": "2026-09-16T02:36:18Z",
+        "age_days": 100,
+        "older_90d": true,
+        "pushed_at": "2026-09-16T02:36:18Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-8.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "879fa2dd0ed05aa92640683374370d3ed7886db9",
+            "url": "https://github.com/sun-praise/opencode-review/blob/879fa2dd0ed05aa92640683374370d3ed7886db9/src/index.ts",
+            "blob_sha": "87d2a153dbaeaf99564c20d83a7eab296c957c31"
+          },
+          "default_head": {
+            "revision": "e8ecabe3c1b209118eb0ad4574d681156e9a36ca",
+            "url": "https://github.com/sun-praise/opencode-review/blob/e8ecabe3c1b209118eb0ad4574d681156e9a36ca/src/index.ts",
+            "blob_sha": "57b0315bdf303360684fc0f8e59b2592e38236a8",
+            "matches_previous": false
+          },
+          "release": null
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "879fa2dd0ed05aa92640683374370d3ed7886db9",
+            "url": "https://github.com/sun-praise/opencode-review/blob/879fa2dd0ed05aa92640683374370d3ed7886db9/README.md",
+            "blob_sha": "72cc765cf7e25c883798004327e07a38a83f873e"
+          },
+          "default_head": {
+            "revision": "e8ecabe3c1b209118eb0ad4574d681156e9a36ca",
+            "url": "https://github.com/sun-praise/opencode-review/blob/e8ecabe3c1b209118eb0ad4574d681156e9a36ca/README.md",
+            "blob_sha": "712c1e09915ee6c4b2fbd70c8d76989b3a9ea028",
+            "matches_previous": false
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/sun-praise/opencode-review",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "September default src/index.ts and README differ from prior 0.2.0 pin but current actual old Plugin factory/config remains V1-shaped; no latest GitHub release observed, no native V2 port inferred. Auto-review and auto-fix/write permissions require enhanced review."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-swarm",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/zaxbysauce/opencode-swarm",
+      "canonical_url_observed": "https://github.com/ZaxbyHub/opencode-swarm",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/zaxbysauce/opencode-swarm",
+        "canonical_api_url": "https://api.github.com/repos/ZaxbyHub/opencode-swarm",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1143461873,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "d51c3312b3bac2f863125786adb5226b082f48f0",
+        "default_head_url": "https://github.com/ZaxbyHub/opencode-swarm/commit/d51c3312b3bac2f863125786adb5226b082f48f0",
+        "default_head_date": "2026-12-25T16:53:40Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:55:06Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v7.208.5",
+        "published_at": "2026-12-25T01:54:36Z",
+        "source_sha": "f28060630fab80a6015d3c0dcbcefc084b42668d",
+        "release_source_url": "https://github.com/ZaxbyHub/opencode-swarm/tree/f28060630fab80a6015d3c0dcbcefc084b42668d",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-10.json",
+        "v1_state": "supported",
+        "v1_range": "1.x; >=1.18.29 recommended",
+        "v2_state": "supported",
+        "v2_range": "2.x; maintainer reports 2.0.29 host smoke",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "fa170a7990d6a227c624291e6b5f76e57bb1e6a4",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/fa170a7990d6a227c624291e6b5f76e57bb1e6a4/src/index.ts",
+            "blob_sha": "fe273c55afca899788c462972c359a8e55ef3172"
+          },
+          "default_head": {
+            "revision": "d51c3312b3bac2f863125786adb5226b082f48f0",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/d51c3312b3bac2f863125786adb5226b082f48f0/src/index.ts",
+            "blob_sha": "6d7e221bab32370f2a17b52bb1baf912090e3825",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "f28060630fab80a6015d3c0dcbcefc084b42668d",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/f28060630fab80a6015d3c0dcbcefc084b42668d/src/index.ts",
+            "blob_sha": "6d7e221bab32370f2a17b52bb1baf912090e3825",
+            "matches_previous": false
+          }
+        },
+        {
+          "path": "docs/installation.md",
+          "previous": {
+            "revision": "fa170a7990d6a227c624291e6b5f76e57bb1e6a4",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/fa170a7990d6a227c624291e6b5f76e57bb1e6a4/docs/installation.md",
+            "blob_sha": "ca1e355cdeeb0b99c60c0468f2e22063ab7b173a"
+          },
+          "default_head": {
+            "revision": "d51c3312b3bac2f863125786adb5226b082f48f0",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/d51c3312b3bac2f863125786adb5226b082f48f0/docs/installation.md",
+            "blob_sha": "ca1e355cdeeb0b99c60c0468f2e22063ab7b173a",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "f28060630fab80a6015d3c0dcbcefc084b42668d",
+            "url": "https://github.com/ZaxbyHub/opencode-swarm/blob/f28060630fab80a6015d3c0dcbcefc084b42668d/docs/installation.md",
+            "blob_sha": "ca1e355cdeeb0b99c60c0468f2e22063ab7b173a",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "transfer_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/zaxbysauce/opencode-swarm",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same repository ID under new organization. v7.208.5 current adapter changed from 7.208.4, but source imports explicit V2 setup and installation docs unchanged, describe V1 server and V2 setup. Keep previous pinned release pending publisher transfer, new code and broad orchestration/permission review."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-synced",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/iHildy/opencode-synced",
+      "canonical_url_observed": "https://github.com/iHildy/opencode-synced",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/iHildy/opencode-synced",
+        "canonical_api_url": "https://api.github.com/repos/iHildy/opencode-synced",
+        "listed_status": "resolved",
+        "repository_id": 1121490644,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+        "default_head_url": "https://github.com/iHildy/opencode-synced/commit/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+        "default_head_date": "2026-09-23T03:38:07Z",
+        "age_days": 93,
+        "older_90d": true,
+        "pushed_at": "2026-09-23T03:40:22Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v0.11.0",
+        "published_at": "2026-09-23T03:39:53Z",
+        "source_sha": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+        "release_source_url": "https://github.com/iHildy/opencode-synced/tree/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-2.json",
+        "v1_state": "supported",
+        "v1_range": ">=1.18.29",
+        "v2_state": "supported",
+        "v2_range": "^2.0.0 documented",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/src/index.ts",
+            "blob_sha": "3d934246695b70cbf7f5c534693359eddee1927c"
+          },
+          "default_head": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/src/index.ts",
+            "blob_sha": "3d934246695b70cbf7f5c534693359eddee1927c",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/src/index.ts",
+            "blob_sha": "3d934246695b70cbf7f5c534693359eddee1927c",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/README.md",
+            "blob_sha": "d371aee19d97cb1957cc61bbee9847a23694da70"
+          },
+          "default_head": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/README.md",
+            "blob_sha": "d371aee19d97cb1957cc61bbee9847a23694da70",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d",
+            "url": "https://github.com/iHildy/opencode-synced/blob/0e13dc92405fa7fe4efb9ca79f34c2d46a235d7d/README.md",
+            "blob_sha": "d371aee19d97cb1957cc61bbee9847a23694da70",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/iHildy/opencode-synced",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v0.11.0 and default exact same; docs V1 >=1.18.29 and V2 ^2.0.0, source-level only. Config/session synchronization requires consent, storage and credentials review. Preserve version-specific scope despite stale default head."
+      }
+    },
+    {
+      "stable_id": "plugins/opencode-telemetry",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/agostinilabsrl/opencode-telemetry",
+      "canonical_url_observed": "https://github.com/xrmghost-maintainer/opencode-telemetry",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/agostinilabsrl/opencode-telemetry",
+        "canonical_api_url": "https://api.github.com/repos/xrmghost-maintainer/opencode-telemetry",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1222556502,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "7a165567875f14d4683efe8745fb7eb17688a5be",
+        "default_head_url": "https://github.com/xrmghost-maintainer/opencode-telemetry/commit/7a165567875f14d4683efe8745fb7eb17688a5be",
+        "default_head_date": "2026-10-27T16:23:32Z",
+        "age_days": 59,
+        "older_90d": false,
+        "pushed_at": "2026-10-27T16:23:55Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-10.json",
+        "v1_state": "supported",
+        "v1_range": ">=1.18.29 (author reports 1.19.4)",
+        "v2_state": "supported",
+        "v2_range": "Author reports 2.1.3",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "d7e99ce3584257a061036afe8061543ef5e62626",
+            "url": "https://github.com/xrmghost-maintainer/opencode-telemetry/blob/d7e99ce3584257a061036afe8061543ef5e62626/src/index.ts",
+            "blob_sha": "74c2a776ffaffd9e1a9a12f8c2225efe7d53261f"
+          },
+          "default_head": {
+            "revision": "7a165567875f14d4683efe8745fb7eb17688a5be",
+            "url": "https://github.com/xrmghost-maintainer/opencode-telemetry/blob/7a165567875f14d4683efe8745fb7eb17688a5be/src/index.ts",
+            "blob_sha": "74c2a776ffaffd9e1a9a12f8c2225efe7d53261f",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "d7e99ce3584257a061036afe8061543ef5e62626",
+            "url": "https://github.com/xrmghost-maintainer/opencode-telemetry/blob/d7e99ce3584257a061036afe8061543ef5e62626/README.md",
+            "blob_sha": "50bd47d54d965986ac0b4cfaeaac44f5b05340d4"
+          },
+          "default_head": {
+            "revision": "7a165567875f14d4683efe8745fb7eb17688a5be",
+            "url": "https://github.com/xrmghost-maintainer/opencode-telemetry/blob/7a165567875f14d4683efe8745fb7eb17688a5be/README.md",
+            "blob_sha": "d55808bda3379c0e5de9357b7e99e4d05741590b",
+            "matches_previous": false
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "transfer_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/agostinilabsrl/opencode-telemetry",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved to xrmghost-maintainer, current source retains prior 0.3.0 dual server/setup blob; README changed but still documents 2.1.3 and V1 >=1.18.29. No latest GitHub release observed; hold canonical move for publisher trust and private session/telemetry review."
+      }
+    },
+    {
+      "stable_id": "plugins/simple-memory",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/cnicolov/opencode-plugin-simple-memory",
+      "canonical_url_observed": "https://github.com/ApplauseLab/opencode-plugin-simple-memory",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/cnicolov/opencode-plugin-simple-memory",
+        "canonical_api_url": "https://api.github.com/repos/ApplauseLab/opencode-plugin-simple-memory",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1116742698,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "6b5119f373f0264a20219b4158acf11be0168852",
+        "default_head_url": "https://github.com/ApplauseLab/opencode-plugin-simple-memory/commit/6b5119f373f0264a20219b4158acf11be0168852",
+        "default_head_date": "2026-09-22T21:46:47Z",
+        "age_days": 93,
+        "older_90d": true,
+        "pushed_at": "2026-09-22T21:46:49Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-plugin-batch-10.json",
+        "v1_state": "supported",
+        "v1_range": ">=1.18.29",
+        "v2_state": "supported",
+        "v2_range": "V2; exact host floor unknown",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/index.ts",
+          "previous": {
+            "revision": "a7a724dae3695262998282fdad556d6a50c4e114",
+            "url": "https://github.com/ApplauseLab/opencode-plugin-simple-memory/blob/a7a724dae3695262998282fdad556d6a50c4e114/src/index.ts",
+            "blob_sha": "fc823d6c4a39f17edd375c8d2114d92a39bd09fa"
+          },
+          "default_head": {
+            "revision": "6b5119f373f0264a20219b4158acf11be0168852",
+            "url": "https://github.com/ApplauseLab/opencode-plugin-simple-memory/blob/6b5119f373f0264a20219b4158acf11be0168852/src/index.ts",
+            "blob_sha": "fc823d6c4a39f17edd375c8d2114d92a39bd09fa",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "a7a724dae3695262998282fdad556d6a50c4e114",
+            "url": "https://github.com/ApplauseLab/opencode-plugin-simple-memory/blob/a7a724dae3695262998282fdad556d6a50c4e114/README.md",
+            "blob_sha": "b24834441d19d9fa5c9dac8e5377388ca42b3589"
+          },
+          "default_head": {
+            "revision": "6b5119f373f0264a20219b4158acf11be0168852",
+            "url": "https://github.com/ApplauseLab/opencode-plugin-simple-memory/blob/6b5119f373f0264a20219b4158acf11be0168852/README.md",
+            "blob_sha": "3b758e69419b9f2984d5a9703e55e76ffedbf1e9",
+            "matches_previous": false
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "transfer_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/cnicolov/opencode-plugin-simple-memory",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved to ApplauseLab; current September dual source identical to prior 2.0.0; README differs, explicitly separates older V1 ^1 (<1.18.29) from dual ^2. No latest GitHub release observed; repeat package provenance/owner and memory/retention review."
+      }
+    },
+    {
+      "stable_id": "projects/agent-harness",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/ar27111994/agent-harness",
+      "canonical_url_observed": "https://github.com/ar27111994/agent-harness",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/ar27111994/agent-harness",
+        "canonical_api_url": "https://api.github.com/repos/ar27111994/agent-harness",
+        "listed_status": "resolved",
+        "repository_id": 1207318937,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "79e4db95dcf54e7c74a41b070f08843b760ac10a",
+        "default_head_url": "https://github.com/ar27111994/agent-harness/commit/79e4db95dcf54e7c74a41b070f08843b760ac10a",
+        "default_head_date": "2026-09-14T16:22:39Z",
+        "age_days": 102,
+        "older_90d": true,
+        "pushed_at": "2026-12-10T13:21:27Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v2.1.1",
+        "published_at": "2026-09-09T21:00:57Z",
+        "source_sha": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+        "release_source_url": "https://github.com/ar27111994/agent-harness/tree/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-7.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode V1 file-based assets",
+        "v2_state": "supported",
+        "v2_range": "OpenCode V2 file-based subset",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/host-adapters/opencode.ts",
+          "previous": {
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/src/host-adapters/opencode.ts",
+            "blob_sha": "5fba30be1fe2af7a79bfc3d8ba08adbfe4328405"
+          },
+          "default_head": {
+            "revision": "79e4db95dcf54e7c74a41b070f08843b760ac10a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/79e4db95dcf54e7c74a41b070f08843b760ac10a/src/host-adapters/opencode.ts",
+            "blob_sha": "5fba30be1fe2af7a79bfc3d8ba08adbfe4328405",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/src/host-adapters/opencode.ts",
+            "blob_sha": "5fba30be1fe2af7a79bfc3d8ba08adbfe4328405",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "docs/reference/hosts/opencode.md",
+          "previous": {
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/docs/reference/hosts/opencode.md",
+            "blob_sha": "0d375ca2076ce539008ea940ad8153f6cc59eb6e"
+          },
+          "default_head": {
+            "revision": "79e4db95dcf54e7c74a41b070f08843b760ac10a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/79e4db95dcf54e7c74a41b070f08843b760ac10a/docs/reference/hosts/opencode.md",
+            "blob_sha": "0d375ca2076ce539008ea940ad8153f6cc59eb6e",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a",
+            "url": "https://github.com/ar27111994/agent-harness/blob/dc2aeacfc7bf3a9d75216d9e2ecf6f461bd4939a/docs/reference/hosts/opencode.md",
+            "blob_sha": "0d375ca2076ce539008ea940ad8153f6cc59eb6e",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/ar27111994/agent-harness",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "September default and v2.1.1 tag actual OpenCode file adapter and guide match previous pin. Scope portable agent/command/skill files, not native plugin support or all imported assets. Metadata freshness review only, retain source pin."
+      }
+    },
+    {
+      "stable_id": "projects/agent-manager",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/YoanWai/agent-manager",
+      "canonical_url_observed": "https://github.com/wainmann/agent-manager",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/YoanWai/agent-manager",
+        "canonical_api_url": "https://api.github.com/repos/wainmann/agent-manager",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1301824521,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d",
+        "default_head_url": "https://github.com/wainmann/agent-manager/commit/4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d",
+        "default_head_date": "2026-12-25T18:52:35Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:52:38Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v0.51.0",
+        "published_at": "2026-12-22T20:15:03Z",
+        "source_sha": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+        "release_source_url": "https://github.com/wainmann/agent-manager/tree/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "unknown",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x, current-release support",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "docs/configuration.md",
+          "previous": {
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/docs/configuration.md",
+            "blob_sha": "cd744fab3b259b0f35314efa0c282ef762335a6b"
+          },
+          "default_head": {
+            "revision": "4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d",
+            "url": "https://github.com/wainmann/agent-manager/blob/4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d/docs/configuration.md",
+            "blob_sha": "43266b20f7528de4ebe64083dd4f769185d4369a",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/docs/configuration.md",
+            "blob_sha": "cd744fab3b259b0f35314efa0c282ef762335a6b",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "internal/catalog/opencode.go",
+          "previous": {
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/internal/catalog/opencode.go",
+            "blob_sha": "15f59c3bf1ccfa02d04d4f831bff47c860447f69"
+          },
+          "default_head": {
+            "revision": "4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d",
+            "url": "https://github.com/wainmann/agent-manager/blob/4eae7c0f8a449a3190d5e0d9ead65c36f9a48c5d/internal/catalog/opencode.go",
+            "blob_sha": "4a4fd553b13bc092e76ca3e18bc5b6422c97f3f5",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "a1b687a24cf8e2fc8a01043b59c80ea28aa373a1",
+            "url": "https://github.com/wainmann/agent-manager/blob/a1b687a24cf8e2fc8a01043b59c80ea28aa373a1/internal/catalog/opencode.go",
+            "blob_sha": "15f59c3bf1ccfa02d04d4f831bff47c860447f69",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/wainmann/agent-manager",
+        "retained_listing_url": "https://github.com/YoanWai/agent-manager",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "YoanWai → wainmann same ID. Stable v0.51.0 config/model discovery matches prior pin; current default files changed and continue OpenCode CLI catalog path. V2 host/terminal integration only, V1 unknown; not native plugin. Publisher and credentials/session scope re-review."
+      }
+    },
+    {
+      "stable_id": "projects/agent-of-empires",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/njbrake/agent-of-empires",
+      "canonical_url_observed": "https://github.com/agent-of-empires/agent-of-empires",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/njbrake/agent-of-empires",
+        "canonical_api_url": "https://api.github.com/repos/agent-of-empires/agent-of-empires",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1131238324,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "6ec7d0c5285883fde2825ebe43ab4855e17bedc7",
+        "default_head_url": "https://github.com/agent-of-empires/agent-of-empires/commit/6ec7d0c5285883fde2825ebe43ab4855e17bedc7",
+        "default_head_date": "2026-12-25T16:52:14Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:32:55Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v1.31.0",
+        "published_at": "2026-12-23T21:00:26Z",
+        "source_sha": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+        "release_source_url": "https://github.com/agent-of-empires/agent-of-empires/tree/62dcab2be4792f95fb0962d923c3cb81abe115ae",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x; pinned Docker 1.18.35",
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x host integration; exact minimum unknown",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "src/agents.rs",
+          "previous": {
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/agents.rs",
+            "blob_sha": "d4bc75010de9957cdd2153d6628565f02364320f"
+          },
+          "default_head": {
+            "revision": "6ec7d0c5285883fde2825ebe43ab4855e17bedc7",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/6ec7d0c5285883fde2825ebe43ab4855e17bedc7/src/agents.rs",
+            "blob_sha": "c49a61fb751e71a2248dc1d655c093f495875e9f",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/agents.rs",
+            "blob_sha": "d4bc75010de9957cdd2153d6628565f02364320f",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "src/acp/acp_client/opencode.rs",
+          "previous": {
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/acp/acp_client/opencode.rs",
+            "blob_sha": "2316b8c19b859342346d0fa0a1061e48d5590496"
+          },
+          "default_head": {
+            "revision": "6ec7d0c5285883fde2825ebe43ab4855e17bedc7",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/6ec7d0c5285883fde2825ebe43ab4855e17bedc7/src/acp/acp_client/opencode.rs",
+            "blob_sha": "2316b8c19b859342346d0fa0a1061e48d5590496",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "62dcab2be4792f95fb0962d923c3cb81abe115ae",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/blob/62dcab2be4792f95fb0962d923c3cb81abe115ae/src/acp/acp_client/opencode.rs",
+            "blob_sha": "2316b8c19b859342346d0fa0a1061e48d5590496",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/agent-of-empires/agent-of-empires",
+        "retained_listing_url": "https://github.com/njbrake/agent-of-empires",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved to project organization. v1.31.0 exact assessed source; current agents.rs changed while V1/V2 SQL error adapter identical. Host V2 vs Docker-pinned V1 1.18.35 scopes remain distinct; no automatic permission or sandbox guarantees."
+      }
+    },
+    {
+      "stable_id": "projects/beads",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/steveyegge/beads",
+      "canonical_url_observed": "https://github.com/gastownhall/beads",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/steveyegge/beads",
+        "canonical_api_url": "https://api.github.com/repos/gastownhall/beads",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1074561042,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "d021f43ba033056bf87a02768f85747f418f96b8",
+        "default_head_url": "https://github.com/gastownhall/beads/commit/d021f43ba033056bf87a02768f85747f418f96b8",
+        "default_head_date": "2026-12-18T07:03:54Z",
+        "age_days": 7,
+        "older_90d": false,
+        "pushed_at": "2026-12-22T01:53:31Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v1.4.2",
+        "published_at": "2026-12-21T21:10:46Z",
+        "source_sha": "581c4b783230bee1a89d4f4818922f19881697cc",
+        "release_source_url": "https://github.com/gastownhall/beads/tree/581c4b783230bee1a89d4f4818922f19881697cc",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x instruction-file workflow",
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x instruction-file workflow",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "docs/integrations/opencode.md",
+          "previous": {
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/docs/integrations/opencode.md",
+            "blob_sha": "93135d4df51ccebc3b2915089417cbddcf034798"
+          },
+          "default_head": {
+            "revision": "d021f43ba033056bf87a02768f85747f418f96b8",
+            "url": "https://github.com/gastownhall/beads/blob/d021f43ba033056bf87a02768f85747f418f96b8/docs/integrations/opencode.md",
+            "blob_sha": "93135d4df51ccebc3b2915089417cbddcf034798",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/docs/integrations/opencode.md",
+            "blob_sha": "93135d4df51ccebc3b2915089417cbddcf034798",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "cmd/bd/setup/opencode.go",
+          "previous": {
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/cmd/bd/setup/opencode.go",
+            "blob_sha": "a728e07d667f7d86f8b92d6b432fdb6c4383ebd9"
+          },
+          "default_head": {
+            "revision": "d021f43ba033056bf87a02768f85747f418f96b8",
+            "url": "https://github.com/gastownhall/beads/blob/d021f43ba033056bf87a02768f85747f418f96b8/cmd/bd/setup/opencode.go",
+            "blob_sha": "a728e07d667f7d86f8b92d6b432fdb6c4383ebd9",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "581c4b783230bee1a89d4f4818922f19881697cc",
+            "url": "https://github.com/gastownhall/beads/blob/581c4b783230bee1a89d4f4818922f19881697cc/cmd/bd/setup/opencode.go",
+            "blob_sha": "a728e07d667f7d86f8b92d6b432fdb6c4383ebd9",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/gastownhall/beads",
+        "retained_listing_url": "https://github.com/steveyegge/beads",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved to gastownhall; v1.4.2 released and default integration docs/setup source preserve prior exact blobs. OpenCode AGENTS.md file instructions and separate Beads CLI; do not conflate with separately listed beads-plugin or native ABI."
+      }
+    },
+    {
+      "stable_id": "projects/ocp",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/alvarosanchez/ocp",
+      "canonical_url_observed": "https://github.com/alvarosanchez/ocp",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/alvarosanchez/ocp",
+        "canonical_api_url": "https://api.github.com/repos/alvarosanchez/ocp",
+        "listed_status": "resolved",
+        "repository_id": 1156464908,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "master",
+        "default_head": "95cd30ea9fa242ee2936206838f906f9979d4021",
+        "default_head_url": "https://github.com/alvarosanchez/ocp/commit/95cd30ea9fa242ee2936206838f906f9979d4021",
+        "default_head_date": "2026-06-19T22:40:21Z",
+        "age_days": 188,
+        "older_90d": true,
+        "pushed_at": "2026-12-11T00:01:57Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v1.0.0",
+        "published_at": "2026-03-24T17:24:42Z",
+        "source_sha": "c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+        "release_source_url": "https://github.com/alvarosanchez/ocp/tree/c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-11.json",
+        "v1_state": "supported",
+        "v1_range": "V1 config-file profile switching",
+        "v2_state": "supported",
+        "v2_range": "V2 config-file subset",
+        "lifecycle": "unknown"
+      },
+      "source_observations": [
+        {
+          "path": "src/main/java/com/github/alvarosanchez/ocp/service/ProfileService.java",
+          "previous": {
+            "revision": "c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+            "url": "https://github.com/alvarosanchez/ocp/blob/c4477e195cac6949dbc1c72a6d4cea89da4d4e3c/src/main/java/com/github/alvarosanchez/ocp/service/ProfileService.java",
+            "blob_sha": "4ccd76e62b7094fb820518bc1ab7a226a6a4f069"
+          },
+          "default_head": {
+            "revision": "95cd30ea9fa242ee2936206838f906f9979d4021",
+            "url": "https://github.com/alvarosanchez/ocp/blob/95cd30ea9fa242ee2936206838f906f9979d4021/src/main/java/com/github/alvarosanchez/ocp/service/ProfileService.java",
+            "blob_sha": "4ccd76e62b7094fb820518bc1ab7a226a6a4f069",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+            "url": "https://github.com/alvarosanchez/ocp/blob/c4477e195cac6949dbc1c72a6d4cea89da4d4e3c/src/main/java/com/github/alvarosanchez/ocp/service/ProfileService.java",
+            "blob_sha": "4ccd76e62b7094fb820518bc1ab7a226a6a4f069",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "site/src/content/docs/concepts/repositories-and-profiles.mdx",
+          "previous": {
+            "revision": "c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+            "url": "https://github.com/alvarosanchez/ocp/blob/c4477e195cac6949dbc1c72a6d4cea89da4d4e3c/site/src/content/docs/concepts/repositories-and-profiles.mdx",
+            "blob_sha": "eaf13a31068cd67d1f0411b9095e5ae2fd031052"
+          },
+          "default_head": {
+            "revision": "95cd30ea9fa242ee2936206838f906f9979d4021",
+            "url": "https://github.com/alvarosanchez/ocp/blob/95cd30ea9fa242ee2936206838f906f9979d4021/site/src/content/docs/concepts/repositories-and-profiles.mdx",
+            "blob_sha": "eaf13a31068cd67d1f0411b9095e5ae2fd031052",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "c4477e195cac6949dbc1c72a6d4cea89da4d4e3c",
+            "url": "https://github.com/alvarosanchez/ocp/blob/c4477e195cac6949dbc1c72a6d4cea89da4d4e3c/site/src/content/docs/concepts/repositories-and-profiles.mdx",
+            "blob_sha": "eaf13a31068cd67d1f0411b9095e5ae2fd031052",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/alvarosanchez/ocp",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Unarchived June default and March v1.0.0 tag match previous configuration/file-profile source. Portable subset only; do not infer arbitrary plugins or host/runtime support. Maintenance unknown, backups/credentials/symlink scope review."
+      }
+    },
+    {
+      "stable_id": "projects/open-agent",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/Th0rgal/openagent",
+      "canonical_url_observed": "https://github.com/Th0rgal/orb",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/Th0rgal/openagent",
+        "canonical_api_url": "https://api.github.com/repos/Th0rgal/orb",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1116744615,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "master",
+        "default_head": "9fb4ac8557f975d7a213c8f7912ba54576512910",
+        "default_head_url": "https://github.com/Th0rgal/orb/commit/9fb4ac8557f975d7a213c8f7912ba54576512910",
+        "default_head_date": "2026-12-25T18:03:52Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:58:19Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "android-v1.118.1",
+        "published_at": "2026-12-24T21:35:50Z",
+        "source_sha": "7fbb64423f19d15284c11a13e4771782221cd994",
+        "release_source_url": "https://github.com/Th0rgal/orb/tree/7fbb64423f19d15284c11a13e4771782221cd994",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x compaction/runner integration",
+        "v2_state": "supported",
+        "v2_range": "OpenCode 2.x compaction/runner integration",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "lean/OrbBin/harness/compaction/opencode-v2.mjs",
+          "previous": {
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/opencode-v2.mjs",
+            "blob_sha": "2f81b2711a2d03405d44235cdb7e288890221db7"
+          },
+          "default_head": {
+            "revision": "9fb4ac8557f975d7a213c8f7912ba54576512910",
+            "url": "https://github.com/Th0rgal/orb/blob/9fb4ac8557f975d7a213c8f7912ba54576512910/lean/OrbBin/harness/compaction/opencode-v2.mjs",
+            "blob_sha": "2f81b2711a2d03405d44235cdb7e288890221db7",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "7fbb64423f19d15284c11a13e4771782221cd994",
+            "url": "https://github.com/Th0rgal/orb/blob/7fbb64423f19d15284c11a13e4771782221cd994/lean/OrbBin/harness/compaction/opencode-v2.mjs",
+            "blob_sha": "2f81b2711a2d03405d44235cdb7e288890221db7",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "lean/OrbBin/harness/compaction/index.mjs",
+          "previous": {
+            "revision": "76119567f577298953b475c5a65c733d820a5574",
+            "url": "https://github.com/Th0rgal/orb/blob/76119567f577298953b475c5a65c733d820a5574/lean/OrbBin/harness/compaction/index.mjs",
+            "blob_sha": "072676c0696736579d62dd800e1061e57ecfd2ab"
+          },
+          "default_head": {
+            "revision": "9fb4ac8557f975d7a213c8f7912ba54576512910",
+            "url": "https://github.com/Th0rgal/orb/blob/9fb4ac8557f975d7a213c8f7912ba54576512910/lean/OrbBin/harness/compaction/index.mjs",
+            "blob_sha": "072676c0696736579d62dd800e1061e57ecfd2ab",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "7fbb64423f19d15284c11a13e4771782221cd994",
+            "url": "https://github.com/Th0rgal/orb/blob/7fbb64423f19d15284c11a13e4771782221cd994/lean/OrbBin/harness/compaction/index.mjs",
+            "blob_sha": "072676c0696736579d62dd800e1061e57ecfd2ab",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "scope_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/Th0rgal/openagent",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID renamed Orb; Android-specific latest tag android-v1.118.1 and default code preserve assessed dual compaction adapter blobs, not proof Android binary or full remote fleet. Current product scope includes providers/machines and remote actions. Hold label/category/URL until individual edition and authorization review."
+      }
+    },
+    {
+      "stable_id": "projects/openchamber",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/btriapitsyn/openchamber",
+      "canonical_url_observed": "https://github.com/openchamber/openchamber",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/btriapitsyn/openchamber",
+        "canonical_api_url": "https://api.github.com/repos/openchamber/openchamber",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1054790989,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "e4c510179ea7ce3d8fbd5a99035f310f9fde4e92",
+        "default_head_url": "https://github.com/openchamber/openchamber/commit/e4c510179ea7ce3d8fbd5a99035f310f9fde4e92",
+        "default_head_date": "2026-12-24T20:14:25Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T18:59:27Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v2.12.0",
+        "published_at": "2026-12-24T12:31:23Z",
+        "source_sha": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+        "release_source_url": "https://github.com/openchamber/openchamber/tree/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x; historical OpenChamber v1.24.2 SDK 1.18.31",
+        "v2_state": "supported",
+        "v2_range": "OpenCode >=2.2.4 within V2; bundled packages 2.6.7",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "packages/web/package.json",
+          "previous": {
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/web/package.json",
+            "blob_sha": "d75b55f741af82308d4999ccb1bd9fdcab220d8f"
+          },
+          "default_head": {
+            "revision": "e4c510179ea7ce3d8fbd5a99035f310f9fde4e92",
+            "url": "https://github.com/openchamber/openchamber/blob/e4c510179ea7ce3d8fbd5a99035f310f9fde4e92/packages/web/package.json",
+            "blob_sha": "73713a9b12d87642d5a92d12fe84a632ae2343e1",
+            "matches_previous": false
+          },
+          "release": {
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/web/package.json",
+            "blob_sha": "d75b55f741af82308d4999ccb1bd9fdcab220d8f",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "packages/vscode/src/opencodeVersion.ts",
+          "previous": {
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/vscode/src/opencodeVersion.ts",
+            "blob_sha": "ae078517a8aaa6d622c985b76dc27826735a3ef1"
+          },
+          "default_head": {
+            "revision": "e4c510179ea7ce3d8fbd5a99035f310f9fde4e92",
+            "url": "https://github.com/openchamber/openchamber/blob/e4c510179ea7ce3d8fbd5a99035f310f9fde4e92/packages/vscode/src/opencodeVersion.ts",
+            "blob_sha": "ae078517a8aaa6d622c985b76dc27826735a3ef1",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "8b3079b45478bfd76d7d370b6588a8dcf0f2aa54",
+            "url": "https://github.com/openchamber/openchamber/blob/8b3079b45478bfd76d7d370b6588a8dcf0f2aa54/packages/vscode/src/opencodeVersion.ts",
+            "blob_sha": "ae078517a8aaa6d622c985b76dc27826735a3ef1",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/openchamber/openchamber",
+        "retained_listing_url": "https://github.com/btriapitsyn/openchamber",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved to OpenChamber org. v2.12.0 exact assessed SDK/major guard; current web manifest changed but still requires OpenCode >=2.2.4 and V2 packages 2.6.7, guard remains major 2. Preserve historical v1.24.2 V1 edition; app artifact not tested."
+      }
+    },
+    {
+      "stable_id": "projects/opencode-kanban",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/qrafty-ai/opencode-kanban",
+      "canonical_url_observed": "https://github.com/TomCC7/opencode-kanban",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/qrafty-ai/opencode-kanban",
+        "canonical_api_url": "https://api.github.com/repos/TomCC7/opencode-kanban",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1158637102,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+        "default_head_url": "https://github.com/TomCC7/opencode-kanban/commit/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+        "default_head_date": "2026-08-31T17:20:39Z",
+        "age_days": 116,
+        "older_90d": true,
+        "pushed_at": "2026-08-31T17:21:01Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v0.6.3",
+        "published_at": "2026-08-31T17:21:01Z",
+        "source_sha": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+        "release_source_url": "https://github.com/TomCC7/opencode-kanban/tree/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-11.json",
+        "v1_state": "supported",
+        "v1_range": "V1 server integration",
+        "v2_state": "unsupported",
+        "v2_range": null,
+        "lifecycle": "unknown"
+      },
+      "source_observations": [
+        {
+          "path": "src/opencode/status_server.rs",
+          "previous": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/status_server.rs",
+            "blob_sha": "741448b8e0564193f6f60739285201416f00857f"
+          },
+          "default_head": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/status_server.rs",
+            "blob_sha": "741448b8e0564193f6f60739285201416f00857f",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/status_server.rs",
+            "blob_sha": "741448b8e0564193f6f60739285201416f00857f",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "src/opencode/server.rs",
+          "previous": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/server.rs",
+            "blob_sha": "1c3fea0eb62e369f7979668c904388e3496a4d02"
+          },
+          "default_head": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/server.rs",
+            "blob_sha": "1c3fea0eb62e369f7979668c904388e3496a4d02",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "a4b331ee0671a12bc09f2f1f8519fa2b0699c20b",
+            "url": "https://github.com/TomCC7/opencode-kanban/blob/a4b331ee0671a12bc09f2f1f8519fa2b0699c20b/src/opencode/server.rs",
+            "blob_sha": "1c3fea0eb62e369f7979668c904388e3496a4d02",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "transfer_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/qrafty-ai/opencode-kanban",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID moved qrafty-ai → TomCC7, August v0.6.3 source same V1 status/server endpoints. No current V2 transport evidence; generic tmux not full Kanban. Hold publisher transfer and worktree/terminal effect review; maintenance age flag persists."
+      }
+    },
+    {
+      "stable_id": "projects/opencode-neovim",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/NickvanDyke/opencode.nvim",
+      "canonical_url_observed": "https://github.com/nickjvandyke/opencode.nvim",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/NickvanDyke/opencode.nvim",
+        "canonical_api_url": "https://api.github.com/repos/nickjvandyke/opencode.nvim",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1018547681,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+        "default_head_url": "https://github.com/nickjvandyke/opencode.nvim/commit/538cabf2f94fec9e7113faa641d2109b376f41ef",
+        "default_head_date": "2026-12-23T16:06:57Z",
+        "age_days": 2,
+        "older_90d": false,
+        "pushed_at": "2026-12-23T16:12:14Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": {
+        "tag": "v1.0.2",
+        "published_at": "2026-09-14T14:30:32Z",
+        "source_sha": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+        "release_source_url": "https://github.com/nickjvandyke/opencode.nvim/tree/84eabfbe65a44f452ee302fe360cea9fd9939f31",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-projects.json",
+        "v1_state": "supported",
+        "v1_range": "OpenCode 1.x legacy API; opencode.nvim v1.0.2",
+        "v2_state": "supported",
+        "v2_range": "OpenCode >=2.0, current Git main source; Neovim >=0.12",
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/README.md",
+            "blob_sha": "5d06b64d29a6aa4218e0b3d5714bd4e37728caf7"
+          },
+          "default_head": {
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/README.md",
+            "blob_sha": "5d06b64d29a6aa4218e0b3d5714bd4e37728caf7",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/84eabfbe65a44f452ee302fe360cea9fd9939f31/README.md",
+            "blob_sha": "f3f3dd752d248d6cb5c43807865980ade1e046ee",
+            "matches_previous": false
+          }
+        },
+        {
+          "path": "lua/opencode/health.lua",
+          "previous": {
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/lua/opencode/health.lua",
+            "blob_sha": "4968041eafff3a3f6f00b8674e1e61bc1e687ffa"
+          },
+          "default_head": {
+            "revision": "538cabf2f94fec9e7113faa641d2109b376f41ef",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/538cabf2f94fec9e7113faa641d2109b376f41ef/lua/opencode/health.lua",
+            "blob_sha": "4968041eafff3a3f6f00b8674e1e61bc1e687ffa",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
+            "url": "https://github.com/nickjvandyke/opencode.nvim/blob/84eabfbe65a44f452ee302fe360cea9fd9939f31/lua/opencode/health.lua",
+            "blob_sha": "a7943cb899b02bd15062d48224bc48f7587f9fe1",
+            "matches_previous": false
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "url_editorial",
+        "canonical_url_change": "https://github.com/nickjvandyke/opencode.nvim",
+        "retained_listing_url": "https://github.com/NickvanDyke/opencode.nvim",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Owner rename same ID. Current Git main exact prior source requiring OpenCode >=2.0 and Neovim >=0.12; latest v1.0.2 tag still older V1 source and differs. Keep both explicit paths; don't present V2 main as shipped tagged release."
+      }
+    },
+    {
+      "stable_id": "projects/ppt-design-skill",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/sunchaokun/PPT-Design-Skill",
+      "canonical_url_observed": "https://github.com/sunchaokun/PPT-Design-Skill",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/sunchaokun/PPT-Design-Skill",
+        "canonical_api_url": "https://api.github.com/repos/sunchaokun/PPT-Design-Skill",
+        "listed_status": "resolved",
+        "repository_id": 1294612352,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+        "default_head_url": "https://github.com/sunchaokun/PPT-Design-Skill/commit/cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+        "default_head_date": "2026-09-16T10:09:56Z",
+        "age_days": 100,
+        "older_90d": true,
+        "pushed_at": "2026-09-16T10:10:01Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-11.json",
+        "v1_state": "supported",
+        "v1_range": "V1 file-based skill",
+        "v2_state": "supported",
+        "v2_range": "V2 file-based skill",
+        "lifecycle": "unknown"
+      },
+      "source_observations": [
+        {
+          "path": "installer/platforms/opencode.json",
+          "previous": {
+            "revision": "cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+            "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/installer/platforms/opencode.json",
+            "blob_sha": "63b0985a383bffb21f97d093845c8be7e7ff4c70"
+          },
+          "default_head": {
+            "revision": "cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+            "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/installer/platforms/opencode.json",
+            "blob_sha": "63b0985a383bffb21f97d093845c8be7e7ff4c70",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "skill/SKILL.md",
+          "previous": {
+            "revision": "cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+            "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/skill/SKILL.md",
+            "blob_sha": "9aff9d0e2c28a023e97ae972832723b5bb2e0aa4"
+          },
+          "default_head": {
+            "revision": "cbf7ef1324a026b29e2b77b71e2034554ddd3e22",
+            "url": "https://github.com/sunchaokun/PPT-Design-Skill/blob/cbf7ef1324a026b29e2b77b71e2034554ddd3e22/skill/SKILL.md",
+            "blob_sha": "9aff9d0e2c28a023e97ae972832723b5bb2e0aa4",
+            "matches_previous": true
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/sunchaokun/PPT-Design-Skill",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "September default exact OpenCode installer config and skill source, no latest GitHub release observed. V1/V2 portable skills only; not native plugin or generated media/presentation quality, credential/asset/license and lifecycle review."
+      }
+    },
+    {
+      "stable_id": "projects/redcode",
+      "initial_flags": {
+        "redirect": true,
+        "head_older_90d": false
+      },
+      "listed_url": "https://github.com/JiaHuiRed/RedCode",
+      "canonical_url_observed": "https://github.com/JiaHuiRed/RedSpace",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/JiaHuiRed/RedCode",
+        "canonical_api_url": "https://api.github.com/repos/JiaHuiRed/RedSpace",
+        "listed_status": "Moved Permanently",
+        "repository_id": 1246631876,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "master",
+        "default_head": "c22867b0b09839013070d645d57722b11f3dbba5",
+        "default_head_url": "https://github.com/JiaHuiRed/RedSpace/commit/c22867b0b09839013070d645d57722b11f3dbba5",
+        "default_head_date": "2026-12-25T14:40:40Z",
+        "age_days": 0,
+        "older_90d": false,
+        "pushed_at": "2026-12-25T16:00:04Z",
+        "maintenance_note": "Unarchived; default head within 90 days, not a maintenance guarantee."
+      },
+      "latest_github_release": null,
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-12.json",
+        "v1_state": "unknown",
+        "v1_range": null,
+        "v2_state": "unknown",
+        "v2_range": null,
+        "lifecycle": "active"
+      },
+      "source_observations": [
+        {
+          "path": "README.md",
+          "previous": {
+            "revision": "3031172961d10218c03e528fb40d9cbbdacc2300",
+            "url": "https://github.com/JiaHuiRed/RedSpace/blob/3031172961d10218c03e528fb40d9cbbdacc2300/README.md",
+            "blob_sha": "16f72f13578455c9ec74d9aa60fa70ecc4fe7ead"
+          },
+          "default_head": {
+            "revision": "c22867b0b09839013070d645d57722b11f3dbba5",
+            "url": "https://github.com/JiaHuiRed/RedSpace/blob/c22867b0b09839013070d645d57722b11f3dbba5/README.md",
+            "blob_sha": "16f72f13578455c9ec74d9aa60fa70ecc4fe7ead",
+            "matches_previous": true
+          },
+          "release": null
+        },
+        {
+          "path": "packages/core/package.json",
+          "previous": {
+            "revision": "3031172961d10218c03e528fb40d9cbbdacc2300",
+            "url": "https://github.com/JiaHuiRed/RedSpace/blob/3031172961d10218c03e528fb40d9cbbdacc2300/packages/core/package.json",
+            "blob_sha": "57c48789d69158be49b4fcb58596533b7aea16c8"
+          },
+          "default_head": {
+            "revision": "c22867b0b09839013070d645d57722b11f3dbba5",
+            "url": "https://github.com/JiaHuiRed/RedSpace/blob/c22867b0b09839013070d645d57722b11f3dbba5/packages/core/package.json",
+            "blob_sha": "57c48789d69158be49b4fcb58596533b7aea16c8",
+            "matches_previous": true
+          },
+          "release": null
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "scope_hold",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/JiaHuiRed/RedCode",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "Same ID renamed RedSpace; fresh December default preserves prior README/core manifest, describes fork of OpenCode rather than integration with installed host. No latest release observed; V1/V2 host compatibility remains unknown. Hold category/identity scope before URL switch."
+      }
+    },
+    {
+      "stable_id": "projects/unship",
+      "initial_flags": {
+        "redirect": false,
+        "head_older_90d": true
+      },
+      "listed_url": "https://github.com/mbenhard/unship",
+      "canonical_url_observed": "https://github.com/mbenhard/unship",
+      "repository_identity": {
+        "listed_api_url": "https://api.github.com/repos/mbenhard/unship",
+        "canonical_api_url": "https://api.github.com/repos/mbenhard/unship",
+        "listed_status": "resolved",
+        "repository_id": 1259512035,
+        "matched": true
+      },
+      "upstream_lifecycle": {
+        "archived": false,
+        "visibility": "public",
+        "default_branch": "main",
+        "default_head": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+        "default_head_url": "https://github.com/mbenhard/unship/commit/d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+        "default_head_date": "2026-09-16T19:38:08Z",
+        "age_days": 99,
+        "older_90d": true,
+        "pushed_at": "2026-09-16T19:40:01Z",
+        "maintenance_note": "Unarchived; default head older than 90 days, maintenance evidence pending; not proof of abandonment."
+      },
+      "latest_github_release": {
+        "tag": "v0.2.1",
+        "published_at": "2026-09-16T19:40:01Z",
+        "source_sha": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+        "release_source_url": "https://github.com/mbenhard/unship/tree/d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+        "qualification": "GitHub release tag is distinct from installed package/artifact and default source; absent file means release scope unverified."
+      },
+      "prior_assessment": {
+        "path": "maintenance/assessments/2026-12-24-project-batch-12.json",
+        "v1_state": "supported",
+        "v1_range": null,
+        "v2_state": "supported",
+        "v2_range": null,
+        "lifecycle": "unknown"
+      },
+      "source_observations": [
+        {
+          "path": "src/agent-targets/index.js",
+          "previous": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/src/agent-targets/index.js",
+            "blob_sha": "2699b9ffbb9d5b4e951298c786602f1eb023da74"
+          },
+          "default_head": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/src/agent-targets/index.js",
+            "blob_sha": "2699b9ffbb9d5b4e951298c786602f1eb023da74",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/src/agent-targets/index.js",
+            "blob_sha": "2699b9ffbb9d5b4e951298c786602f1eb023da74",
+            "matches_previous": true
+          }
+        },
+        {
+          "path": "agent/skills/unship/SKILL.md",
+          "previous": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/agent/skills/unship/SKILL.md",
+            "blob_sha": "3b1f6e96337b33d45bd236f0eba1efee262b45fa"
+          },
+          "default_head": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/agent/skills/unship/SKILL.md",
+            "blob_sha": "3b1f6e96337b33d45bd236f0eba1efee262b45fa",
+            "matches_previous": true
+          },
+          "release": {
+            "revision": "d78edab805d13bd0fb73b5edfeabcd4ff182be19",
+            "url": "https://github.com/mbenhard/unship/blob/d78edab805d13bd0fb73b5edfeabcd4ff182be19/agent/skills/unship/SKILL.md",
+            "blob_sha": "3b1f6e96337b33d45bd236f0eba1efee262b45fa",
+            "matches_previous": true
+          }
+        }
+      ],
+      "proposal": {
+        "state": "proposed",
+        "lane": "retain",
+        "canonical_url_change": null,
+        "retained_listing_url": "https://github.com/mbenhard/unship",
+        "retain_existing_assessment": true,
+        "scope_and_gate": "v0.2.1 and September default exact prior file adapter and skill source. V1/V2 portable instructions, not native runtime. Unarchived but maintenance unknown; review script/agent authority and live artifact before recommendation."
+      }
+    }
+  ]
+}
