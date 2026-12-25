@@ -1,0 +1,159 @@
+[
+  {
+    "schema_version": 1,
+    "number": 1225,
+    "title": "docs: add BoxZ Office to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1225",
+    "head_sha": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+    "reviewed_at": "2026-12-25T12:59:59Z",
+    "review_state": "proposed",
+    "decision": "unknown",
+    "reason_code": "insufficient_evidence",
+    "reason": "Enhanced review proposed: OpenCode V2 documented, but global integration, idle/busy turn steering, automatic job handoffs, cross-agent messaging and shared resource/config writes require explicit authorization, identity, data and uninstall review. Not a malware finding or closure recommendation.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1225",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+        "note": "Open exact-head single regular YAML addition. Full synthetic trusted catalog intake and rendering passed; not a live merge or project runtime test."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/Atomheart-Father/BOXZ-Office/commit/402f494ebad3f24e8288386209bd7942545ba811",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "402f494ebad3f24e8288386209bd7942545ba811",
+        "note": "Public and unarchived. Observed 27 stars; created 2026-10-04T20:29:59Z; last push 2026-12-25T00:10:40Z. Current public traction/age/freshness thresholds met. No latest GitHub release observed; default source review only."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/Atomheart-Father/BOXZ-Office/blob/402f494ebad3f24e8288386209bd7942545ba811/office/tools/HOSTS.en.md",
+        "revision": "402f494ebad3f24e8288386209bd7942545ba811",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "V2-only host interface; global plugin, background-service restart, optional workspace idle handling, and mail delivery behavior documented. Native permission preservation is upstream claim, not independently verified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/Atomheart-Father/BOXZ-Office/blob/402f494ebad3f24e8288386209bd7942545ba811/README.md",
+        "revision": "402f494ebad3f24e8288386209bd7942545ba811",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Preview macOS 14+, existing host setup and resource management; local service and remote Telegram interface. App distribution claims not independently verified."
+      }
+    ],
+    "reopen_condition": "Clarify current source/edition, installer scope and removal, opt-out of wake, work/role record destinations and authority of incoming messages; review native permission handling and separate policy gates before any listing decision."
+  },
+  {
+    "schema_version": 1,
+    "number": 1226,
+    "title": "docs: add opencode-gemini-app to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1226",
+    "head_sha": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+    "reviewed_at": "2026-12-25T12:59:59Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Scoped listing correction and enhanced provider-policy review proposed. V1/V2 native integration documented; consumer Gemini App is a different endpoint/data destination from Developer API. Explicit model use can retain coding context under history; temporary chat is not zero retention. Upstream disclaimer acknowledges plan/terms/account risks. No assumption of authorized access, violation, safety or package publication.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1226",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+        "note": "Open exact-head single regular YAML addition. Full synthetic trusted catalog intake and rendering passed; not a live merge or project runtime test."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/ShawTim/gemini-app2api/commit/3579842653462bb12d8e6ef6dad826aafd90386b",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "3579842653462bb12d8e6ef6dad826aafd90386b",
+        "note": "Public and unarchived. Observed 592 stars; created 2026-11-12T08:41:18Z; last push 2026-12-25T12:32:15Z. Current public traction/age/freshness thresholds met. Release tag v1.21.0 resolved to source pin; no installed release tested."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ShawTim/gemini-app2api/blob/3579842653462bb12d8e6ef6dad826aafd90386b/extensions/opencode/README.md",
+        "revision": "3579842653462bb12d8e6ef6dad826aafd90386b",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Tagged guide documents V1/V2 native provider scope, explicit app history and temporary-chat limitations including source/code/tool data retention. No setup, authentication or provider use performed."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/ShawTim/gemini-app2api/blob/3579842653462bb12d8e6ef6dad826aafd90386b/extensions/opencode/package.json",
+        "revision": "3579842653462bb12d8e6ef6dad826aafd90386b",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Tagged source package opencode-gemini-app 0.1.31 at root release v1.21.0; registry artifact provenance/availability unverified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ShawTim/gemini-app2api/blob/3579842653462bb12d8e6ef6dad826aafd90386b/DISCLAIMER.md",
+        "revision": "3579842653462bb12d8e6ef6dad826aafd90386b",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Upstream explicitly acknowledges that third-party clients or multi-account routing may conflict with provider terms and account restrictions; not a legal conclusion or allegation."
+      }
+    ],
+    "reopen_condition": "Correct App vs Developer API, history/data destination and credential scope; verify exact package/release and independently authorized compliant intended use, without facilitating access restrictions or performing account operations. Separate owner/co-maintainer policy gate."
+  },
+  {
+    "schema_version": 1,
+    "number": 1227,
+    "title": "docs: add moonglade to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1227",
+    "head_sha": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+    "reviewed_at": "2026-12-25T12:59:59Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Scoped listing correction and enhanced native/permission review proposed. macOS 14+ V2 plugin source and stand-in test show session indicator path, but app also modifies global integrations, enumerates terminal metadata via Automation and offers explicit process/pane termination; published self-signed non-notarized app needs artifact provenance review. Local/no telemetry is upstream documented, not independently verified.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1227",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+        "note": "Open exact-head single regular YAML addition. Full synthetic trusted catalog intake and rendering passed; not a live merge or project runtime test."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/ixjosemi/Moonglade/commit/ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "note": "Public and unarchived. Observed 31 stars; created 2026-07-18T16:12:53Z; last push 2026-12-18T13:03:59Z. Current public traction/age/freshness thresholds met. Release tag v0.6.0 resolved to source pin; no installed release tested."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/ixjosemi/Moonglade/blob/ecd9d512f48321f07f6dec1a4996eac1ffcab339/Sources/MoongladeCore/Resources/opencode/moonglade.js",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Native V2 setup/event observation and local state writes in tagged source; not V1 or independent runtime evidence."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/ixjosemi/Moonglade/blob/ecd9d512f48321f07f6dec1a4996eac1ffcab339/Tests/OpenCodePlugin/moonglade_test.mjs",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Upstream stand-in V2 plugin setup and event stream test source, not an executed test by this review."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ixjosemi/Moonglade/blob/ecd9d512f48321f07f6dec1a4996eac1ffcab339/PRIVACY.md",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Local session metadata, process/terminal identity, optional focused-window geometry, background terminal enumeration via Automation, and uninstall/retained backup documented."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ixjosemi/Moonglade/blob/ecd9d512f48321f07f6dec1a4996eac1ffcab339/SECURITY.md",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "Automation scope and local same-user spoofing boundary explicit; Apple Silicon release self-signed and not notarized."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ixjosemi/Moonglade/blob/ecd9d512f48321f07f6dec1a4996eac1ffcab339/README.md",
+        "revision": "ecd9d512f48321f07f6dec1a4996eac1ffcab339",
+        "observed_at": "2026-12-25T12:59:59Z",
+        "note": "User-triggered focus plus explicitly exposed process and terminal termination actions; macOS version/harness compatibility and uninstall. Distinguish status observation from actions."
+      }
+    ],
+    "reopen_condition": "Confirm exact supported OpenCode V2 host, intended metadata retention and permissions/termination boundaries; update listing to identify wider native actions, installation footprint and release provenance. Do not imply safe runtime, install or certify."
+  }
+]
