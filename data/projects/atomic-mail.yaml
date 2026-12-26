@@ -1,0 +1,8 @@
+name: Atomic Mail
+repo: https://github.com/Atomic-Mail/atomic-mail-agentic
+tagline: Check a test inbox for signup emails and search notifications from OpenCode over MCP
+description: >-
+  Connect a dedicated email inbox to OpenCode V1 with browser OAuth.
+  Grant read access to check whether a welcome email arrived after a staging signup
+  or search for an export notification by subject. The hosted MCP server needs
+  no local mail process or API key in the project.
