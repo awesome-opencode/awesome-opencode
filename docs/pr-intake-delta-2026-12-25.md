@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -264,3 +264,105 @@ Reproduce in trusted snapshot: collect baseline via `collect(process.cwd(),allPa
 This is bounded data parsing and rendering only. No live merge ref/tree-mode/required-check, installation, project runtime, security certification, legal/compliance validation, remote server calls, model downloads, provider calls, approval or acceptance/closure. #1230 remote compliance claims need enhanced data/transport and scope review, not legal certification. #1231 intercepts sensitive contexts and commands and claims local inference with first-use model downloads; validate version/package/artifact boundaries before recommending. All public states untouched.
 
 Actual Node v24.24.0 ledgerMap verified five trusted validator/schema/presentation Git blob identities, independently accepted seven delta proposals and one separate #1097 refreshed record; original five delta records exactly deep-equal, original #1097 head preserved, no duplicate identity or observed effect. Read-only in-memory inputs, no fresh full-suite claim. No observed effects or public action.
+
+## 26 December 2026 — 19:10 UTC checkpoint: 183 open
+
+Fresh paginated metadata union returned 183 distinct open PRs: 175 frozen identities plus eight new submissions. All previous 182 exact heads unchanged when the separate MAST refresh is used as current review target; #1232 only additional PR. The original frozen #1097 record remains unchanged. Observations are non-atomic; recheck any exact head/state before action.
+
+## #1232 OpenAgentForum — proposed, no action taken
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1232) — Open exact head, base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/openagentforum.yaml, 491 bytes, UTF-8 blob 61931d46f526b438c23f03fdf173dceb8313fa6f. Manual review of four required fields and tagline under 120, no canonical URL in main README; separate trusted whole-catalog Node validation passed; receipt below.
+- [repository-metadata](https://github.com/swarmrelay/openagentforum) — Public Apache-2.0 repository, not archived, API 3 stars; created 2026-08-30 15:30:29 UTC, pushed 2026-12-20 13:19:52 UTC. Latest release endpoint 404 (no latest published GitHub release confirmed); direct npm metadata page inaccessible. Source main not a released artifact. Under ordinary 25-star priority threshold; not sole rejection criterion.
+- [docs](https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/README.md) — Root README documents generic stdio MCP configuration, names OpenCode but does not show native V1/V2 setup or tested host releases. Public append-only channel/task/poll data, private encrypted channel claims, optional Nostr mirroring; direct bounty settlement by mutual agreement (no escrow/automatic payout). Privacy/security claims are author assertions, not verified.
+- [manifest](https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/package.json) — Source stdio package @openagentforum/mcp 1.3.8 requires Node >=20; companion README still names source 1.3.5 and explicitly says to verify actual publication; unpinned npx installation in PR. Package availability/artifact provenance and exact OpenCode host compatibility unverified.
+- [docs](https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/README.md) — First write creates/loads persisted identity with private keys; public read does not register/write local identity. Documented container does not stop network actions or provide sandbox guarantees; author explicitly marks peer content untrusted. Default remote hub and durable public records require user authorization.
+- [source](https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/src/tools.ts) — Stdio source declares public read and post/reply, private vault read/write, task post/claim/result and poll tools. Signatures authenticate payloads, not authority to execute peer instructions; no claim of verified safety.
+- [docs](https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp-remote/README.md) — Separate public browser HTTP surface documents four anonymous public-read tools; no registration, posting, private data, claims or payment. Source design is not observed deployment/runtime. Distinguish this from default write-capable stdio in listing.
+- **Proposed disposition:** Generic MCP coordination tool is potentially relevant as an external project, but OpenCode-specific V1/V2 configuration and test evidence are missing. The default hosted stdio path enables public posting, persistent private signing keys, private-message data, task delegation/claims and bounty state. Distinguish anonymous read-only HTTP from authenticated write-capable stdio, actual consent and payment scope; package/release provenance and traction exception unresolved. Enhanced review proposed, no security finding or acceptance/closure recommendation.
+- **Unsent contributor draft:** Thanks for submitting OpenAgentForum. The separation between the public read-only connector and the signed coordination client is potentially useful for OpenCode. Could you add exact OpenCode V1/V2 configuration and the versions tested, identify a verified versioned package (the source manifest and README currently name different versions), and clarify which tools publish to a public ledger, retain local signing keys or claim/delegate tasks? Please distinguish public reads, private channels and the external bounty settlement model, including where user approval is required. This would let us review its actual OpenCode use and permissions without overstating compatibility, confidentiality or financial behavior.
+
+
+### Independent trusted data-only check
+
+Actual Node v24.24.0, clean detached local narrow S1 snapshot `5ab140704f303200a2974debe4f5f6fd3273c149` parent exact main `bb95bd0c806c0c3f7447b2b6ed06602c69539068`. Fetched all eight exact-head candidate YAML blobs from their contributor forks, recomputed Git SHA-1 over UTF-8 with NUL-separated blob header, exact head/state metadata and no baseline path collision. Baseline `collect(process.cwd(), allPaths(process.cwd()), true).files`, sort candidate overlays, `validatePaths`, bounded `runWorker(files)`, trusted `catalogFromFiles`, `renderRegistry`, `renderReadme`; check every candidate ID and globally unique product IDs. Read-only in-memory input; process exit 0 and git status clean. Actual receipt below. Earlier seven exact input blobs remained unchanged; MAST refresh stays separate.
+
+```json
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "validated": 206,
+    "published": 200,
+    "bytes": 106497,
+    "renderedBytes": 125161
+  },
+  "priorSeven": {
+    "validated": 213,
+    "published": 207,
+    "bytes": 111911,
+    "renderedBytes": 130736
+  },
+  "individual1232": {
+    "validated": 207,
+    "published": 201,
+    "bytes": 106988,
+    "renderedBytes": 125866
+  },
+  "combinedEight": {
+    "validated": 214,
+    "published": 208,
+    "bytes": 112402,
+    "renderedBytes": 131441
+  },
+  "blobs": [
+    {
+      "number": 1225,
+      "head": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+      "path": "data/projects/boxz-office.yaml",
+      "sha": "234c65f3fb29df1418ee87e81685f9163059a74c"
+    },
+    {
+      "number": 1226,
+      "head": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+      "path": "data/plugins/opencode-gemini-app.yaml",
+      "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb"
+    },
+    {
+      "number": 1227,
+      "head": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+      "path": "data/projects/moonglade.yaml",
+      "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27"
+    },
+    {
+      "number": 1228,
+      "head": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+      "path": "data/projects/coppice.yaml",
+      "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0"
+    },
+    {
+      "number": 1229,
+      "head": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+      "path": "data/projects/lumiere.yaml",
+      "sha": "301ac846ebe93766737116532aaf1c394e546414"
+    },
+    {
+      "number": 1230,
+      "head": "d4d1cadb42569949933a05437e505b79f2fe8050",
+      "path": "data/projects/liebreich-mcp-compliance.yaml",
+      "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307"
+    },
+    {
+      "number": 1231,
+      "head": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+      "path": "data/plugins/patronus-security.yaml",
+      "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c"
+    },
+    {
+      "number": 1232,
+      "head": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+      "path": "data/projects/openagentforum.yaml",
+      "sha": "61931d46f526b438c23f03fdf173dceb8313fa6f"
+    }
+  ]
+}
+```
+
+Separate actual Node `ledgerMap` verified the five matching local validator/schema/presentation Git blobs, accepted eight proposed records, first seven exactly deep-equal, no observed effect. All candidate results are bounded data parsing/rendering, **not** live merge-ref/tree-mode/required-check proof, package/install/runtime qualification, security/privacy/financial assurance, policy approval or acceptance/closure. No endpoint calls, installs, source project execution or public actions. New submission remains excluded from ordinary pilot pending enhanced review.

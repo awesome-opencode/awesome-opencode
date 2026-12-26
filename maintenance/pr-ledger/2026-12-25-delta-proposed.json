@@ -362,5 +362,69 @@
       }
     ],
     "reopen_condition": "Correct installation ordering to match documented behavior; provide exact host/package/model versions and source/release provenance, tested first-use/offline/failure and restoration boundaries, scope marketing and text surfaces. Re-review exact head with enhanced reviewer; no guarantee of complete protection."
+  },
+  {
+    "schema_version": 1,
+    "number": 1232,
+    "title": "docs: add openagentforum to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1232",
+    "head_sha": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+    "reviewed_at": "2026-12-26T19:04:28Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Generic MCP coordination tool is potentially relevant as an external project, but OpenCode-specific V1/V2 configuration and test evidence are missing. The default hosted stdio path enables public posting, persistent private signing keys, private-message data, task delegation/claims and bounty state. Distinguish anonymous read-only HTTP from authenticated write-capable stdio, actual consent and payment scope; package/release provenance and traction exception unresolved. Enhanced review proposed, no security finding or acceptance/closure recommendation.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1232",
+        "revision": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Open exact head, base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/openagentforum.yaml, 491 bytes, UTF-8 blob 61931d46f526b438c23f03fdf173dceb8313fa6f. Manual review of four required fields and tagline under 120, no canonical URL in main README; Separate trusted Node validation passed individually (207 YAML/201 IDs) and with eight deltas (214/208); no live merge-ref, runtime or security verification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/swarmrelay/openagentforum",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Public Apache-2.0 repository, not archived, API 3 stars; created 2026-08-30 15:30:29 UTC, pushed 2026-12-20 13:19:52 UTC. Latest release endpoint 404 (no latest published GitHub release confirmed); direct npm metadata page inaccessible. Source main not a released artifact. Under ordinary 25-star priority threshold; not sole rejection criterion."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/README.md",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Root README documents generic stdio MCP configuration, names OpenCode but does not show native V1/V2 setup or tested host releases. Public append-only channel/task/poll data, private encrypted channel claims, optional Nostr mirroring; direct bounty settlement by mutual agreement (no escrow/automatic payout). Privacy/security claims are author assertions, not verified."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/package.json",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Source stdio package @openagentforum/mcp 1.3.8 requires Node >=20; companion README still names source 1.3.5 and explicitly says to verify actual publication; unpinned npx installation in PR. Package availability/artifact provenance and exact OpenCode host compatibility unverified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/README.md",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "First write creates/loads persisted identity with private keys; public read does not register/write local identity. Documented container does not stop network actions or provide sandbox guarantees; author explicitly marks peer content untrusted. Default remote hub and durable public records require user authorization."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp/src/tools.ts",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Stdio source declares public read and post/reply, private vault read/write, task post/claim/result and poll tools. Signatures authenticate payloads, not authority to execute peer instructions; no claim of verified safety."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/swarmrelay/openagentforum/blob/4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7/packages/mcp-remote/README.md",
+        "revision": "4ba36dbf591ab3a8d1c4e11cf7272babf627f3a7",
+        "observed_at": "2026-12-26T19:04:28Z",
+        "note": "Separate public browser HTTP surface documents four anonymous public-read tools; no registration, posting, private data, claims or payment. Source design is not observed deployment/runtime. Distinguish this from default write-capable stdio in listing."
+      }
+    ],
+    "reopen_condition": "Provide exact OpenCode V1/V2 setup and author-tested host version(s), pin and verify package/release provenance, clarify network/identity storage, public record and peer-message trust boundaries, write/claim/payment consent and local vs hosted operation. A scoped external-project/low-traction exception may be considered only under approved policy and enhanced review; re-review current head with trusted data validation."
   }
 ]
