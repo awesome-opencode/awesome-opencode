@@ -1,0 +1,5 @@
+name: Liebreich EU Compliance & Security MCP
+repo: https://github.com/Liebreich-Software/liebreich-mcp-compliance
+homepage: https://liebreichsoftware.com/agents/
+tagline: MCP server & zero-dep CLI for XRechnung, NIS2/DORA KYB, CVE triage, GDPR, and WCAG audits.
+description: Remote Streamable HTTP MCP server (https://liebreichsoftware.com/api/v1/mcp) and zero-dependency npm stdio CLI (npx liebreich-mcp-compliance@1.4.6) exposing 14 deterministic compliance and security tools — XRechnung 3.0.2 / ZUGFeRD 2.3 validation, EN 16931 rule lookup, NIS2/DORA supplier KYB, CISA KEV/FIRST EPSS/NVD CVE triage, official EU VIES VAT/GLEIF LEI checks, GDPR tracker auditing, and WCAG 2.2 AA / BFSG checks. Works with OpenCode V1 and V2 MCP configs. MIT.
