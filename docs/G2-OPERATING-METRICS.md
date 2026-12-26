@@ -1,0 +1,59 @@
+# G2 operating metrics and recurring review — proposed
+
+**Internal maintainer checkpoint only, 26 December 2026.** Complements [roadmap](MAINTENANCE-ROADMAP.md), [New Year signoff](NEW-YEAR-MAINTAINER-SIGNOFF.md), and [reviewer kit](CONTRIBUTOR-TRANSITION-REVIEW-KIT.md). No automatic PR action, outreach, public report, policy activation or new reviewer permission. The existing read-only intake watch stays low-noise.
+
+## Current baseline and definitions
+
+Two non-atomic complete open-PR snapshots. Age is calendar elapsed UTC time from GitHub `created_at` to the stated checkpoint (days = seconds / 86,400), not time since last update. Only currently open rows are in the denominator; all creation dates present. The 19:10 UTC calculation uses the open-page observations made during the evening intake pass, not an atomic GitHub snapshot.
+
+| Metric | Dec 26 12:17 UTC | Dec 26 19:10 UTC |
+| --- | ---: | ---: |
+| Distinct observed open/unmerged PRs | 182 | 183 |
+| Original frozen identities / additions | 175 / 7 | 175 / 8 |
+| Median open age, days | 17.76 | 18.04 |
+| Oldest open, #427, days | 196.07 | 196.35 |
+| Age <7 days | 42 | 42 |
+| Age 7–<30 days | 85 | 86 |
+| Age 30–<90 days | 53 | 53 |
+| Age ≥90 days | 2 | 2 |
+| New IDs vs previous complete snapshot | #1230, #1231 | #1232 |
+| Changed heads vs previous current review targets | #1097 MAST (separate refresh) | None |
+| Disappeared original IDs / unexplained prior head mismatch | 0 / 0 after refresh | 0 / 0 |
+| Separate delta proposed dispositions | 1 unknown, 6 needs update | 1 unknown, 7 needs update |
+| Actual authorized/applied backlog closures reported in this project | None | None |
+
+The earlier baseline compared all 182 exact heads, including the one changed original #1097; its replacement-head review is separate and original remains immutable. Evening read independently compared prior 182 current review targets with 183 open metadata rows, one new only; it did not recertify every source. [Exact-head intake and actual trusted data results](pr-intake-delta-2026-12-25.md) distinguish candidate validation from live PR review and approval. #1202 was an authorized security merge, not a backlog closure. [Public closure outcome draft](PR-OUTCOMES-DRAFT.md) correctly contains no verified closure receipts.
+
+The <7-day age cohort is **not gross weekly intake**: closed/merged arrivals are excluded. Median queue age is **not time to first review**. Do not infer closures from disappearance; recheck individual PR state. Do not infer actual maintainer reviews/approvals from assistant source proposals, bot checks or mechanical validation.
+
+### Catalog coverage, independent of queue throughput
+
+Published registry 200 stable IDs, exact 200 assessed (review window Dec 24 20:18:40–21:03:47 UTC). V1 150 supported, 31 unsupported, 19 unknown; V2 144 supported, 22 unsupported, 34 unknown (37 unique identities unknown in at least one major). Lifecycle: 185 active, 2 archived, 1 superseded, 12 unknown. These are scoped source observations, not a contemporary runtime/security claim. Current V2 = 143 because lifecycle excludes one otherwise V2-supported historical entry; 112 dual links. Preserve actual 200-ID join. [Metadata semantics proposal](COMPATIBILITY-METADATA-PROPOSAL.md) explains why a host floor or generation cannot be inferred from legacy values.
+
+## Weekly operating receipt (minimal proposed routine)
+
+Use the existing twice-daily read-only watch to collect complete open-ID pages, exact head/base/state, start/end UTC, pagination/failed requests and count. Compare with prior complete immutable snapshot: new, changed head, absent/unverified, unchanged; for each new/changed target refresh exact metadata, source scope and candidate data-only validation where trusted and bounded. Keep historical evidence and newly proposed head separate, never mutate a frozen record. If duplicate pages, unavailable refs, mixed code or stale/unknown input, record re-review blocker rather than passing it. Do not run contributed code, trigger actions or access credentials.
+
+Once weekly record this small aggregate receipt in the roadmap or dated evidence file; keep meaningful differences, not repeated unchanged noise:
+
+| Metric | Exact denominator / method | If unavailable |
+| --- | --- | --- |
+| Current queue count, median and age buckets | All distinct currently observed open PR IDs; created-at UTC as above | Mark incomplete snapshot and suppress comparable delta |
+| Open additions/changed/absent/unchanged | Set comparison of consecutive complete captures; re-read absent PRs individually | Unknown if prior or current capture incomplete; not actual closure |
+| Gross arrivals during week | Every repository PR created in interval, including subsequently closed/merged; complete paginated creation history | Unknown (current open cohort is not substitute) |
+| New source proposals completed | Distinct exact `PR number + head SHA` with a new reviewed evidence packet, separated from simple metadata refresh and mechanical data validation | Unknown if review receipt missing |
+| Actual human first meaningful review latency | Complete human review/timeline data including closed/merged; define meaningful review with maintainers, not bot labels or timestamp proxies | Unknown until an agreed definition and complete events exist |
+| Actual reviewed/approved/applied throughput | Independent authorized transitions by date, exact PR/head and action receipt, separately count actual merges and closures; no proposed labels | Unknown if no reliable complete records, never equate to draft throughput |
+| Reviewer capacity/load | Opt-in maintainer/volunteer reported availability and completed scoped reviews; no contributor ranking | Unknown until agreed cadence and reporting |
+| Compatibility/evidence drift | Exact affected catalog IDs; unknown major slots, upstream release/source/owner change, old review flags as point-in-time observations | Unknown if source check incomplete; no automatic status flip |
+| Sensitive-report handling | Count verified, appropriately authorized private reports without contents, identities or technical details | Unknown until a verified private reporting mechanism exists |
+
+Open cohort metrics above are reproducible from the observed metadata and timestamp; this initial receipt does not establish true gross weekly arrivals, human review latency, maintained reviewer capacity or sensitive-report counts. Volunteers choose scoped evidence work; maintainers conduct/approve actual decisions. No performance target before the team agrees realistic review cadence and capacity.
+
+## Escalation and refresh
+
+- Host major changes trigger scoped re-review, not a blanket status flip. Upstream new releases, transfer/provenance changes, documented API or source-admission changes affect matching identities; release change alone proves neither compatibility nor incompatibility.
+- Prioritize actual broken links, specific data/permission/credential/financial/external-action boundaries and evidence drift. Review only affected IDs, retain historical source pins and distinguish source, author, runtime and package artifact evidence.
+- Report meaningful new findings, stuck policy/security gates or genuinely overdue items to the owner, not automatic actions. A complete source proposal is still not a maintainer disposition. Fair notice period, reviewer process, private reporting and all actual PR actions/publication require the separate agreed gates from the signoff.
+
+**Receipt scope:** historical 12:17 UTC metrics independently derived from complete read-only connector snapshot; 19:10 UTC metrics computed from 183 distinct paginated open records with valid creation timestamps and exact earlier-head comparison, using timestamp arithmetic only. No new code, schema or active workflow. No current throughput/capacity claim or user notification enacted by this document.
