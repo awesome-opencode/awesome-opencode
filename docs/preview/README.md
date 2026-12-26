@@ -7,6 +7,8 @@ A curated map of OpenCode integrations, with compatibility evidence alongside ea
 
 ## Find an integration
 
+**[Browse all entries in a compact list](browse.md)** — 200 internal links, grouped by compatibility and catalog kind. A text-first alternative to the full detail tables.
+
 | Collections | Count | What it means |
 | --- | ---: | --- |
 | [Current V2](current-v2.md) | 143 | Source-reviewed or runtime-tested support for a stated OpenCode V2 surface; not a guarantee of compatibility with every version or provider. |

@@ -7,12 +7,33 @@ const scope=(state='supported',level='source-reviewed',reason='Portable config o
 const registry=(id,type='plugins',data={})=>({type,productId:id,displayName:id,repoUrl:'https://example.com/'+id,tagline:'Plain summary',...data});
 const assessment=(r,v1=scope(),v2=scope(),life='active')=>({schema_version:1,type:r.type,product_id:r.productId,repo_url:r.repoUrl,reviewed_at:REVIEW,compatibility:{v1,v2},lifecycle:{state:life,reason:'Review network and permissions.',evidence:[source()]}});
 const idsOf=outputs=>[...outputs].filter(([f])=>f!=='README.md').flatMap(([,s])=>[...s.matchAll(/<br>\x60((?:plugins|projects|agents|themes|resources)\/[a-z0-9.-]+)\x60 \|/g)].map(m=>m[1])).sort();
+
+const browseTargets=outputs=>[...outputs.get('browse.md').matchAll(/\]\((current-v2|legacy-v1|unverified|archive)\.md#(catalog-[a-z0-9.-]+)\)/g)].map(m=>({page:m[1]+'.md',name:m[2]}));
+function verifyBrowse(outputs,reg){
+  const expected=reg.map(r=>'catalog-'+r.type+'-'+r.productId).sort();
+  const targets=browseTargets(outputs),names=targets.map(t=>t.name);
+  assert.equal(targets.length,reg.length);assert.equal(new Set(names).size,reg.length);assert.deepEqual(names.sort(),expected);
+  const anchors=[];
+  for(const page of ['current-v2.md','legacy-v1.md','unverified.md','archive.md']){
+    const found=[...outputs.get(page).matchAll(/<a name="(catalog-[a-z0-9.-]+)"><\/a>/g)].map(m=>m[1]);
+    anchors.push(...found);
+    assert.equal(found.length,idsOf(new Map([[page,outputs.get(page)]])).length);
+    assert.deepEqual(found.sort(),targets.filter(t=>t.page===page).map(t=>t.name).sort());
+  }
+  assert.deepEqual(anchors.sort(),expected);
+  assert.equal(idsOf(new Map([['browse.md',outputs.get('browse.md')]])).length,0);
+  assert.doesNotMatch(outputs.get('browse.md'),/^\|/m);
+  assert.doesNotMatch(outputs.get('browse.md'),/\]\(<?https?:\/\//);
+  assert.match(outputs.get('README.md'),/Browse all entries in a compact list\]\(browse.md\)/);
+}
 test('compact preview partitions exact identities, V1 lanes, author claims and archive precedence',()=>{
   const reg=[registry('dual'),registry('legacy'),registry('unknown-v2'),registry('unknown'),registry('archived'),registry('historic','projects'),registry('tested','themes'),registry('author','agents')];
   const rows=[assessment(reg[0]),assessment(reg[1],scope(),scope('unsupported')),assessment(reg[2],scope(),scope('unknown','unknown')),assessment(reg[3],scope('unknown','unknown'),scope('unknown','unknown')),assessment(reg[4],scope(),scope(),'archived'),assessment(reg[5],scope(),scope('unknown','unknown'),'archived'),assessment(reg[6],scope('unknown','unknown'),scope('supported','runtime-tested')),assessment(reg[7],scope('unknown','unknown'),scope('supported','author-claim'))];
   const byKey=new Map(reg.map(r=>[r.type+'/'+r.productId,'2026-12-24-fixture.json']));
   const result=renderPreview(reg,rows,AS_OF,byKey);
   assert.deepEqual(idsOf(result),reg.map(r=>r.type+'/'+r.productId).sort());
+  verifyBrowse(result,reg);
+  assert.match(result.get('browse.md'),/Current V2 candidates \(2\)[\s\S]*Legacy V1 — documented V2 incompatibility \(1\)[\s\S]*Legacy V1 — V2 unverified \(1\)[\s\S]*Unverified integrations \(2\)[\s\S]*Archive — historical V1 support \(1\)[\s\S]*Archive — other historical entries \(1\)/);
   assert.match(result.get('current-v2.md'),/plugins\/dual/);
   const dual=result.get('dual-v1-v2.md');
   assert.match(dual,/1 of 2 Current V2 candidates/);
@@ -39,6 +60,10 @@ test('compact preview uses literal output, safe HTTPS links and fixed relative e
   assert.match(s,/Notes &#91;draft&#93; &#124; &#60;b&#62;literal&#60;\/b&#62;/);
   assert.match(result.get('dual-v1-v2.md'),/Notes &#91;draft&#93; &#124; &#60;b&#62;literal&#60;\/b&#62;/);
   assert.doesNotMatch(result.get('dual-v1-v2.md'),/<b>|@reader/);
+  verifyBrowse(result,[r]);
+  assert.match(result.get('browse.md'),/Notes &#91;draft&#93; &#124; &#60;b&#62;literal&#60;\/b&#62;/);
+  assert.match(result.get('browse.md'),/Line one Line two &#124; &#91;words&#93;/);
+  assert.doesNotMatch(result.get('browse.md'),/<b>|@reader|\[words\]\(https/);
   assert.match(s,/Line one Line two &#124; &#91;words&#93;/);
   assert.doesNotMatch(s,/<b>|\[words\]\(https|@reader/);
   assert.match(s,/https:\/\/example.com\/guide\?a=1&amp;b=2/);
@@ -46,6 +71,8 @@ test('compact preview uses literal output, safe HTTPS links and fixed relative e
   assert.throws(()=>renderPreview([r],[a],AS_OF,new Map([['plugins/safe','../bad.json']])),/Invalid assessment filename/);
   assert.throws(()=>renderPreview([{...r,repoUrl:'http://example.com/safe'}],[a],AS_OF),/invalid registry identity/);
   assert.throws(()=>renderPreview([r],[a],'2026-12-23T12:00:00Z'),/after --as-of/);
+  const badIdentity=registry('bad\n');
+  assert.throws(()=>renderPreview([badIdentity],[assessment(badIdentity)],AS_OF),/Invalid preview anchor identity|invalid registry identity|invalid pattern/);
 });
 test('complete real preview is deterministic and exactly 200 stable IDs',()=>{
   const {registry:reg,assessments:rows,fileByKey,editionOverlays}=readInputs(ROOT);
@@ -53,7 +80,8 @@ test('complete real preview is deterministic and exactly 200 stable IDs',()=>{
   const result=renderPreview(reg,rows,AS_OF,fileByKey,editionOverlays);
   assert.deepEqual(idsOf(result),reg.map(x=>x.type+'/'+x.productId).sort());
   assert.equal(idsOf(result).length,200);
-  assert.equal([...result].length,7);
+  verifyBrowse(result,reg);
+  assert.equal([...result].length,8);
   const current=result.get('current-v2.md'),dual=result.get('dual-v1-v2.md');
   const targets=[...dual.matchAll(/\]\(current-v2\.md#(catalog-[a-z0-9.-]+)\)/g)].map(x=>x[1]);
   const anchors=[...current.matchAll(/<a name="(catalog-[a-z0-9.-]+)"><\/a>/g)].map(x=>x[1]);
@@ -91,6 +119,8 @@ test('edition overlays are identity-bound, evidence-bound and do not create cata
   assert.deepEqual(idsOf(output),['plugins/rename']);
   assert.match(output.get('current-v2.md'),/New &#91;name&#93; &#60;b&#62;edition&#60;\/b&#62;.*edition-guides.md#edition-plugins-rename/);
   assert.match(output.get('dual-v1-v2.md'),/New &#91;name&#93;.*current-v2.md#catalog-plugins-rename/);
+  assert.match(output.get('browse.md'),/New &#91;name&#93;.*current-v2.md#catalog-plugins-rename/);
+  verifyBrowse(output,[r]);
   assert.match(output.get('edition-guides.md'),/Old name[\s\S]*current-v2.md#catalog-plugins-rename/);
   assert.doesNotMatch(output.get('edition-guides.md'),/<b>/);
   assert.equal(idsOf(new Map([['edition-guides.md',output.get('edition-guides.md')]])).length,0);
@@ -129,7 +159,7 @@ test('preview CLI only writes fixed preview destinations and fails check on drif
   assert.equal(run(['--write','--as-of',AS_OF],root).registry,1);
   assert.equal(run(['--check','--as-of',AS_OF],root).assessments,1);
   assert.equal(fs.readFileSync(path.join(root,'README.md'),'utf8'),'published');
-  assert.deepEqual(fs.readdirSync(path.join(root,'docs','preview')).sort(),['README.md','archive.md','current-v2.md','dual-v1-v2.md','edition-guides.md','legacy-v1.md','unverified.md'].sort());
+  assert.deepEqual(fs.readdirSync(path.join(root,'docs','preview')).sort(),['README.md','archive.md','browse.md','current-v2.md','dual-v1-v2.md','edition-guides.md','legacy-v1.md','unverified.md'].sort());
   fs.appendFileSync(path.join(root,'docs','preview','README.md'),'drift');
   assert.throws(()=>run(['--check','--as-of',AS_OF],root),/Preview differs/);
   fs.writeFileSync(path.join(root,'maintenance','assessments','2026-12-24-duplicate.json'),JSON.stringify([a]));
