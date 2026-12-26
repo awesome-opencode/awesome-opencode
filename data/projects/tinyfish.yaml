@@ -1,0 +1,15 @@
+name: TinyFish
+repo: https://github.com/tinyfish-io/tinyfish-web-agent-integrations
+tagline: Web search, page fetch, and browser automation for OpenCode through the TinyFish MCP server
+description: >-
+  TinyFish gives OpenCode live web access. Add the hosted TinyFish MCP server with
+  `opencode mcp add tinyfish --url https://agent.tinyfish.ai/mcp` and sign in with OAuth.
+  It provides web search, page fetching as clean markdown, and a web agent that completes
+  multi-step tasks in a real browser. The repository collects TinyFish integrations,
+  plugins, and agent skills for OpenCode and other agent frameworks.
+homepage: https://docs.tinyfish.ai/mcp-integration
+tags:
+  - mcp
+  - web-search
+  - web-fetch
+  - browser-automation
