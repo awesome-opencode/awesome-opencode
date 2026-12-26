@@ -198,5 +198,62 @@
       }
     ],
     "reopen_condition": "Clarify supported host versions and transport, distinguish plan gate/worktrees from actual authorization and sandbox limits, scoped provider/data access, release provenance and permission handling; re-review exact head with trusted data validation and enhanced review before any listing decision."
+  },
+  {
+    "schema_version": 1,
+    "number": 1229,
+    "title": "docs: add Lumiere to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1229",
+    "head_sha": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+    "reviewed_at": "2026-12-26T04:41:28Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Strong relevant external review TUI/skill, not a native OpenCode plugin. Tagged source explicitly addresses V1/V2 permission migration, but exact tested host versions and paths are not independently established. Headless Auto approves OpenCode ACP permission requests; read-only is an application policy rather than verified OS confinement. Review source context/agent/provider boundaries, GitHub effects and package provenance; no malware finding or acceptance/closure recommendation.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1229",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+        "note": "Open exact-head sole new data/projects/lumiere.yaml, regular mode 100644, 507 bytes, UTF-8 blob 301ac846ebe93766737116532aaf1c394e546414. Separate trusted baseline validator passed 206 YAML/200 IDs, individually 207/201, five delta candidates combined 211/205, no exact collisions. Data-only validation, no upstream runtime."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/aduverger/lumiere/commit/f328b66273c504e3cbb483181ff3c51778930872",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "f328b66273c504e3cbb483181ff3c51778930872",
+        "note": "Public MIT repository, 44 stars on public page, unarchived; main commit Dec 25 21:02:50 UTC. Public releases start Nov 26 16:00:24 UTC, latest v0.4.11 Dec 25 16:30:50 UTC. Repository creation date unavailable; age threshold not verified. No exact canonical URL collision in published README/original ledger/previous delta."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/releases/tag/v0.4.11",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "abbf5c7280575d8d07e56e27ff681c3f662e490a",
+        "note": "Release tag resolves to observed source commit, GitHub Actions published release asset metadata present. Tag/release metadata is not independently matched uploaded artifact bytes or installed runtime; Cargo.toml names lumiere-cli version 0.4.11. Crates.io package contents not verified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/skill/mod.rs",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "abbf5c7280575d8d07e56e27ff681c3f662e490a",
+        "note": "Source installs embedded shared SKILL.md into ~/.agents/skills/lumiere or project .agents/skills/lumiere; agent discovery spans several products, differing existing file may be replaced. External CLI skill, no OpenCode plugin SDK."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/agent/acp.rs",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "abbf5c7280575d8d07e56e27ff681c3f662e490a",
+        "note": "Headless opencode acp adapter via stdio JSON-RPC; comments explicitly address V1 native permission vs V2 migrated permissions. No exact supported or tested host-version matrix. Auto permission handler returns true for OpenCode/Vibe; read-only policy checks are scoped, not verified isolation. No independent ACP runtime."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/agent/mod.rs",
+        "observed_at": "2026-12-26T04:41:28Z",
+        "revision": "abbf5c7280575d8d07e56e27ff681c3f662e490a",
+        "note": "Selected review context is sent to attached agent; model/provider onward data handling depends on host configuration. Tagged store.rs persists review data under XDG state; diff/github.rs uses gh GraphQL for PR review, including viewed-file sync. Review data/credentials/authorization and permission semantics before recommendation."
+      }
+    ],
+    "reopen_condition": "Provide exact tested V1/V2 host versions and supported terminal/ACP routes; disclose default Auto and read-only permission scope, review data storage/destinations and GitHub write boundaries, clarify release provenance, then re-review exact head with enhanced review. No request for real-account testing."
   }
 ]

@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the later checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the Dec 26 checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -65,3 +65,75 @@ Open exact head `3ef2843faed6a51e1ae31322ef1e26baf8670e57` (bahung1221), sole ad
 **Unsent draft:** Thanks for submitting Coppice. Your versioned OpenCode integration is useful. Could you include the specific V1/V2 versions and connector paths checked, and clarify the difference between plan approval and actual filesystem/tool authorization, including the current isolation limits? This would let us review the workflow and release provenance without overstating what is enforced.
 
 **Independent narrow S1 candidate validation:** actual Node v24.24.0, exact-main plus 31-path code-only allowlist verified against 255 Git blobs; all four exact delta YAMLs passed individually (207 inputs/201 published per candidate) and together (210 YAMLs/204 IDs). [Full receipt and immutable input hashes](S1-NARROW-ROLLOUT-MANIFEST.md). This supplements the earlier three-case receipt; not live merge-ref, required CI, project runtime, package provenance or safety verification. Actual trusted Node `ledgerMap` separately accepted all four expanded proposed records, with the first three deep-equal to the prior committed ledger and no observed effect. Combined four-case set is a bulk human-review lane. No closures, merges, contributor messages or publication.
+
+## 26 December 2026 — 04:43 UTC checkpoint: 180 open
+
+Fresh paginated open-PR metadata returned 180 unique records; all 175 frozen IDs and all four previous delta IDs retain their recorded head SHAs, and #1229 is the sole additional row. This is metadata re-observation, not fresh source or runtime review of the original 179 rows. Recheck exact head before any action.
+
+### #1229 — Lumiere (proposed; no action taken)
+- [Submission](https://github.com/awesome-opencode/awesome-opencode/pull/1229): open exact head `24dd9e51a90fd2779e300d9b0e35c7193eb93dd4`, target main `bb95bd0c806c0c3f7447b2b6ed06602c69539068`; aduverger submitted one regular data-only file `data/projects/lumiere.yaml` (mode 100644, 507 bytes, UTF-8 blob `301ac846ebe93766737116532aaf1c394e546414`). Trusted separate validator: 206 YAML / 200 catalog IDs baseline; Lumiere individually 207 / 201; five candidates combined 211 / 205, no exact duplicates. This is data validation only.
+- [Repository](https://github.com/aduverger/lumiere): MIT, unarchived, 44 stars on public repository page, main `f328b66273c504e3cbb483181ff3c51778930872` committed Dec 25 21:02:50 UTC. Earliest surfaced release v0.1.0 Nov 26 16:00:24 UTC; latest [v0.4.11](https://github.com/aduverger/lumiere/releases/tag/v0.4.11) on Dec 25 16:30:50 UTC. Repository creation timestamp unavailable; 30-day age gate unestablished (no rejection for age alone). Annotated tag resolves to `abbf5c7280575d8d07e56e27ff681c3f662e490a`; release asset metadata is published, not verified binary/package provenance. [Cargo.toml](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/Cargo.toml) identifies lumiere-cli 0.4.11; no install or artifact comparison.
+- External review CLI, not native plugin. [Embedded skill](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/skill/SKILL.md) and [setup source](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/skill/mod.rs) show shared home/project skill path and potential replacement of differing existing SKILL.md. [ACP implementation](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/agent/acp.rs) uses opencode acp over stdio and explicitly addresses V1/V2 config key migration; exact host versions and terminal-versus-ACP validation unestablished. Do not claim native V2 adapter or independent runtime support.
+- Enhanced review: [agent routing](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/agent/mod.rs) sends comments/selected code to the attached session, whose configured provider may receive it. [ACP path](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/agent/acp.rs) explicitly auto-approves OpenCode/Vibe permission requests in Auto mode; read-only is scoped policy, not demonstrated filesystem/network isolation. [Persistence](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/review/store.rs) retains threads under XDG state; [GitHub integration](https://github.com/aduverger/lumiere/blob/abbf5c7280575d8d07e56e27ff681c3f662e490a/src/diff/github.rs) can use authenticated gh, including viewed-file changes. Clarify scope and consent. No real accounts, installs, runs or sample code were executed.
+- Proposed disposition: needs_update / fix_submission, enhanced review. Useful tool, source evidence only; not acceptance, rejection, malware finding, or closure.
+- **Unsent contributor draft:** Thanks for submitting Lumiere. The terminal-based review workflow and built-in OpenCode skill look useful. Could you clarify which OpenCode V1 and V2 versions you have tested, both with terminal attachment and headless ACP, and document what review context is sent to the agent, what is stored locally, and what the default Auto/read-only permission modes allow? Please also identify the versioned release/install path and when authenticated GitHub actions occur. That would let us review this accurately as an external project without overstating compatibility or isolation.
+
+**Independent candidate-data receipt:** Local-only clean detached snapshot 5ab140704f303200a2974debe4f5f6fd3273c149, parent exact main bb95bd0c806c0c3f7447b2b6ed06602c69539068. Node v24.24.0. Source code trusted S1 narrow package; baseline data unmodified. GitHub PR metadata open, unmerged, main base exact, head 24dd9e51a90fd2779e300d9b0e35c7193eb93dd4, contributor repo aduverger/awesome-opencode. One changed file, 4 additions, zero deletions. Candidate YAML fetched exact head and Git blob independently recomputed from raw UTF-8; no contributor code, account, external service, install, or workflow execution.
+
+```json
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "validated": 206,
+    "published": 200,
+    "bytes": 106497,
+    "renderedBytes": 125161
+  },
+  "individual": {
+    "validated": 207,
+    "published": 201,
+    "bytes": 107004,
+    "renderedBytes": 125878
+  },
+  "combined": {
+    "validated": 211,
+    "published": 205,
+    "bytes": 109935,
+    "renderedBytes": 128964
+  },
+  "blobs": [
+    {
+      "number": 1225,
+      "head": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+      "path": "data/projects/boxz-office.yaml",
+      "sha": "234c65f3fb29df1418ee87e81685f9163059a74c"
+    },
+    {
+      "number": 1226,
+      "head": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+      "path": "data/plugins/opencode-gemini-app.yaml",
+      "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb"
+    },
+    {
+      "number": 1227,
+      "head": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+      "path": "data/projects/moonglade.yaml",
+      "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27"
+    },
+    {
+      "number": 1228,
+      "head": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+      "path": "data/projects/coppice.yaml",
+      "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0"
+    },
+    {
+      "number": 1229,
+      "head": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+      "path": "data/projects/lumiere.yaml",
+      "sha": "301ac846ebe93766737116532aaf1c394e546414"
+    }
+  ]
+}
+```
+
+This is mechanical trusted-data validation and rendering, not live merge ref verification, Git tree mode verification, required-check evidence, package installation, project runtime, security review, policy approval, or acceptance/closure. No remote writes/public actions. Actual Node v24.24.0 ledgerMap accepted all five proposed records after verifying five trusted validator/schema/presentation Git blob identities; exact first-four deep equality, no observed effects. Read-only in-memory inputs, no full suite rerun. All prior rows remain unchanged. No actual acceptance/closure, contributor communication, publication or workflow activation.
