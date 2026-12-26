@@ -1,0 +1,52 @@
+[
+  {
+    "schema_version": 1,
+    "number": 1097,
+    "title": "docs: add MAST to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1097",
+    "head_sha": "eb870b6c0d688bb8d57ac0b7aa2a99c470c95b01",
+    "reviewed_at": "2026-12-26T12:17:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Head-refresh supersedes only the current review target, not immutable original ledger. Shorter tagline is acceptable length, but both old/new entries advertise 20 servers while current source distinguishes 17 runnable servers plus four utility modules. V2 host support unknown; broad global bootstrap, shell/browser/data/provider routing and unpinned installer require scoped enhanced review. 3 stars below current priority threshold, policy/exception not decided. No actual closure or acceptance.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1097",
+        "revision": "eb870b6c0d688bb8d57ac0b7aa2a99c470c95b01",
+        "observed_at": "2026-12-26T12:17:00Z",
+        "note": "Open exact new head eb870b6c0d688bb8d57ac0b7aa2a99c470c95b01, updated Dec26 08:16:26 UTC; earlier original aab09d854419aae9d788110a94712d4b9721d6bd remains immutable. Sole added data/projects/mast.yaml regular mode 100644, 806 bytes, new blob ed487c75fe58436ffe9290c8434a27a3abb88e89 vs old 94624730ab918936ddf2610a32d915e24e443c9e. Old and current blobs fetched directly: only tagline changed; 20 count introduced there, body and install guidance unchanged. Connector PR base SHA c125252fe11f2021c58545e705d4f69d5c6092f0 differs from head of repository main bb95bd0c; require fresh base validation, no assumption. Independent synthetic overlay against trusted current main passed 207 YAML/201 IDs; no live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/m4stanuj/MAST",
+        "revision": "d3e86a12d5d2b9ce3d54a62325b18b41707e567f",
+        "observed_at": "2026-12-26T12:17:00Z",
+        "note": "Public MIT unarchived; API 3 stars, created May 10 18:14:42 UTC, pushed Dec 25 05:22:49 UTC. Latest official release v3.0 July 28 08:29:44 UTC; tag resolves 14f6da9aeded8dc40060b893612f02936737e17c. Main newer than latest release; live install path on main not artifact proof."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/m4stanuj/MAST/blob/d3e86a12d5d2b9ce3d54a62325b18b41707e567f/README.md",
+        "revision": "d3e86a12d5d2b9ce3d54a62325b18b41707e567f",
+        "observed_at": "2026-12-26T12:17:00Z",
+        "note": "Current README distinguishes 17 runnable local MCP servers + 4 utilities; 28 reusable skills. Default core profile includes file/shell/memory/task routing; other profiles add browser/network/security and media/tool behavior. Author documents backups, preview and uninstall, not independent rollback, safety or isolation verification."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/m4stanuj/MAST/blob/d3e86a12d5d2b9ce3d54a62325b18b41707e567f/bootstrap.py",
+        "revision": "d3e86a12d5d2b9ce3d54a62325b18b41707e567f",
+        "observed_at": "2026-12-26T12:17:00Z",
+        "note": "Source targets global ~/.config/opencode/opencode.json MCP config and skill folder. Explicit host/version evidence needed. No bootstrap execution, no tool use."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/m4stanuj/MAST/blob/d3e86a12d5d2b9ce3d54a62325b18b41707e567f/config/opencode.json",
+        "revision": "d3e86a12d5d2b9ce3d54a62325b18b41707e567f",
+        "observed_at": "2026-12-26T12:17:00Z",
+        "note": "Bundled template includes older singular plugin config and numerous external providers/plugins. V2-native floor, migration, exact package install provenance unknown. Unpinned network installation advertised; no recommendation to run."
+      }
+    ],
+    "reopen_condition": "Update claimed counts to match named immutable version, provide version-pinned inspectable installation instructions, exact tested V1/V2 host and config paths, scoped minimal profile data/tool/provider permission behavior and rollback results. Keep policy hold pending agreed traction exception and enhanced review. Re-read current head and base before applying any decision."
+  }
+]

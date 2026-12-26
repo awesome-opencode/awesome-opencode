@@ -255,5 +255,112 @@
       }
     ],
     "reopen_condition": "Provide exact tested V1/V2 host versions and supported terminal/ACP routes; disclose default Auto and read-only permission scope, review data storage/destinations and GitHub write boundaries, clarify release provenance, then re-review exact head with enhanced review. No request for real-account testing."
+  },
+  {
+    "schema_version": 1,
+    "number": 1230,
+    "title": "docs: add liebreich-mcp-compliance to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1230",
+    "head_sha": "d4d1cadb42569949933a05437e505b79f2fe8050",
+    "reviewed_at": "2026-12-26T12:15:56Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Enhanced review proposed: source distinguishes local invoice pre-check from a hosted MCP/stdio bridge, with credentials and paid checkout/claim tools. Release, registry manifest and CLI versions differ; OpenCode host versions unverified. Public traction/age below current priority threshold, not automatic rejection. No legal, privacy or security assurance.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1230",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "d4d1cadb42569949933a05437e505b79f2fe8050",
+        "note": "Open exact head; sole added data/projects/liebreich-mcp-compliance.yaml regular 100644, 748 bytes, blob 0eb0122c1856e18f2692ee6675fe0b17d1ecd307. Contributor discloses maintainer role. Independent trusted Node data-only validation passed individually (207 YAML/201 IDs) and with seven deltas (213/207); no merge-ref/runtime/security certification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e8a263806e82b81b5177601cbf7b70524bb88432",
+        "note": "Public MIT repository, unarchived; API 0 stars, created Nov 28 17:43:19 UTC, pushed Dec 26 06:16:37 UTC. Latest GitHub release v1.4.4 Dec 25 21:03:25 UTC. Current source e8a2638. Current priority threshold 25 stars/30d unmet; not sole rejection reason."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/README.md",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e8a263806e82b81b5177601cbf7b70524bb88432",
+        "note": "README distinguishes local pre-check, full remote validation, stdio remote bridge and HTTP endpoint; documented paid checkout, purchase-claim API key exchange and upgrades. Provider legal/security claims remain attributed, no independent verification."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/bin/liebreich.mjs",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e8a263806e82b81b5177601cbf7b70524bb88432",
+        "note": "Source delegates xrechnung-local to local validator; other paths use fetch, including MCP forwarding and invoice checks; configured key passed in authorization headers. Hosted service retention/enforcement is not established by client source."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/package.json",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e8a263806e82b81b5177601cbf7b70524bb88432",
+        "note": "CLI manifest 1.4.6, MIT, Node >=18, no dependency field. README registry label 1.4.4 versus server.json version/package entry 1.4.5. Published artifacts and live registry identity/version not verified; no actual OpenCode host runtime."
+      }
+    ],
+    "reopen_condition": "Scope local/remote paths and data/credential/paid-tool authorization; confirm compatible exact host versions/config, package/registry/release identity, client vs service source and evidence-backed eligibility exception if desired. Re-review exact head; enhanced review required."
+  },
+  {
+    "schema_version": 1,
+    "number": 1231,
+    "title": "docs: add patronus-security to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1231",
+    "head_sha": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+    "reviewed_at": "2026-12-26T12:15:56Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Enhanced review proposed: source has separate V1/V2 setup and text hooks, but submitted package order differs documented Security/Moderation before Privacy. Qualify raw/restored text paths, model retrieval/offline limits, exact package/host/release provenance and failure behavior; no complete protection claim.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1231",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+        "note": "Open exact head; sole added data/plugins/patronus-security.yaml regular 100644, 1228 bytes, blob 3722a1b64308162a6018faf5639ccd29cb0afd3c. Maintainer disclosure. Codex PR code review no findings at exact head, security review absent; not project runtime evidence. Independent trusted Node data-only validation passed individually (207 YAML/201 IDs) and with seven deltas (213/207); no merge-ref/runtime/security certification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/patronus-protect/patronus-security",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e393dd7a7928817542b3f6e787bb5f5fb1cb2b22",
+        "note": "Public MIT repository, unarchived; API 27 stars, created Jul 1 15:54:16 UTC, pushed Dec 25 20:02:52 UTC. Latest repo release v0.1.15 Nov 5 11:05:28 UTC; integration main source newer, not equivalent package release. Current priority age and star threshold met."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/README.md",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e393dd7a7928817542b3f6e787bb5f5fb1cb2b22",
+        "note": "Author documents V1 plugin/V2 plugins, Security and Moderation before Privacy, first-use Hugging Face model downloads, offline missing-model withheld claim, text attachments only. V2 toxic answers may remain visually streamed; notice is supplied to model. Submission orders Security/Privacy/Moderation instead."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/security/package.json",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e393dd7a7928817542b3f6e787bb5f5fb1cb2b22",
+        "note": "All three OpenCode manifests at source use version 0.1.0 and exports '.' and './server', ark-core ^0.2.2. Source manifest identity, not independently verified npm releases/artifacts or minimum host versions."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/privacy/README.md",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e393dd7a7928817542b3f6e787bb5f5fb1cb2b22",
+        "note": "Authors document originals held in session memory and restored into read/write/edit tools, not shell/web, old placeholders rejected after restart. Raw text processed locally before masking; configured downstream model route distinct from scanner. No independent failure/data-path test."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/.github/workflows/opencode.yml",
+        "observed_at": "2026-12-26T12:15:56Z",
+        "revision": "e393dd7a7928817542b3f6e787bb5f5fb1cb2b22",
+        "note": "CI definition builds local addon, runs typecheck/tests and dry-run package contents; source integration README describes fake-model V1/V2 e2e harness. No verified exact-host runtime, CI run, or artifact signature."
+      }
+    ],
+    "reopen_condition": "Correct installation ordering to match documented behavior; provide exact host/package/model versions and source/release provenance, tested first-use/offline/failure and restoration boundaries, scope marketing and text surfaces. Re-review exact head with enhanced reviewer; no guarantee of complete protection."
   }
 ]

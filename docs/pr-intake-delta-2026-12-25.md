@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the Dec 26 checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -137,3 +137,130 @@ Fresh paginated open-PR metadata returned 180 unique records; all 175 frozen IDs
 ```
 
 This is mechanical trusted-data validation and rendering, not live merge ref verification, Git tree mode verification, required-check evidence, package installation, project runtime, security review, policy approval, or acceptance/closure. No remote writes/public actions. Actual Node v24.24.0 ledgerMap accepted all five proposed records after verifying five trusted validator/schema/presentation Git blob identities; exact first-four deep equality, no observed effects. Read-only in-memory inputs, no full suite rerun. All prior rows remain unchanged. No actual acceptance/closure, contributor communication, publication or workflow activation.
+
+## 26 December 2026 — 12:16 UTC checkpoint: 182 open
+
+Fresh paginated open PR metadata returned 182 distinct records: 175 frozen IDs and seven additional IDs. Of the previously recorded 180 heads, 179 remain identical; #1097 MAST moved from `aab09d854419aae9d788110a94712d4b9721d6bd` to `eb870b6c0d688bb8d57ac0b7aa2a99c470c95b01`. Its [separate head-refresh packet](pr-head-refresh-2026-12-26.md) supersedes review of the old head for future decisions without modifying the frozen record. Two new submissions, #1230 and #1231, are the sole additions. Independent per-PR re-observation also confirmed 182 open/unmerged and the same sole changed head; metadata calls were non-atomic. Recheck exact heads before action.
+
+## #1230 — Liebreich EU Compliance MCP
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1230) — Open exact head; sole added data/projects/liebreich-mcp-compliance.yaml regular 100644, 748 bytes, blob 0eb0122c1856e18f2692ee6675fe0b17d1ecd307. Contributor discloses maintainer role. Independent data validation passed; receipt below.
+- [repository-metadata](https://github.com/Liebreich-Software/liebreich-mcp-compliance) — Public MIT repository, unarchived; API 0 stars, created Nov 28 17:43:19 UTC, pushed Dec 26 06:16:37 UTC. Latest GitHub release v1.4.4 Dec 25 21:03:25 UTC. Current source e8a2638. Current priority threshold 25 stars/30d unmet; not sole rejection reason.
+- [docs](https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/README.md) — README distinguishes local pre-check, full remote validation, stdio remote bridge and HTTP endpoint; documented paid checkout, purchase-claim API key exchange and upgrades. Provider legal/security claims remain attributed, no independent verification.
+- [source](https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/bin/liebreich.mjs) — Source delegates xrechnung-local to local validator; other paths use fetch, including MCP forwarding and invoice checks; configured key passed in authorization headers. Hosted service retention/enforcement is not established by client source.
+- [source](https://github.com/Liebreich-Software/liebreich-mcp-compliance/blob/e8a263806e82b81b5177601cbf7b70524bb88432/package.json) — CLI manifest 1.4.6, MIT, Node >=18, no dependency field. README registry label 1.4.4 versus server.json version/package entry 1.4.5. Published artifacts and live registry identity/version not verified; no actual OpenCode host runtime.
+- Proposed: Enhanced review proposed: source distinguishes local invoice pre-check from a hosted MCP/stdio bridge, with credentials and paid checkout/claim tools. Release, registry manifest and CLI versions differ; OpenCode host versions unverified. Public traction/age below current priority threshold, not automatic rejection. No legal, privacy or security assurance.
+- **Unsent draft:** Thanks for submitting Liebreich and disclosing your maintainer role. The local invoice pre-check and MCP access are useful distinct paths. Could you clarify in the listing which operations run purely locally, which forward documents/metadata to the hosted service, and how data retention, access keys and paid-tool approval work? Please reconcile the 1.4.4 release/README registry label, 1.4.5 registry manifest and 1.4.6 CLI version, link exact OpenCode V1/V2 config and tested versions, and distinguish the MIT client from the hosted service. This will help us review the entry accurately without treating the tools as a verified compliance assurance.
+
+## #1231 — Patronus Security
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1231) — Open exact head; sole added data/plugins/patronus-security.yaml regular 100644, 1228 bytes, blob 3722a1b64308162a6018faf5639ccd29cb0afd3c. Maintainer disclosure. Codex PR code review no findings at exact head, security review absent; not project runtime evidence. Independent data validation passed; receipt below.
+- [repository-metadata](https://github.com/patronus-protect/patronus-security) — Public MIT repository, unarchived; API 27 stars, created Jul 1 15:54:16 UTC, pushed Dec 25 20:02:52 UTC. Latest repo release v0.1.15 Nov 5 11:05:28 UTC; integration main source newer, not equivalent package release. Current priority age and star threshold met.
+- [docs](https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/README.md) — Author documents V1 plugin/V2 plugins, Security and Moderation before Privacy, first-use Hugging Face model downloads, offline missing-model withheld claim, text attachments only. V2 toxic answers may remain visually streamed; notice is supplied to model. Submission orders Security/Privacy/Moderation instead.
+- [source](https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/security/package.json) — All three OpenCode manifests at source use version 0.1.0 and exports '.' and './server', ark-core ^0.2.2. Source manifest identity, not independently verified npm releases/artifacts or minimum host versions.
+- [docs](https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/integrations/opencode/privacy/README.md) — Authors document originals held in session memory and restored into read/write/edit tools, not shell/web, old placeholders rejected after restart. Raw text processed locally before masking; configured downstream model route distinct from scanner. No independent failure/data-path test.
+- [source](https://github.com/patronus-protect/patronus-security/blob/e393dd7a7928817542b3f6e787bb5f5fb1cb2b22/.github/workflows/opencode.yml) — CI definition builds local addon, runs typecheck/tests and dry-run package contents; source integration README describes fake-model V1/V2 e2e harness. No verified exact-host runtime, CI run, or artifact signature.
+- Proposed: Enhanced review proposed: source has separate V1/V2 setup and text hooks, but submitted package order differs documented Security/Moderation before Privacy. Qualify raw/restored text paths, model retrieval/offline limits, exact package/host/release provenance and failure behavior; no complete protection claim.
+- **Unsent draft:** Thanks for submitting Patronus and disclosing your maintainer role. Your first-use model download caveat is helpful. Please align the listing's combined setup with the upstream documented Security → Moderation → Privacy order, identify exact published package and model versions plus tested OpenCode V1/V2 versions, and scope the claims to the documented text surfaces and failure handling. In particular, distinguish local scanning from first-use network access, V2 moderation notices after streaming, and restoring originals into permitted file-tool calls. We would like to review those boundaries and artifact provenance accurately before describing the protection.
+
+No installs, endpoint calls, public PR action, legal/security assurance or independent runtime validation.
+
+### Independent mechanical receipt
+
+Local-only clean detached snapshot 5ab140704f303200a2974debe4f5f6fd3273c149, parent exact main bb95bd0c806c0c3f7447b2b6ed06602c69539068. Node v24.24.0. Both #1230 and #1231 connector metadata returned open/unmerged, base main exact, each one added regular YAML path (patch respectively +5 and +29 lines, zero deletions; Git tree mode not independently verified). #1097 refresh separately open/unmerged, connector base main SHA c125252fe11f2021c58545e705d4f69d5c6092f0 differs from trusted current main: synthetic candidate-only result, not exact live merge evidence. New head sole YAML +12 lines, zero deletions. Do not mix into seven-delta count. Mutable remote installer commands and broad bootstrap permissions in #1097 text are not executed; require separate enhanced review.
+
+Reproduce in trusted snapshot: collect baseline via `collect(process.cwd(),allPaths(process.cwd()),true).files` from scripts/maintenance/intake.cjs, fetch exact head YAML bytes for candidates below. Verify each Git blob SHA1 using proper NUL-terminated blob header; assert no baseline path collision. For baseline, prior five, each new candidate individually, seven combined, and #1097 separately: sort candidate-overlay files; `validatePaths(files.map(f=>f.path),true)`, `runWorker(files)`, `catalogFromFiles(files)` from scripts/utils/catalog.js, `renderRegistry(catalog)`, `renderReadme(catalog)`. Assert unique registry product IDs and presence of each candidate. Duplicate canonical repository identities fail catalogFromFiles. Read-only in-memory overlay; Node exit 0 and git status clean. Prior five exact data inputs and blobs unchanged.
+
+```json
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "validated": 206,
+    "published": 200,
+    "bytes": 106497,
+    "renderedBytes": 125161
+  },
+  "priorFive": {
+    "validated": 211,
+    "published": 205,
+    "bytes": 109935,
+    "renderedBytes": 128964
+  },
+  "individual1230": {
+    "validated": 207,
+    "published": 201,
+    "bytes": 107245,
+    "renderedBytes": 126113
+  },
+  "individual1231": {
+    "validated": 207,
+    "published": 201,
+    "bytes": 107725,
+    "renderedBytes": 125981
+  },
+  "combinedSeven": {
+    "validated": 213,
+    "published": 207,
+    "bytes": 111911,
+    "renderedBytes": 130736
+  },
+  "separateRefresh1097": {
+    "validated": 207,
+    "published": 201,
+    "bytes": 107303,
+    "renderedBytes": 125823
+  },
+  "blobs": [
+    {
+      "number": 1225,
+      "head": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+      "path": "data/projects/boxz-office.yaml",
+      "sha": "234c65f3fb29df1418ee87e81685f9163059a74c"
+    },
+    {
+      "number": 1226,
+      "head": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+      "path": "data/plugins/opencode-gemini-app.yaml",
+      "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb"
+    },
+    {
+      "number": 1227,
+      "head": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+      "path": "data/projects/moonglade.yaml",
+      "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27"
+    },
+    {
+      "number": 1228,
+      "head": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+      "path": "data/projects/coppice.yaml",
+      "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0"
+    },
+    {
+      "number": 1229,
+      "head": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+      "path": "data/projects/lumiere.yaml",
+      "sha": "301ac846ebe93766737116532aaf1c394e546414"
+    },
+    {
+      "number": 1230,
+      "head": "d4d1cadb42569949933a05437e505b79f2fe8050",
+      "path": "data/projects/liebreich-mcp-compliance.yaml",
+      "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307"
+    },
+    {
+      "number": 1231,
+      "head": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+      "path": "data/plugins/patronus-security.yaml",
+      "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c"
+    },
+    {
+      "number": 1097,
+      "head": "eb870b6c0d688bb8d57ac0b7aa2a99c470c95b01",
+      "path": "data/projects/mast.yaml",
+      "sha": "ed487c75fe58436ffe9290c8434a27a3abb88e89"
+    }
+  ]
+}
+```
+
+This is bounded data parsing and rendering only. No live merge ref/tree-mode/required-check, installation, project runtime, security certification, legal/compliance validation, remote server calls, model downloads, provider calls, approval or acceptance/closure. #1230 remote compliance claims need enhanced data/transport and scope review, not legal certification. #1231 intercepts sensitive contexts and commands and claims local inference with first-use model downloads; validate version/package/artifact boundaries before recommending. All public states untouched.
+
+Actual Node v24.24.0 ledgerMap verified five trusted validator/schema/presentation Git blob identities, independently accepted seven delta proposals and one separate #1097 refreshed record; original five delta records exactly deep-equal, original #1097 head preserved, no duplicate identity or observed effect. Read-only in-memory inputs, no fresh full-suite claim. No observed effects or public action.
