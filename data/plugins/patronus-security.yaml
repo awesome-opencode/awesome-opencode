@@ -1,0 +1,29 @@
+name: Patronus Security
+repo: https://github.com/patronus-protect/patronus-security
+tagline: Prompt injection checks, PII and secret redaction, and moderation, on your own CPU
+description: >-
+  Three plugins for OpenCode V1 and V2 that run local models and rules, without an API key.
+  Security withholds prompt injections in messages, files and tool results, and blocks or asks about dangerous shell commands.
+  Privacy masks personal data and secrets before the model reads them, and puts the real values back in file edits.
+  Moderation withholds toxic and harmful messages. Each package can be installed on its own.
+scope:
+  - global
+  - project
+tags:
+  - security
+  - prompt-injection
+  - pii
+  - secrets
+  - redaction
+  - moderation
+homepage: https://github.com/patronus-protect/patronus-security/tree/main/integrations/opencode
+installation: |
+  Add the packages you want to `opencode.json`.
+
+  OpenCode V1:
+
+  ```json
+  { "plugin": ["@patronus-protect/opencode-security-prompt-injection", "@patronus-protect/opencode-privacy-pii-redaction", "@patronus-protect/opencode-moderation"] }
+  ```
+
+  OpenCode V2 uses `"plugins"` with the same list. Security and Moderation download their models from Hugging Face on first use.
