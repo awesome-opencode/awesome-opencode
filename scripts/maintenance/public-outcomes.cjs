@@ -93,20 +93,37 @@ function collect(input){
     if(r.head_sha!==e.head_sha||p.head_sha!==e.head_sha||r.decision!==e.decision||r.reason_code!==e.reason_code)continue;
     if(e.public_review.reason_code==='duplicate_pr'&&!r.evidence.some(x=>x.kind==='duplicate-pr'&&x.url==='https://github.com/'+REPO+'/pull/'+e.public_review.duplicate_of_pr))continue;
     if(p.last_event_id!==e.event_id||p.actor!==e.actor||time(p.closed_at)!==time(e.occurred_at))continue;
-    if(events.length>1&&time(r.reviewed_at)<time(events.at(-2).occurred_at))continue;
+    if(events.length>1&&time(r.reviewed_at)<=time(events.at(-2).occurred_at))continue;
     if(!different(s.observer,e.actor)||time(e.verified_at)>observed||time(r.reviewed_at)>time(e.occurred_at)||time(r.observed_effect.observed_at)<time(e.occurred_at)||time(r.observed_effect.observed_at)>observed||time(e.public_review.approved_at)>observed)continue;
     // Only public fields cross this boundary. Actor is an independently
     // observed public GitHub login; approval and verifier identities stay private.
     rows.push({number:n,actor:e.actor,closed_at:e.occurred_at,reason_code:e.public_review.reason_code,...(e.public_review.reason_code==='duplicate_pr'?{duplicate_of_pr:e.public_review.duplicate_of_pr}:{})});
   }
-  return rows.sort((a,b)=>a.number-b.number);
+  return withholdDuplicateCycles(rows).sort((a,b)=>a.number-b.number);
+}
+// A circular duplicate reference is not a valid public rationale. Work on
+// eligible closure candidates only; withhold both cycle members and any
+// candidate chain leading into the cycle. Iterative traversal is bounded by
+// the validated row count; no recursion or inference about an absent target.
+function withholdDuplicateCycles(rows){
+  const edges=new Map(rows.filter(r=>r.duplicate_of_pr!==undefined).map(r=>[r.number,r.duplicate_of_pr]));
+  const blocked=new Map();
+  for(const start of edges.keys()){
+    const trail=[],seen=new Set();let n=start;
+    while(edges.has(n)&&!blocked.has(n)&&!seen.has(n)){
+      trail.push(n);seen.add(n);n=edges.get(n);
+    }
+    const cycle=seen.has(n)||blocked.get(n)===true;
+    for(const k of trail)blocked.set(k,cycle);
+  }
+  return rows.filter(r=>blocked.get(r.number)!==true);
 }
 function render(input){
   const rows=collect(input),lines=['# Draft closed-submission outcome ledger','','DRAFT ONLY — manually review before public release. Current closed outcomes supported by supplied independent observations as of '+input.as_of+'. No proposed decision is shown as closed.',''];
   if(!rows.length)lines.push('_No eligible verified closed outcomes in the supplied records._','');
   for(const r of rows){
     const [decision,reason,,route]=TEMPLATES[r.reason_code];
-    lines.push('## '+prLink(r.number),'','- Closed: '+literal(r.closed_at)+' (UTC)','- Recorded closure actor: '+literal(r.actor),'- Disposition: '+literal(decision),'- Reason: '+literal(reason)+(r.duplicate_of_pr?' See '+prLink(r.duplicate_of_pr)+'.':''),'- Re-review: '+literal(route),'');
+    lines.push('## '+prLink(r.number),'','- Closed: '+literal(r.closed_at)+' (UTC)','- Recorded closure actor: '+literal(r.actor),'- Disposition: '+literal(decision),'- Reason: '+literal(reason)+(r.duplicate_of_pr?' Recorded duplicate reference: '+prLink(r.duplicate_of_pr)+'; current target state is not asserted.':''),'- Re-review: '+literal(route),'');
   }
   return lines.join('\n')+'\n';
 }

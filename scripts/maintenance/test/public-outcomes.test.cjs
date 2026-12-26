@@ -50,7 +50,35 @@ test('a new close after reopening requires fresh review and exact newest event',
   const e=structuredClone(f.events[0]);e.head_sha=LATER;e.event_id='102';e.occurred_at='2026-12-25T11:00:00Z';e.verified_at='2026-12-25T11:01:00Z';e.public_review.approved_at='2026-12-25T11:02:00Z';f.events.push(e);
   f.snapshot.observed_at=f.as_of='2026-12-25T12:00:00Z';f.snapshot.pull_requests[0]={number:1,head_sha:LATER,state:'closed',last_event_id:'102',closed_at:e.occurred_at,actor:e.actor};
   f.ledger[0].head_sha=LATER;f.ledger[0].observed_effect.observed_at=e.verified_at;
-  noRows(f);f.ledger[0].reviewed_at=T4;assert.equal(collect(f).length,1);assert.equal(f.events.length,3);
+  noRows(f);f.ledger[0].reviewed_at=T3;noRows(f);f.ledger[0].reviewed_at=T4;assert.equal(collect(f).length,1);assert.equal(f.events.length,3);
+});
+function duplicateGraph(edges){
+  const f=fixture();f.ledger=[];f.events=[];f.snapshot.pull_requests=[];
+  for(const [n,target] of edges){
+    const row=fixture(),r=row.ledger[0],e=row.events[0],p=row.snapshot.pull_requests[0];
+    const url='https://github.com/'+REPO+'/pull/'+n;
+    r.number=n;r.pr_url=url;r.observed_effect.url=url;
+    r.evidence[0].url='https://github.com/'+REPO+'/pull/'+target;
+    e.number=n;e.event_id=String(100+n);e.public_review.duplicate_of_pr=target;
+    p.number=n;p.last_event_id=e.event_id;
+    f.ledger.push(r);f.events.push(e);f.snapshot.pull_requests.push(p);
+  }
+  return f;
+}
+test('duplicate reference cycles and chains feeding cycles are withheld, including longer cycles',()=>{
+  noRows(duplicateGraph([[1,2],[2,1]]));
+  const f=duplicateGraph([[4,1],[1,2],[2,3],[3,1],[5,6]]);
+  assert.deepEqual(collect(f).map(r=>r.number),[5]);
+  const before=JSON.stringify(f);const out=render(f);
+  assert.match(out,/## \[#5\]/);assert.doesNotMatch(out,/## \[#[1-4]\]/);
+  assert.equal(JSON.stringify(f),before);
+  assert.equal(render(f),render({...f,ledger:[...f.ledger].reverse(),events:[...f.events].reverse(),snapshot:{...f.snapshot,pull_requests:[...f.snapshot.pull_requests].reverse()}}));
+});
+test('noncyclic duplicate chains remain eligible; destination status is not inferred',()=>{
+  const f=duplicateGraph([[1,2],[2,3]]);
+  assert.deepEqual(collect(f).map(r=>r.number),[1,2]);
+  const out=render(f);assert.match(out,/Recorded duplicate reference: \[#3\].*current target state is not asserted/);
+  assert.doesNotMatch(out,/surviving|still open/);
 });
 test('duplicate identities, chronology conflicts and invalid fields fail closed',()=>{
   const bad=[
