@@ -465,6 +465,15 @@ sync and targeted validation checks, and helps keep repo knowledge branch-local 
 </details>
 
 <details>
+  <summary><b>narcolepsy</b> <img src="https://badgen.net/github/stars/Koreprobro/narcolepsy" height="14"/> - <i>KV-cache parking and GPU waves for local llama.cpp</i></summary>
+  <blockquote>
+    For OpenCode on local llama.cpp: parks each session's KV cache to disk before its slot goes elsewhere and restores it in seconds on return — no minutes-long re-prefill when several chats share one GPU. The same mechanism hands the whole pool to heavy GPU work as waves: the chat AI queues plain shell jobs (sd-cli renders, ComfyUI runs, python scripts) with card counts, the chat model unloads, jobs run on exclusive cards, then everyone wakes up warm mid-sentence. Single self-contained index.ts, no dependencies; a gpu_wave tool in chat and narcolepsyctl in the terminal.
+    <br><br>
+    <a href="https://github.com/Koreprobro/narcolepsy">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
   <summary><b>Neuralyzer</b> <img src="https://badgen.net/github/stars/gintasz/neuralyzer" height="14"/> - <i>Easier Ralph loop inside harness</i></summary>
   <blockquote>
     Allow agent to wipe its own session context and re-run the first message. This allows easier and more ergonomic Ralph loop engineering.
