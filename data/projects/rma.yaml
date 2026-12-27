@@ -1,0 +1,14 @@
+name: RMA
+repo: https://github.com/morewebs/RMA
+tagline: Run OpenCode on your own machines and steer it from desktop, browser or Android
+description: >-
+  Desktop, web and Android workspace that drives the OpenCode server on your own computers (OpenCode V1 and V2).
+  Answer OpenCode's approvals and questions from another device over an end-to-end encrypted relay you can self-host,
+  and let an OpenCode chat start workers in Claude Code, Codex or other coding apps, each in its own git worktree
+  if you want one. Signing in to extra ChatGPT accounts for OpenCode needs OpenCode 2.0.20 or later. MPL-2.0. There is no iPhone app yet.
+homepage: https://rma.sh
+tags:
+  - desktop
+  - android
+  - remote
+  - orchestration
