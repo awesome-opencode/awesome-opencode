@@ -1,6 +1,6 @@
 # Awesome OpenCode — maintainership roadmap
 
-**Last updated:** 2026-12-27 13:03 UTC
+**Last updated:** 2026-12-27 19:02 UTC
 **Working branch:** [maintenance/v2-catalog-triage](https://github.com/awesome-opencode/awesome-opencode/tree/maintenance/v2-catalog-triage)  
 **Owner:** Lucas / current maintainers; Dot is a research, engineering and triage assistant, not the sole decision-maker.  
 **Goal:** Make Awesome OpenCode a trustworthy, current and sustainable discovery resource without deleting the useful history or punishing people for the existing backlog.
@@ -363,3 +363,7 @@ Independent review found two fail-closed issues in the inactive public outcome d
 ### 27 December — readiness evidence correction
 
 Current signoff links current branch roadmap rather than historical test snapshot; retain exact historical 124/124 and narrow 118/118 receipts. [C4 rendered-navigation receipt](C4-RENDERED-NAVIGATION-RECEIPT.md) now distinguishes the earlier table overflow and actual compact desktop DOM verification at 2ec563c0: 200 href-to-anchor targets, 23 heading IDs, zero tables, width 929/929 CSS pixels, home navigation both directions. Phone viewport, fragment-scroll, keyboard/screen-reader, live downstream and maintainers' publication gate remain pending. [Pilot matrix](NEW-YEAR-PILOT-MATRIX.md) five exact open heads unchanged; connector base SHAs differ from current main, so previous trusted data overlays are not live merge/ref/CI qualification. No approval, public actions, catalog/workflow change or new tests claimed.
+
+### 27 December — existing-list inactivity policy clarification (proposed decision)
+
+Primary evidence: Rhighs-authored [#1020](https://github.com/awesome-opencode/awesome-opencode/pull/1020), merged 3 November 08:37 UTC, amended the existing-list inactivity rule from six months to 90 days. The PR reports 38 removals (1 archived, 2 dead links, 1 duplicate, 34 inactivity); full changed-file pagination independently confirms 38 removed data YAMLs, plus README, contributing.md and registry changes. [Exact current main contributing.md lines 48–64](https://github.com/awesome-opencode/awesome-opencode/blob/bb95bd0c806c0c3f7447b2b6ed06602c69539068/contributing.md#L48-L64) separately sets recent activity for incoming PRs and removal of existing entries with no commits for 90 days. The 15 >90-day default-source-head flags from the December 25 audit are provisionally retained in the unchanged preview; default-head age is not all-branch activity proof. **Pending maintainer choice:** retain the existing-list removal rule as written (recheck actual repository activity and each individual case), or explicitly approve a reviewed legacy-retention exception with documented evidence and re-review criteria. This is separate from 25-star/30-day new-intake priority or eligibility changes. [Signoff](NEW-YEAR-MAINTAINER-SIGNOFF.md) now surfaces that choice. No policy amendment, deletion, status change, publication, outreach or workflow action authorized or taken; historical evidence remains unchanged.
