@@ -1,0 +1,4 @@
+name: A1 Lane MCP
+repo: https://github.com/a1lane/a1lane-mcp
+tagline: Remote OAuth 2.1 MCP server for verified social publishing across 12 platforms plus 5 community connectors.
+description: Hosted Streamable HTTP MCP server (https://a1lane.ai/mcp/v1, OAuth 2.1 + PKCE S256) with 19 tools to draft, schedule, publish, and verify social media posts and video across 12 platforms plus 5 community connectors, returning per-destination delivery receipts. Works with any MCP-compatible client including OpenCode. Documentation at https://docs.a1lane.ai/mcp/overview. Free plan includes 3 connected accounts ($0).
