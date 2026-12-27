@@ -1,0 +1,17 @@
+name: Wireseal
+repo: https://github.com/arshiaxbt/wireseal
+homepage: https://wireseal.dev/guides/free-opencode-api
+tagline: Open-source gateway pooling zero-card free AI tiers with Ed25519 receipts
+description: >-
+  Self-hostable OpenAI- and Anthropic-compatible AI gateway (AGPL-3.0 server, Apache-2.0 SDKs & CLI)
+  built for coding agents including OpenCode. Run `npx wireseal-verify init --key wsl_live_...` to
+  configure OpenCode with automatic 429/402 failover (`wireseal/never-stop`), fail-closed zero-data-retention
+  (`:zdr`), RAM-only secret redaction (`:redact`), and offline-verifiable Ed25519 + C2SP Merkle receipts.
+  Supports 0% BYOK markup across recurring zero-card free providers and Streamable HTTP MCP (`/mcp`).
+tags:
+  - gateway
+  - free-tier
+  - mcp
+  - privacy
+  - zdr
+  - failover
