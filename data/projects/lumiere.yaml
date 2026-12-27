@@ -1,0 +1,4 @@
+name: Lumiere
+repo: https://github.com/aduverger/lumiere
+tagline: Review diffs in the terminal, comment on any line, and discuss changes with OpenCode right inside the diff
+description: Review diffs in the terminal, comment on any line, and discuss changes with your coding agent right inside the diff. Includes a built-in OpenCode skill (`lumiere skill setup`), hunks-only default view, multi-repo workspaces, Git and Jujutsu support, and GitHub PR review.
