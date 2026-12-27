@@ -1,0 +1,10 @@
+name: Kaeso
+repo: https://github.com/logicplanes/kaeso
+tagline: Self-hosted gateway OpenCode can use as a provider
+description: OpenCode 1 and 2 can use a self-hosted Kaeso install as an OpenAI-compatible provider, with the project's models and a key written by kaeso setup opencode.
+homepage: https://docs.kaeso.app/coding-agents/opencode
+tags:
+  - gateway
+  - routing
+  - provider
+  - observability
