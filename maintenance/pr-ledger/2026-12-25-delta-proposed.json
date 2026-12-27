@@ -426,5 +426,140 @@
       }
     ],
     "reopen_condition": "Provide exact OpenCode V1/V2 setup and author-tested host version(s), pin and verify package/release provenance, clarify network/identity storage, public record and peer-message trust boundaries, write/claim/payment consent and local vs hosted operation. A scoped external-project/low-traction exception may be considered only under approved policy and enhanced review; re-review current head with trusted data validation."
+  },
+  {
+    "schema_version": 1,
+    "number": 1234,
+    "title": "docs: add Atomic Mail to projects for email testing in OpenCode",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1234",
+    "head_sha": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+    "reviewed_at": "2026-12-27T12:58:38Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "A specific test-inbox integration is useful and author disclosure/test limits are strong; it is not yet in upstream main/release. OpenCode 1.19.6 loaded command and detected OAuth per author, no authenticated runtime; V2 unknown. Enhanced review of mailbox data exposure, hosted scope and authorization, and exact merged/published documentation. No action or security assurance.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1234",
+        "revision": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Open exact head/base bb95bd0c. Single added regular 100644 data/projects/atomic-mail.yaml, 468 bytes blob a49829a2b4615216957103313eae3b0e95c7cb07. Contributor disclosed affiliation and limited no-sign-in test. Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs), ten YAML candidates combined (216/210); no live merge-ref/runtime/security claim."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/Atomic-Mail/atomic-mail-agentic",
+        "revision": "72b824c7918a41fef403b6aa5f799c25e5056951",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "MIT public unarchived, 261 stars, created May7 07:35:44 UTC, pushed Dec26 20:12:46 UTC. Latest repo release v0.3.37; main pinned 72b824c; requested docs path 404 at exact main. Current priority threshold met."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/Atomic-Mail/atomic-mail-agentic/pull/146",
+        "revision": "bb69d7a9f74166d614c71a083c9d1c2a51270c65",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Upstream #146 independently open, unmerged, exact head bb69d7a; integration evidence lives on pending branch, not released. Author reports OpenCode 1.19.6 command load and OAuth requirement detected, stopped prior to sign-in; no verified mailbox read."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/Atomic-Mail/atomic-mail-agentic/blob/bb69d7a9f74166d614c71a083c9d1c2a51270c65/docs/opencode.md",
+        "revision": "bb69d7a9f74166d614c71a083c9d1c2a51270c65",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Guide recommends dedicated synthetic test inbox, grant mail.read, notes returned data can reach model and search includes Sent, shows logout/revocation. These are setup docs and scoped author claim, not live scope isolation or retention verification."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/Atomic-Mail/atomic-mail-agentic/blob/bb69d7a9f74166d614c71a083c9d1c2a51270c65/integrations/opencode/opencode.json",
+        "revision": "bb69d7a9f74166d614c71a083c9d1c2a51270c65",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Remote MCP config to hosted Atomic Mail service. Companion check-email.md narrowly instructs five subjects, no links/body/commands/mail send, treats email as untrusted. This prompt is not authorization enforcement; no endpoint called."
+      }
+    ],
+    "reopen_condition": "Confirm upstream docs #146 landing or stable/pinned maintained path, exact V1 scope and V2 unknown, verified hosted OAuth grant/revocation and exposure boundaries without real inbox tests; source/release provenance and enhanced review. A future legacy listing can accurately document V1-only evidence without assuming V2 incompatibility."
+  },
+  {
+    "schema_version": 1,
+    "number": 1235,
+    "title": "docs: add TinyFish to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1235",
+    "head_sha": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+    "reviewed_at": "2026-12-27T12:58:38Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Relevant documented hosted MCP integration, not independently verified OpenCode package or runtime. Public integration repo lacks dedicated OpenCode directory, official docs do show generic remote setup; V1/V2 versions unknown. Enhanced review for browser profile/credential data, remote access and wallet-funded actions; distinguish source-available client from hosted product.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1235",
+        "revision": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Open exact head/base bb95bd0c. Single regular 100644 data/projects/tinyfish.yaml 735 bytes, blob cad58cf45b4eff8ea7ed8f565d8668475c08de00. Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs), ten YAML candidates combined (216/210); no live merge-ref/runtime/security claim."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations",
+        "revision": "b83f2f2b5fab2892d8b98a4a8ab600a0c7cba869",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Public MIT unarchived integrations repo, 64 stars, created Feb10 19:27:39 UTC, pushed Dec23 21:54:31 UTC; latest GitHub release endpoint 404. Threshold met. No release/runtime claim from source."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations/blob/b83f2f2b5fab2892d8b98a4a8ab600a0c7cba869/README.md",
+        "revision": "b83f2f2b5fab2892d8b98a4a8ab600a0c7cba869",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Source README enumerates multiple integrations, no dedicated OpenCode adapter in tree at this revision; generic hosted MCP setup links to central docs. Search/fetch free within allowances, automation/browser/monitoring draw wallet per docs; saved browser profiles supported. No hosted service source/provenance claim."
+      },
+      {
+        "kind": "docs",
+        "url": "https://docs.tinyfish.ai/mcp-integration",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Live public setup page names OpenCode CLI and config, OAuth sign-in, tool-capable model required; does not establish tested V1/V2 version matrix. OAuth persistent grant, API key fallback, saved authenticated profiles and goal-based automation documented. Page is live/unpinned; not immutable source evidence."
+      }
+    ],
+    "reopen_condition": "Clarify exact tested OpenCode versions and generic remote MCP scope; document browser/profile data destinations and approval for form/third-party actions, paid resource usage, revoke/delete paths and source-vs-service distinction. Re-review under hosted-service policy and enhanced review; no live account/endpoint testing."
+  },
+  {
+    "schema_version": 1,
+    "number": 1236,
+    "title": "docs: add narcolepsy to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1236",
+    "head_sha": "0f9736c0a669ffa5e237cd1760f2f59773e6cbd9",
+    "reviewed_at": "2026-12-27T12:58:38Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Submission edits generated README instead of canonical YAML, needs format correction before data validation. Pinned V2-only author-tested version documented, no immutable release confirmed. Broad shell/GPU scheduler, admin API, session KV persistence and process lifecycle require enhanced review; current traction/age priority unmet, not automatic rejection.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1236",
+        "revision": "0f9736c0a669ffa5e237cd1760f2f59773e6cbd9",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Open exact head/base bb95bd0c. Sole changed generated README.md regular 100644, 124774-byte blob bb07964687dd7d2a665855d79ba8ead85b8e5176; no YAML listing to validate. Proposed one new data/plugins/narcolepsy.yaml instead, no edit made. Structural hold: not an eligible YAML candidate, excluded from data-only run."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/Koreprobro/narcolepsy",
+        "revision": "bbbffae9b0e362a57e9eb12118de315e7f55a485",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Public MIT unarchived, API 0 stars, created Dec14 03:20:28 UTC, pushed Dec27 12:41:04 UTC. Latest GitHub release 404. Less than 30 days, below 25-star ordinary review priority; emerging exception not decided."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/Koreprobro/narcolepsy/blob/bbbffae9b0e362a57e9eb12118de315e7f55a485/README.md",
+        "revision": "bbbffae9b0e362a57e9eb12118de315e7f55a485",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Author claims OpenCode v2.4.3 and llama.cpp b13220 tested, Linux control socket; explicit V2 requirement, no V1 claim. Local model admin endpoints, KV cache to disk, wave queue runs shell commands, reloads model; README expressly assumes trusted local machine and disclaims security. No independent runtime."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/Koreprobro/narcolepsy/blob/bbbffae9b0e362a57e9eb12118de315e7f55a485/index.ts",
+        "revision": "bbbffae9b0e362a57e9eb12118de315e7f55a485",
+        "observed_at": "2026-12-27T12:58:38Z",
+        "note": "Actual source imports node child_process spawn, supports shell:true job commands with cwd/environment, persistent queue/log/socket, configured KV files with cleanup and local server admin operations. Need clarify authorization and sensitive persisted context, process/permission limits; no invocation or installation."
+      }
+    ],
+    "reopen_condition": "Replace generated README patch with one YAML entry, identify pinned immutable source/version and V2.4.3/llama.cpp test scope, clarify shell tool authorization, GPU/model lifecycle, cache/log/queue permissions and cleanup/recovery behavior, no unsupported security or performance guarantee. Consider emerging exception only under agreed policy with enhanced review."
   }
 ]

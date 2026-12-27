@@ -57,3 +57,7 @@ Open cohort metrics above are reproducible from the observed metadata and timest
 - Report meaningful new findings, stuck policy/security gates or genuinely overdue items to the owner, not automatic actions. A complete source proposal is still not a maintainer disposition. Fair notice period, reviewer process, private reporting and all actual PR actions/publication require the separate agreed gates from the signoff.
 
 **Receipt scope:** historical 12:17 UTC metrics independently derived from complete read-only connector snapshot; 19:10 UTC metrics computed from 183 distinct paginated open records with valid creation timestamps and exact earlier-head comparison, using timestamp arithmetic only. No new code, schema or active workflow. No current throughput/capacity claim or user notification enacted by this document.
+
+## Subsequent checkpoint, 27 December 13:00 UTC
+
+Complete non-atomic paginated metadata: 186 distinct open, 175 frozen identities + eleven delta proposals; prior 183 current review heads unchanged with MAST refresh; new #1234/#1235/#1236, no disappeared prior IDs. All creation times present. Median current open age 18.41 days, oldest #427 197.10 days, buckets <7 / 7–<30 / 30–<90 / ≥90 = 42 / 87 / 55 / 2. Eleven delta proposals: one unknown, ten needs update, all enhanced; ten YAML candidate-data checks pass, one README-only format hold. Still not gross arrival, human review latency, reviewer capacity or actual applied closure. [Intake evidence](pr-intake-delta-2026-12-25.md). No action or policy activation.

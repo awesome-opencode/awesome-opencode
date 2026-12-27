@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the Dec 26 evening checkpoint, eleven at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -366,3 +366,142 @@ Actual Node v24.24.0, clean detached local narrow S1 snapshot `5ab140704f303200a
 ```
 
 Separate actual Node `ledgerMap` verified the five matching local validator/schema/presentation Git blobs, accepted eight proposed records, first seven exactly deep-equal, no observed effect. All candidate results are bounded data parsing/rendering, **not** live merge-ref/tree-mode/required-check proof, package/install/runtime qualification, security/privacy/financial assurance, policy approval or acceptance/closure. No endpoint calls, installs, source project execution or public actions. New submission remains excluded from ordinary pilot pending enhanced review.
+
+## 27 December 2026 — 13:00 UTC checkpoint: 186 open
+
+Fresh paginated metadata returned 186 distinct open PRs: 175 frozen identities plus eleven new submissions. Prior 183 current review heads unchanged using the separate MAST refresh. #1234, #1235 and #1236 are the only three additions; no disappeared prior IDs. #1233 was not in observed open set; an endpoint failure does not establish its history. Observations non-atomic; recheck exact heads before action.
+
+## #1234 — Atomic Mail
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1234) — Open exact head/base bb95bd0c. Single added regular 100644 data/projects/atomic-mail.yaml, 468 bytes blob a49829a2b4615216957103313eae3b0e95c7cb07. Contributor disclosed affiliation and limited no-sign-in test. Separate trusted data validation passed; receipt below.
+- [repository-metadata](https://github.com/Atomic-Mail/atomic-mail-agentic) — MIT public unarchived, 261 stars, created May7 07:35:44 UTC, pushed Dec26 20:12:46 UTC. Latest repo release v0.3.37; main pinned 72b824c; requested docs path 404 at exact main. Current priority threshold met.
+- [source](https://github.com/Atomic-Mail/atomic-mail-agentic/pull/146) — Upstream #146 independently open, unmerged, exact head bb69d7a; integration evidence lives on pending branch, not released. Author reports OpenCode 1.19.6 command load and OAuth requirement detected, stopped prior to sign-in; no verified mailbox read.
+- [docs](https://github.com/Atomic-Mail/atomic-mail-agentic/blob/bb69d7a9f74166d614c71a083c9d1c2a51270c65/docs/opencode.md) — Guide recommends dedicated synthetic test inbox, grant mail.read, notes returned data can reach model and search includes Sent, shows logout/revocation. These are setup docs and scoped author claim, not live scope isolation or retention verification.
+- [source](https://github.com/Atomic-Mail/atomic-mail-agentic/blob/bb69d7a9f74166d614c71a083c9d1c2a51270c65/integrations/opencode/opencode.json) — Remote MCP config to hosted Atomic Mail service. Companion check-email.md narrowly instructs five subjects, no links/body/commands/mail send, treats email as untrusted. This prompt is not authorization enforcement; no endpoint called.
+- Proposed: A specific test-inbox integration is useful and author disclosure/test limits are strong; it is not yet in upstream main/release. OpenCode 1.19.6 loaded command and detected OAuth per author, no authenticated runtime; V2 unknown. Enhanced review of mailbox data exposure, hosted scope and authorization, and exact merged/published documentation. No action or security assurance.
+- **Unsent contributor draft:** Thanks for submitting Atomic Mail and for being clear about what you tested and where you stopped. The dedicated synthetic inbox example is a useful OpenCode-specific case. Could you link the setup once upstream #146 is merged or identify a stable maintained guide, keep the compatibility claim scoped to OpenCode 1.19.6 without claiming authenticated mailbox validation or V2 support, and clarify the hosted mail.read grant, revocation, returned data scope and retention? We'd review those boundaries without connecting a real inbox.
+
+## #1235 — TinyFish
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1235) — Open exact head/base bb95bd0c. Single regular 100644 data/projects/tinyfish.yaml 735 bytes, blob cad58cf45b4eff8ea7ed8f565d8668475c08de00. Separate trusted data validation passed; receipt below.
+- [repository-metadata](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) — Public MIT unarchived integrations repo, 64 stars, created Feb10 19:27:39 UTC, pushed Dec23 21:54:31 UTC; latest GitHub release endpoint 404. Threshold met. No release/runtime claim from source.
+- [docs](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/blob/b83f2f2b5fab2892d8b98a4a8ab600a0c7cba869/README.md) — Source README enumerates multiple integrations, no dedicated OpenCode adapter in tree at this revision; generic hosted MCP setup links to central docs. Search/fetch free within allowances, automation/browser/monitoring draw wallet per docs; saved browser profiles supported. No hosted service source/provenance claim.
+- [docs](https://docs.tinyfish.ai/mcp-integration) — Live public setup page names OpenCode CLI and config, OAuth sign-in, tool-capable model required; does not establish tested V1/V2 version matrix. OAuth persistent grant, API key fallback, saved authenticated profiles and goal-based automation documented. Page is live/unpinned; not immutable website content.
+- Proposed: Relevant documented hosted MCP integration, not independently verified OpenCode package or runtime. Public integration repo lacks dedicated OpenCode directory, official docs do show generic remote setup; V1/V2 versions unknown. Enhanced review for browser profile/credential data, remote access and wallet-funded actions; distinguish source-available client from hosted product.
+- **Unsent contributor draft:** Thanks for submitting TinyFish. The public MCP setup guide is useful. Could you describe the exact OpenCode V1/V2 versions tested, make clear that the linked repository contains integration source while the browser service is hosted, and document what browser/profile data leaves the host, where write/form actions require consent, how to revoke access, and how wallet-funded automation is bounded? This will help us accurately describe the service and scope the review.
+
+## #1236 — narcolepsy
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1236) — Open exact head/base bb95bd0c. Sole changed generated README.md regular 100644, 124774-byte blob bb07964687dd7d2a665855d79ba8ead85b8e5176; no YAML listing to validate. Proposed one new data/plugins/narcolepsy.yaml instead, no edit made.
+- [repository-metadata](https://github.com/Koreprobro/narcolepsy) — Public MIT unarchived, API 0 stars, created Dec14 03:20:28 UTC, pushed Dec27 12:41:04 UTC. Latest GitHub release 404. Less than 30 days, below 25-star ordinary review priority; emerging exception not decided.
+- [docs](https://github.com/Koreprobro/narcolepsy/blob/bbbffae9b0e362a57e9eb12118de315e7f55a485/README.md) — Author claims OpenCode v2.4.3 and llama.cpp b13220 tested, Linux control socket; explicit V2 requirement, no V1 claim. Local model admin endpoints, KV cache to disk, wave queue runs shell commands, reloads model; README expressly assumes trusted local machine and disclaims security. No independent runtime.
+- [source](https://github.com/Koreprobro/narcolepsy/blob/bbbffae9b0e362a57e9eb12118de315e7f55a485/index.ts) — Actual source imports node child_process spawn, supports shell:true job commands with cwd/environment, persistent queue/log/socket, configured KV files with cleanup and local server admin operations. Need clarify authorization and sensitive persisted context, process/permission limits; no invocation or installation.
+- Proposed: Submission edits generated README instead of canonical YAML, needs format correction before data validation. Pinned V2-only author-tested version documented, no immutable release confirmed. Broad shell/GPU scheduler, admin API, session KV persistence and process lifecycle require enhanced review; current traction/age priority unmet, not automatic rejection.
+- **Unsent contributor draft:** Thanks for submitting narcolepsy. The V2.4.3 and llama.cpp version details are helpful. Please move the entry from generated README.md into one YAML file under data/plugins/ and leave README generation to the repository. Could you also pin the source version, explain what the GPU wave shell tool is authorized to run, and document KV cache/log/socket access and cleanup or recovery? We'd like to scope this to the actual tested local setup and review the permissions without running jobs.
+
+
+### Independent trusted data-only check
+
+Actual Node v24.24.0 on clean detached local narrow S1 snapshot `5ab140704f303200a2974debe4f5f6fd3273c149`, parent exact main `bb95bd0c806c0c3f7447b2b6ed06602c69539068`. Existing eight exact candidate YAML blobs rehashed with two new exact-head regular YAML bytes; no baseline path collision; sort overlays, trusted `validatePaths`, bounded `runWorker`, `catalogFromFiles`, `renderRegistry` and `renderReadme`; verify unique product IDs and presence of exact candidate IDs. Baseline, prior eight, Atomic Mail individually, TinyFish individually and ten combined all passed; clean status after run. #1236 modifies only generated README and is **not a YAML candidate**, excluded from every data validation overlay; no synthetic conversion. MAST remains separate. Receipt below.
+
+```json
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "status": "pass",
+    "validated": 206,
+    "published": 200,
+    "bytes": 106497,
+    "renderedBytes": 125161
+  },
+  "priorEight": {
+    "status": "pass",
+    "validated": 214,
+    "published": 208,
+    "bytes": 112402,
+    "renderedBytes": 131441
+  },
+  "individual1234": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 106965,
+    "renderedBytes": 125826
+  },
+  "individual1235": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 107232,
+    "renderedBytes": 125998
+  },
+  "combinedTen": {
+    "status": "pass",
+    "validated": 216,
+    "published": 210,
+    "bytes": 113605,
+    "renderedBytes": 132943
+  },
+  "blobs": [
+    {
+      "number": 1225,
+      "head": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+      "path": "data/projects/boxz-office.yaml",
+      "sha": "234c65f3fb29df1418ee87e81685f9163059a74c"
+    },
+    {
+      "number": 1226,
+      "head": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+      "path": "data/plugins/opencode-gemini-app.yaml",
+      "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb"
+    },
+    {
+      "number": 1227,
+      "head": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+      "path": "data/projects/moonglade.yaml",
+      "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27"
+    },
+    {
+      "number": 1228,
+      "head": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+      "path": "data/projects/coppice.yaml",
+      "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0"
+    },
+    {
+      "number": 1229,
+      "head": "24dd9e51a90fd2779e300d9b0e35c7193eb93dd4",
+      "path": "data/projects/lumiere.yaml",
+      "sha": "301ac846ebe93766737116532aaf1c394e546414"
+    },
+    {
+      "number": 1230,
+      "head": "d4d1cadb42569949933a05437e505b79f2fe8050",
+      "path": "data/projects/liebreich-mcp-compliance.yaml",
+      "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307"
+    },
+    {
+      "number": 1231,
+      "head": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+      "path": "data/plugins/patronus-security.yaml",
+      "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c"
+    },
+    {
+      "number": 1232,
+      "head": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+      "path": "data/projects/openagentforum.yaml",
+      "sha": "61931d46f526b438c23f03fdf173dceb8313fa6f"
+    },
+    {
+      "number": 1234,
+      "head": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+      "path": "data/projects/atomic-mail.yaml",
+      "sha": "a49829a2b4615216957103313eae3b0e95c7cb07"
+    },
+    {
+      "number": 1235,
+      "head": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+      "path": "data/projects/tinyfish.yaml",
+      "sha": "cad58cf45b4eff8ea7ed8f565d8668475c08de00"
+    }
+  ]
+}
+```
+
+Separate actual Node `ledgerMap` verified five matching local trusted validator/schema/presentation Git blobs, accepted eleven distinct proposed records, first eight exactly deep-equal, no observed effect. The ten YAML checks are data/render-only, not live merge-ref/required CI, package/host runtime or security/privacy/financial assurance, provenance of hosted services, or acceptance/closure. #1236 retains format and enhanced-review hold. All three individual replies unsent. No live endpoints, installs, source execution, accounts, payment or public PR actions.
