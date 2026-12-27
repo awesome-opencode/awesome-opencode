@@ -1,0 +1,5 @@
+name: RunAIAPI MCP
+repo: https://github.com/xiaosanpao/runaiapi-mcp
+homepage: https://runaiapi.com
+tagline: Unified AI API gateway & MCP server for 47 LLM, coding, image, video, and TTS models under one USD balance.
+description: Open-source MIT stdio and hosted Streamable HTTP MCP server plus OpenAI-compatible provider setup for OpenCode V1 and V2. Exposes 6 tools including keyless model catalog lookup and per-second video cost estimation, plus chat, image, and async video generation via a single opencode.json configuration.
