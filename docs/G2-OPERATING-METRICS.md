@@ -61,3 +61,7 @@ Open cohort metrics above are reproducible from the observed metadata and timest
 ## Subsequent checkpoint, 27 December 13:00 UTC
 
 Complete non-atomic paginated metadata: 186 distinct open, 175 frozen identities + eleven delta proposals; prior 183 current review heads unchanged with MAST refresh; new #1234/#1235/#1236, no disappeared prior IDs. All creation times present. Median current open age 18.41 days, oldest #427 197.10 days, buckets <7 / 7–<30 / 30–<90 / ≥90 = 42 / 87 / 55 / 2. Eleven delta proposals: one unknown, ten needs update, all enhanced; ten YAML candidate-data checks pass, one README-only format hold. Still not gross arrival, human review latency, reviewer capacity or actual applied closure. [Intake evidence](pr-intake-delta-2026-12-25.md). No action or policy activation.
+
+## Subsequent checkpoint, 27 December 19:07 UTC
+
+Complete non-atomic paginated metadata: 189 distinct open, 175 frozen identities + fourteen delta proposals. Compared 186 prior current review targets: 185 unchanged, #1229 head changed (separate refreshed proposal), #1237/#1238/#1239 new, no disappeared prior IDs. All creation times present. Median current open age 18.31 days, oldest #427 197.35 days, buckets <7 / 7–<30 / 30–<90 / ≥90 = 42 / 88 / 57 / 2. Fourteen delta identities: one unknown, thirteen needs update, all enhanced; thirteen eligible current-head YAMLs checked, one README-only hold. Not gross arrivals, human review or outcome throughput. [Intake evidence](pr-intake-delta-2026-12-25.md). No action or policy activation.

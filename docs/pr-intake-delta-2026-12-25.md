@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the Dec 26 evening checkpoint, eleven at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the Dec 26 evening checkpoint, eleven at the midday Dec 27 checkpoint, fourteen at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -505,3 +505,176 @@ Actual Node v24.24.0 on clean detached local narrow S1 snapshot `5ab140704f30320
 ```
 
 Separate actual Node `ledgerMap` verified five matching local trusted validator/schema/presentation Git blobs, accepted eleven distinct proposed records, first eight exactly deep-equal, no observed effect. The ten YAML checks are data/render-only, not live merge-ref/required CI, package/host runtime or security/privacy/financial assurance, provenance of hosted services, or acceptance/closure. #1236 retains format and enhanced-review hold. All three individual replies unsent. No live endpoints, installs, source execution, accounts, payment or public PR actions.
+
+## 27 December 2026 — 19:07 UTC checkpoint: 189 open
+
+Fresh paginated metadata returned 189 distinct open PRs: 175 frozen identities plus fourteen new submissions. Prior 185 current review heads unchanged; #1229 Lumiere changed from `24dd9e51a90fd2779e300d9b0e35c7193eb93dd4` to `d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f`. Its [separate replacement-head record](pr-head-refresh-2026-12-27.md) supersedes only the review target; historical #1229 delta remains untouched, as does earlier #1097 MAST refresh. #1237, #1238 and #1239 are the sole additions. Prior IDs all present. Non-atomic observations; recheck exact head/state before action.
+
+## #1237 RunAIAPI MCP — new
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1237) — Open exact head/base bb95bd0c. One regular 100644 data/projects/runaiapi-mcp.yaml 531 bytes, blob 4b9e48b3751ff8c8b569c385b1fe34addd928c33; Separate trusted data validation passed; receipt below.
+- [repository-metadata](https://github.com/xiaosanpao/runaiapi-mcp) — MIT public unarchived, 0 stars, created Dec26 12:50:35 UTC, pushed Dec27 15:36:29 UTC. Latest GitHub release v1.0.0 resolves same source 7f3e7a5. Current thresholds unmet; no automatic rejection.
+- [docs](https://github.com/xiaosanpao/runaiapi-mcp/blob/7f3e7a5321a7631db5920cd32d6190acf0a8db20/README.md) — Tagged OpenCode V1/V2 config combines singular provider and remote MCP; documents six tools, keyless catalog/cost estimation and bearer-auth chat/image/video requests (async submit/status). Release docs claim 47 models, not independently verified live. TTS category in model catalog is not a dedicated MCP audio tool. No hosted endpoint called.
+- [manifest](https://github.com/xiaosanpao/runaiapi-mcp/blob/7f3e7a5321a7631db5920cd32d6190acf0a8db20/package.json) — v1.0.0 package manifest Node >=20; local stdio wrapper/bridge, scripts include prepare/build; README npx GitHub source unpinned. No package install/verification. Distinguish MIT integration from hosted service and model rights, no runtime assurances.
+- Proposed: Potential external provider/MCP integration with V1/V2 documentation, no tested exact host matrix. Local MIT wrapper forwards to hosted service, whose model availability, data/credential handling and paid generation require enhanced review. Newly created, 0 stars; eligibility exception not decided.
+- **Unsent draft:** Thanks for submitting RunAIAPI. The tagged provider and MCP setup is useful. Please specify which exact OpenCode V1/V2 releases you tested, distinguish the open-source stdio bridge from the hosted service, and clarify which operations can incur charges, how the user authorizes them, and what request/media data and API credentials the service retains. The keyless catalog and cost estimate are distinct from billed generation. Please provide a pinned package/release path and evidence for the proposed listing.
+
+## #1238 RMA — new
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1238) — Open exact head/base bb95bd0c. One regular 100644 data/projects/rma.yaml 720 bytes, blob 671fc063f38b9f64df9052f63fae920bda7006ec; maintainer disclosure. Separate trusted data validation passed; receipt below.
+- [repository-metadata](https://github.com/morewebs/RMA) — MPL-2.0 public unarchived, 40 stars, created Aug22 09:00:19 UTC, pushed Dec27 18:49:43 UTC. Latest v0.6.24 resolves 451aee6f…; newer source main 2e27b5d. Criteria met, not endorsement.
+- [docs](https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/app-accounts.md) — Tagged docs say extra OpenCode account sign-in requires 2.0.20+, openai provider only; isolated config/database variables and logout described. No actual account or host launch tested.
+- [docs](https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/slash-commands.md) — Tagged docs reference local OpenCode 1.19.3 server command discovery and V2 compact route; scope/author evidence not universal V1/V2 proof. Clarify picture/specific feature boundaries.
+- [docs](https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/cloud-trust-model.md) — Tagged detailed trust docs distinguish synced transcript/tool data read, device consent for remote machine/chat operations, separately gated Machine MCP off by default; explicitly no per-request human confirmation on trusted peer route. Encryption is claimed by source, not independently verified. Worktree isolation not sandbox.
+- [docs](https://github.com/morewebs/RMA/releases/tag/v0.6.24) — Release exists; main README describes unsigned Windows/macOS installers and signature-checked updates as author statements; no artifact signature/installed runtime checked.
+- Proposed: Useful external OpenCode client with specific versioned source and broad remote-control, account, approval and transcript access. V1/V2 surface documented with feature floors but independent full runtime unknown. Enhanced review for device trust, approval authority, remote data and package provenance; no acceptance.
+- **Unsent draft:** Thanks for submitting RMA and disclosing your maintainer role. The versioned OpenCode account and trust documentation is useful. Could you pin the supported V1/V2 host versions and feature floors, and summarize device trust, remote approvals, synced transcript/tool data, opt-in Machine MCP and revocation behavior in the listing? Please also document the release signing/update provenance. This would allow us to review it without assuming remote encryption or worktrees eliminate permission risks.
+
+## #1239 Kaeso — new
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1239) — Open exact head/base bb95bd0c. Single regular 100644 data/projects/kaeso.yaml 401 bytes, blob eda4d2e8fdc1ffd2864297b21825e316e5be256e; maintainer disclosure. Separate trusted data validation passed; receipt below.
+- [repository-metadata](https://github.com/logicplanes/kaeso) — MIT public unarchived, 108 stars, created Oct16 04:45:52 UTC, pushed Dec27 19:00:55 UTC. Latest v0.11.9 resolves 712f45b…; current main 51a0b35 newer. Criteria met; source ≠ installed artifact.
+- [docs](https://github.com/logicplanes/kaeso/blob/712f45bb196002e5faf5aa1f6e37771c9807957c/apps/docs/content/en/coding-agents/opencode.md) — Tagged guide documents CLI creating a key and writing global OpenCode config with file-backed key, plus repository/branch plugin loaded only in V1; V2-native provider form and decision-model support described. CLI undo documented. Exact tested host releases unknown.
+- [docs](https://github.com/logicplanes/kaeso/blob/712f45bb196002e5faf5aa1f6e37771c9807957c/apps/docs/content/en/console/request-logs.md) — Tagged docs explain metadata and optional request/response content logging, log-disable mode, session identifiers and access rights. Self-hosting does not establish all model data stays local; selected upstream providers receive requests. No live keys/account/routing/spend.
+- [docs](https://github.com/logicplanes/kaeso/releases/tag/v0.11.9) — Release source correspondence pinned; no artifact execution or package/signature verification. Current README documents provider fallback/retries and budgets, not independently proven enforcement.
+- Proposed: Strong versioned provider setup evidence, with V1/V2-specific config differences; gateway holds keys, may route and log requests and writes local config/plugin data. Enhanced review for account/credential, routing, logs, consent and budgets; source support is not runtime or safety assurance.
+- **Unsent draft:** Thanks for submitting Kaeso and disclosing your maintainer role. The versioned OpenCode provider guide is specific and useful. Could you clarify the exact host versions tested, keep the repository/branch metadata plugin distinction (V1 only), and describe config/key creation and undo, provider routing, optional content logging and budget controls? This will help us review the actual data and permission boundaries without treating self-hosting as a guarantee of local-only processing.
+
+
+### Independent trusted data-only check
+
+Actual Node v24.24.0 clean detached local narrow S1 snapshot `5ab140704f303200a2974debe4f5f6fd3273c149`, parent exact main `bb95bd0c806c0c3f7447b2b6ed06602c69539068`. Nine unchanged prior candidate YAML blobs plus refreshed Lumiere and three new candidate YAML blobs independently rehashed against exact head metadata and Git SHA-1 header+UTF-8 bytes. Trusted `collect`, `validatePaths`, bounded `runWorker`, `catalogFromFiles`, `renderRegistry` and `renderReadme`; validate unique product IDs and each candidate presence, no baseline path collision. Baseline, prior ten eligible current-heads (replacing old Lumiere data), refreshed Lumiere and all three new individually, and combined thirteen passed read-only. #1236 still README-only structural hold and excluded. Earlier #1097 MAST separate. Local checkout clean after run. Receipt below.
+
+```json
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "status": "pass",
+    "validated": 206,
+    "published": 200,
+    "bytes": 106497,
+    "renderedBytes": 125161
+  },
+  "priorTenCurrentHeads": {
+    "status": "pass",
+    "validated": 216,
+    "published": 210,
+    "bytes": 113556,
+    "renderedBytes": 132894
+  },
+  "refreshed1229": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 106955,
+    "renderedBytes": 125829
+  },
+  "individual1237": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 107028,
+    "renderedBytes": 125865
+  },
+  "individual1238": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 107217,
+    "renderedBytes": 125983
+  },
+  "individual1239": {
+    "status": "pass",
+    "validated": 207,
+    "published": 201,
+    "bytes": 106898,
+    "renderedBytes": 125639
+  },
+  "combinedThirteen": {
+    "status": "pass",
+    "validated": 219,
+    "published": 213,
+    "bytes": 115208,
+    "renderedBytes": 134898
+  },
+  "blobs": [
+    {
+      "number": 1225,
+      "head": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+      "path": "data/projects/boxz-office.yaml",
+      "sha": "234c65f3fb29df1418ee87e81685f9163059a74c"
+    },
+    {
+      "number": 1226,
+      "head": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+      "path": "data/plugins/opencode-gemini-app.yaml",
+      "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb"
+    },
+    {
+      "number": 1227,
+      "head": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+      "path": "data/projects/moonglade.yaml",
+      "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27"
+    },
+    {
+      "number": 1228,
+      "head": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+      "path": "data/projects/coppice.yaml",
+      "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0"
+    },
+    {
+      "number": 1229,
+      "head": "d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f",
+      "path": "data/projects/lumiere.yaml",
+      "sha": "1be2bf7a140f60b0aebdac3bc1e96f7f48fa0ab7"
+    },
+    {
+      "number": 1230,
+      "head": "d4d1cadb42569949933a05437e505b79f2fe8050",
+      "path": "data/projects/liebreich-mcp-compliance.yaml",
+      "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307"
+    },
+    {
+      "number": 1231,
+      "head": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+      "path": "data/plugins/patronus-security.yaml",
+      "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c"
+    },
+    {
+      "number": 1232,
+      "head": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+      "path": "data/projects/openagentforum.yaml",
+      "sha": "61931d46f526b438c23f03fdf173dceb8313fa6f"
+    },
+    {
+      "number": 1234,
+      "head": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+      "path": "data/projects/atomic-mail.yaml",
+      "sha": "a49829a2b4615216957103313eae3b0e95c7cb07"
+    },
+    {
+      "number": 1235,
+      "head": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+      "path": "data/projects/tinyfish.yaml",
+      "sha": "cad58cf45b4eff8ea7ed8f565d8668475c08de00"
+    },
+    {
+      "number": 1237,
+      "head": "c1f7b2a9c43cfa875b18ad1db673cdf6fb9aee45",
+      "path": "data/projects/runaiapi-mcp.yaml",
+      "sha": "4b9e48b3751ff8c8b569c385b1fe34addd928c33"
+    },
+    {
+      "number": 1238,
+      "head": "99843101ba774e956ac58928b48235b9ac10c9bc",
+      "path": "data/projects/rma.yaml",
+      "sha": "671fc063f38b9f64df9052f63fae920bda7006ec"
+    },
+    {
+      "number": 1239,
+      "head": "d8b0d40e527ef8d66f1236edaba98ad40e0ad5c5",
+      "path": "data/projects/kaeso.yaml",
+      "sha": "eda4d2e8fdc1ffd2864297b21825e316e5be256e"
+    }
+  ]
+}
+```
+
+Separate actual Node `ledgerMap` verified five matching trusted validator/schema/presentation Git blobs, accepted fourteen historical-plus-new delta proposals and one separate replacement-head proposal; first eleven exact deep-equal and old Lumiere head preserved, no observed effects. Data-only validation is not live merge-ref/required CI, project runtime, package provenance, hosted-service security/privacy/financial assurance, policy decision or approval. All drafts unsent; no endpoints, installs, accounts, purchases, model/media generation or public actions.

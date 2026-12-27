@@ -561,5 +561,155 @@
       }
     ],
     "reopen_condition": "Replace generated README patch with one YAML entry, identify pinned immutable source/version and V2.4.3/llama.cpp test scope, clarify shell tool authorization, GPU/model lifecycle, cache/log/queue permissions and cleanup/recovery behavior, no unsupported security or performance guarantee. Consider emerging exception only under agreed policy with enhanced review."
+  },
+  {
+    "schema_version": 1,
+    "number": 1237,
+    "title": "docs: add runaiapi-mcp to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1237",
+    "head_sha": "c1f7b2a9c43cfa875b18ad1db673cdf6fb9aee45",
+    "reviewed_at": "2026-12-27T19:02:29Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Potential external provider/MCP integration with V1/V2 documentation, no tested exact host matrix. Local MIT wrapper forwards to hosted service, whose model availability, data/credential handling and paid generation require enhanced review. Newly created, 0 stars; eligibility exception not decided.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1237",
+        "revision": "c1f7b2a9c43cfa875b18ad1db673cdf6fb9aee45",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Open exact head/base bb95bd0c. One regular 100644 data/projects/runaiapi-mcp.yaml 531 bytes, blob 4b9e48b3751ff8c8b569c385b1fe34addd928c33; Separate trusted Node data-only validation passed individually (207 YAML/201 IDs) and in combined thirteen current-head candidates (219/213); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/xiaosanpao/runaiapi-mcp",
+        "revision": "7f3e7a5321a7631db5920cd32d6190acf0a8db20",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "MIT public unarchived, 0 stars, created Dec26 12:50:35 UTC, pushed Dec27 15:36:29 UTC. Latest GitHub release v1.0.0 resolves same source 7f3e7a5. Current thresholds unmet; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/xiaosanpao/runaiapi-mcp/blob/7f3e7a5321a7631db5920cd32d6190acf0a8db20/README.md",
+        "revision": "7f3e7a5321a7631db5920cd32d6190acf0a8db20",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged OpenCode V1/V2 config combines singular provider and remote MCP; documents six tools, keyless catalog/cost estimation and bearer-auth chat/image/video requests (async submit/status). Release docs claim 47 models, not independently verified live. TTS category in model catalog is not a dedicated MCP audio tool. No hosted endpoint called."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/xiaosanpao/runaiapi-mcp/blob/7f3e7a5321a7631db5920cd32d6190acf0a8db20/package.json",
+        "revision": "7f3e7a5321a7631db5920cd32d6190acf0a8db20",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "v1.0.0 package manifest Node >=20; local stdio wrapper/bridge, scripts include prepare/build; README npx GitHub source unpinned. No package install/verification. Distinguish MIT integration from hosted service and model rights, no runtime assurances."
+      }
+    ],
+    "reopen_condition": "Provide exact tested OpenCode V1/V2 provider/MCP setup, pin inspectable release package; scope keyless vs billed actions, model/prompt/media and credential destinations/retention, budget and authorization; transparent hosted-source distinction and agreed threshold exception before enhanced review."
+  },
+  {
+    "schema_version": 1,
+    "number": 1238,
+    "title": "docs: add rma to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1238",
+    "head_sha": "99843101ba774e956ac58928b48235b9ac10c9bc",
+    "reviewed_at": "2026-12-27T19:02:29Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Useful external OpenCode client with specific versioned source and broad remote-control, account, approval and transcript access. V1/V2 surface documented with feature floors but independent full runtime unknown. Enhanced review for device trust, approval authority, remote data and package provenance; no acceptance.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1238",
+        "revision": "99843101ba774e956ac58928b48235b9ac10c9bc",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Open exact head/base bb95bd0c. One regular 100644 data/projects/rma.yaml 720 bytes, blob 671fc063f38b9f64df9052f63fae920bda7006ec; maintainer disclosure. Separate trusted Node data-only validation passed individually (207 YAML/201 IDs) and in combined thirteen current-head candidates (219/213); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/morewebs/RMA",
+        "revision": "2e27b5d38654fac3321f8562105f995c297508d7",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "MPL-2.0 public unarchived, 40 stars, created Aug22 09:00:19 UTC, pushed Dec27 18:49:43 UTC. Latest v0.6.24 resolves 451aee6f…; newer source main 2e27b5d. Criteria met, not endorsement."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/app-accounts.md",
+        "revision": "451aee6f32d3185232a0eeec6dfab3d8115da4ed",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged docs say extra OpenCode account sign-in requires 2.0.20+, openai provider only; isolated config/database variables and logout described. No actual account or host launch tested."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/slash-commands.md",
+        "revision": "451aee6f32d3185232a0eeec6dfab3d8115da4ed",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged docs reference local OpenCode 1.19.3 server command discovery and V2 compact route; scope/author evidence not universal V1/V2 proof. Clarify picture/specific feature boundaries."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/morewebs/RMA/blob/451aee6f32d3185232a0eeec6dfab3d8115da4ed/docs/cloud-trust-model.md",
+        "revision": "451aee6f32d3185232a0eeec6dfab3d8115da4ed",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged detailed trust docs distinguish synced transcript/tool data read, device consent for remote machine/chat operations, separately gated Machine MCP off by default; explicitly no per-request human confirmation on trusted peer route. Encryption is claimed by source, not independently verified. Worktree isolation not sandbox."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/morewebs/RMA/releases/tag/v0.6.24",
+        "revision": "451aee6f32d3185232a0eeec6dfab3d8115da4ed",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Release exists; main README describes unsigned Windows/macOS installers and signature-checked updates as author statements; no artifact signature/installed runtime checked."
+      }
+    ],
+    "reopen_condition": "Pin exact host and release surfaces (V1/V2, account floor, picture support); clearly scope same-account device and machine MCP authority, remote transcript/credentials handling, approval modes, revocation and artifact signing/provenance. Enhanced review before listing recommendation."
+  },
+  {
+    "schema_version": 1,
+    "number": 1239,
+    "title": "docs: add kaeso to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1239",
+    "head_sha": "d8b0d40e527ef8d66f1236edaba98ad40e0ad5c5",
+    "reviewed_at": "2026-12-27T19:02:29Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Strong versioned provider setup evidence, with V1/V2-specific config differences; gateway holds keys, may route and log requests and writes local config/plugin data. Enhanced review for account/credential, routing, logs, consent and budgets; source support is not runtime or safety assurance.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1239",
+        "revision": "d8b0d40e527ef8d66f1236edaba98ad40e0ad5c5",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Open exact head/base bb95bd0c. Single regular 100644 data/projects/kaeso.yaml 401 bytes, blob eda4d2e8fdc1ffd2864297b21825e316e5be256e; maintainer disclosure. Separate trusted Node data-only validation passed individually (207 YAML/201 IDs) and in combined thirteen current-head candidates (219/213); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/logicplanes/kaeso",
+        "revision": "51a0b352c29f320764d8c4c3bb42459b9ae5b194",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "MIT public unarchived, 108 stars, created Oct16 04:45:52 UTC, pushed Dec27 19:00:55 UTC. Latest v0.11.9 resolves 712f45b…; current main 51a0b35 newer. Criteria met; source ≠ installed artifact."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/logicplanes/kaeso/blob/712f45bb196002e5faf5aa1f6e37771c9807957c/apps/docs/content/en/coding-agents/opencode.md",
+        "revision": "712f45bb196002e5faf5aa1f6e37771c9807957c",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged guide documents CLI creating a key and writing global OpenCode config with file-backed key, plus repository/branch plugin loaded only in V1; V2-native provider form and decision-model support described. CLI undo documented. Exact tested host releases unknown."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/logicplanes/kaeso/blob/712f45bb196002e5faf5aa1f6e37771c9807957c/apps/docs/content/en/console/request-logs.md",
+        "revision": "712f45bb196002e5faf5aa1f6e37771c9807957c",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Tagged docs explain metadata and optional request/response content logging, log-disable mode, session identifiers and access rights. Self-hosting does not establish all model data stays local; selected upstream providers receive requests. No live keys/account/routing/spend."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/logicplanes/kaeso/releases/tag/v0.11.9",
+        "revision": "712f45bb196002e5faf5aa1f6e37771c9807957c",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Release source correspondence pinned; no artifact execution or package/signature verification. Current README documents provider fallback/retries and budgets, not independently proven enforcement."
+      }
+    ],
+    "reopen_condition": "Clarify exact tested V1/V2 versions and V1-only repository headers plugin; scope config/key creation/undo, upstream routing, optional content logging/retention, budget and authorization. Require enhanced review and release provenance before listing recommendation."
   }
 ]

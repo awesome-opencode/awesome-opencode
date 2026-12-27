@@ -1,0 +1,52 @@
+[
+  {
+    "schema_version": 1,
+    "number": 1229,
+    "title": "docs: add Lumiere to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1229",
+    "head_sha": "d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f",
+    "reviewed_at": "2026-12-27T19:02:29Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Refresh of new head only; existing enhanced-review proposal remains. Description now narrower on review workflow, but exact tested OpenCode V1/V2 terminal/ACP versions, Auto permission and review-context/hosted model data boundaries still need qualification. Current repository traction and age verified. No acceptance/closure.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1229",
+        "revision": "d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Open exact current head d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f supersedes historical 24dd9e51a90fd2779e300d9b0e35c7193eb93dd4 only as review target. Sole regular 100644 data/projects/lumiere.yaml 458 bytes blob 1be2bf7a140f60b0aebdac3bc1e96f7f48fa0ab7; previous 301ac846ebe93766737116532aaf1c394e546414. Tagline and description changed; canonical repo unchanged. Separate trusted Node data-only validation passed individually (207 YAML/201 IDs) and in combined thirteen current-head candidates (219/213); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/aduverger/lumiere",
+        "revision": "7310d59033e6623450284f0a97a358fbab917dd2",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Public unarchived MIT; API 50 stars, created Nov18 16:27:11 UTC, pushed Dec26 17:50:54 UTC; updated main 7310d59. Current threshold met, corrects prior unknown creation time."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/releases/tag/v0.4.11",
+        "revision": "abbf5c7280575d8d07e56e27ff681c3f662e490a",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Latest tag v0.4.11 still resolves abbf5c728; no binary/runtime verification. Prior exact source review remains applicable, main advanced."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/aduverger/lumiere/blob/7310d59033e6623450284f0a97a358fbab917dd2/src/review/agent/acp.rs",
+        "revision": "7310d59033e6623450284f0a97a358fbab917dd2",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Current source still explicitly addresses OpenCode V1/V2 permission migration and approves OpenCode/Vibe permission requests in Auto; read-only checks are scoped application policy. Exact host test matrix unestablished. Previous tag source skill/routing/store/GitHub evidence preserved."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/aduverger/lumiere/blob/7310d59033e6623450284f0a97a358fbab917dd2/README.md",
+        "revision": "7310d59033e6623450284f0a97a358fbab917dd2",
+        "observed_at": "2026-12-27T19:02:29Z",
+        "note": "Reviewer annotations and selected code context sent to configured agent; own headless adapter and existing terminal routes are distinct. Review data retention and remote provider onward handling, optional authenticated GitHub effects remain enhanced-review questions."
+      }
+    ],
+    "reopen_condition": "Clarify exact host/version and terminal/ACP paths, Auto/read-only behavior, storage/data destinations, GitHub effects and release package provenance, revalidate current head. Preserve prior historical review and do not duplicate intake count."
+  }
+]
