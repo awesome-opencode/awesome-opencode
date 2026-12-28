@@ -1,0 +1,5 @@
+name: dusk bot
+repo: https://github.com/DuskBotAI/duskbot
+homepage: https://dusk.bot
+tagline: Desktop chat app for a team of AI bots, with OpenCode as one of the engines a bot can run on.
+description: Each bot has its own chat, memory, browser and scheduled routines. dusk bot runs the OpenCode CLI over ACP, reuses your OpenCode connections and models, and starts on OpenCode's free models when no account is connected. macOS, Windows and Linux. Source-available (PolyForm Noncommercial), free for noncommercial use. Supports OpenCode V1.
