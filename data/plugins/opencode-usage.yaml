@@ -1,0 +1,4 @@
+name: opencode-usage
+repo: https://github.com/anxkhn/opencode-usage
+tagline: Adds a /usage slash command showing daily, weekly, monthly, and all-time token and cost stats.
+description: OpenCode plugin that adds a /usage slash command reading OpenCode's local SQLite database to display daily, weekly, monthly, and all-time token usage and cost breakdowns across models and providers. Supports OpenCode V1. GPL-3.0 license.
