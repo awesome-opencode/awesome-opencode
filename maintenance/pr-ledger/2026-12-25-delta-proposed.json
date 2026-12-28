@@ -711,5 +711,327 @@
       }
     ],
     "reopen_condition": "Clarify exact tested V1/V2 versions and V1-only repository headers plugin; scope config/key creation/undo, upstream routing, optional content logging/retention, budget and authorization. Require enhanced review and release provenance before listing recommendation."
+  },
+  {
+    "schema_version": 1,
+    "number": 1241,
+    "title": "Add A1 Lane MCP under resources",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1241",
+    "head_sha": "cfb0e9e924ed28ced7041cdb1e3fef58f0677642",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Generic hosted social-publishing MCP, no concrete OpenCode setup or tested V1/V2 host found in tagged client documentation. Explicit public post/schedule/remove/account scopes and hosted service ownership require enhanced review; potential resource/project category and eligibility exception unresolved.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1241",
+        "revision": "cfb0e9e924ed28ced7041cdb1e3fef58f0677642",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/resources/a1lane-mcp.yaml, 609 bytes, blob 0243c9db397dc81d27a83d8c3ae9f3043455922c; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/a1lane/a1lane-mcp",
+        "revision": "89011b2407d6aa5a95cc69c741ff6cde33643177",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 0 stars, created 2026-11-02T19:13:08Z, pushed 2026-12-26T15:48:24Z, MIT. Latest tagged release v1.16.0 resolves a6d0161b7f3fa9ca9f0968176bb22bd25cbc4c29, main 89011b2407d6aa5a95cc69c741ff6cde33643177. Ordinary priority threshold not met; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/a1lane/a1lane-mcp/blob/a6d0161b7f3fa9ca9f0968176bb22bd25cbc4c29/README.md",
+        "revision": "a6d0161b7f3fa9ca9f0968176bb22bd25cbc4c29",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Hosted service explicitly not distributed here; MIT public client artifacts/tool inventory only. Tagged README lists tested Claude/ChatGPT, other clients but no OpenCode-specific setup/test; named OpenCode generic compatibility claim insufficient. Platform count includes limited/unofficial/in-review connectors; do not imply universal live verified delivery."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/a1lane/a1lane-mcp/blob/a6d0161b7f3fa9ca9f0968176bb22bd25cbc4c29/TOOLS.md",
+        "revision": "a6d0161b7f3fa9ca9f0968176bb22bd25cbc4c29",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged 19-tool list documents scope filtering (read/write/publish/accounts), external public posts, scheduling, repeat, reply, take-down and disconnect. Approval behavior described by provider, not independently verified. User consent per write/recipient and retention/revocation needed."
+      }
+    ],
+    "reopen_condition": "Add pinned OpenCode V1/V2 setup and exact tested host versions or clarify generic MCP compatibility; accurately label hosted service/client artifacts and platform-specific limits, consent scopes, publishing/removal/retention/revocation. Eligibility exception and enhanced review before listing."
+  },
+  {
+    "schema_version": 1,
+    "number": 1242,
+    "title": "docs: add wireseal to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1242",
+    "head_sha": "f18fd73e4f67fccd5e8c1a67b7e78775accf1cd1",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Provider gateway with documented OpenCode setup and release source; exact V1/V2 host versions unknown. Claims about free capacity, redaction, zero retention and signed receipt semantics require qualification and enhanced credentials/data/network/provider policy review. Age/traction below ordinary threshold.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1242",
+        "revision": "f18fd73e4f67fccd5e8c1a67b7e78775accf1cd1",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/projects/wireseal.yaml, 805 bytes, blob 2910dd08557bf822cb77ee9ed46f620750369057; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/arshiaxbt/wireseal",
+        "revision": "30967c26fa45855ca5146e4daca1ac25fff0614e",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 6 stars, created 2026-12-21T22:44:07Z, pushed 2026-12-28T11:42:27Z, AGPL-3.0. Latest tagged release v5.2.1 resolves 56d55c98fdc47469b4d44b751e78e9772e1f6179, main 30967c26fa45855ca5146e4daca1ac25fff0614e. Ordinary priority threshold not met; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/arshiaxbt/wireseal/blob/56d55c98fdc47469b4d44b751e78e9772e1f6179/README.md",
+        "revision": "56d55c98fdc47469b4d44b751e78e9772e1f6179",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged README describes OAuth/BYOK pools, request modifiers :redact and :zdr separately, caching and receipt persistence; offline verification needs trusted keys/proofs. Claims attributed; fail-closed retention is not independently established nor all downstream providers equivalent. Free/failover availability or cost is dynamic."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/arshiaxbt/wireseal/blob/56d55c98fdc47469b4d44b751e78e9772e1f6179/packages/verify-cli/src/commands/init.ts",
+        "revision": "56d55c98fdc47469b4d44b751e78e9772e1f6179",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged installer supports OpenCode target and API key/client/config modifier options. Exact host version compatibility and actual configuration effects not independently tested. No provider accounts, quotas or keys used."
+      }
+    ],
+    "reopen_condition": "Provide exact OpenCode tested versions/setup and pinned release artifact, distinguish provider-side retention versus gateway policy, receipts scope and caching, credential storage/egress, provider eligibility and cost/consent. No assurance or tests using real providers; enhanced review and policy exception."
+  },
+  {
+    "schema_version": 1,
+    "number": 1243,
+    "title": "docs: add quotemem to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1243",
+    "head_sha": "bc106ae274bbcdc1f1917c965b9cb18a96c6ba1e",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Strong exact dual-entrypoint source evidence for V1 >=1.18.29 and V2, but automatic capture/recall/forget, optional remote service and downstream model data plus persistence require enhanced review. Versions and artifact provenance, deletion boundaries and consent need precise framing.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1243",
+        "revision": "bc106ae274bbcdc1f1917c965b9cb18a96c6ba1e",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/plugins/quotemem.yaml, 1005 bytes, blob 235a3d33f1e321b353ad6476176e46e5de50c080; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/QuoteMem/QuoteMem",
+        "revision": "0b34987118623bbbb5f4b9b39360ba1709cb3b20",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 89 stars, created 2026-11-19T14:36:51Z, pushed 2026-12-28T10:52:21Z, MIT. Latest tagged release v0.6.9 resolves 32ac2d8c44694619792badbc325e277f3f600e90, main 0b34987118623bbbb5f4b9b39360ba1709cb3b20. Ordinary priority threshold met, not endorsement."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/integrations/opencode/README.md",
+        "revision": "32ac2d8c44694619792badbc325e277f3f600e90",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged V1 1.18.29+ server() and V2 setup(), differing hooks/config; V2 slash commands not detected and explicit forget hook absent as documented. Auto-capture/idle/deletion/shutdown, disk queue and detached sender; optional remote service and retrieved quotes sent to model. Author documentation/source support, no independent runtime."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/docs/forgetting.md",
+        "revision": "32ac2d8c44694619792badbc325e277f3f600e90",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Forget operation can differ from deleting conversations; older backups, exports, host transcripts or provider records may retain data. No blanket erasure assurance. Scope token handling, retention, service model credential and disable switches."
+      }
+    ],
+    "reopen_condition": "Pin published plugin/service versions and exact tested V1/V2 releases, make automatic capture/recall/forget and optional remote/external-model data paths explicit, scope deletion to memories versus host/provider/backup records, consent/disable and retention. Enhanced review."
+  },
+  {
+    "schema_version": 1,
+    "number": 1244,
+    "title": "docs: add dusk-bot to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1244",
+    "head_sha": "1aa452bd85917897493b62e449005f84d0acf0b5",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Documented V1 ACP integration; released source pins OpenCode 1.19.4. Source-available PolyForm Noncommercial, not open source in ordinary OSI sense; scope/eligibility policy requires decision. Broad account/browser/routines permissions and hosted/local data boundaries require enhanced review.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1244",
+        "revision": "1aa452bd85917897493b62e449005f84d0acf0b5",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/projects/dusk-bot.yaml, 540 bytes, blob f4ab7333eadd96a5cecd90d563ac8b824edf9139; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/DuskBotAI/duskbot",
+        "revision": "dd5d0e541bc6ffd0411ee852a37335e7930cdf8b",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 945 stars, created 2026-11-05T20:43:18Z, pushed 2026-12-28T12:47:22Z, PolyForm Noncommercial per LICENSE. Latest tagged release v0.2.50 resolves eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6, main dd5d0e541bc6ffd0411ee852a37335e7930cdf8b. Ordinary priority threshold met, not endorsement."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/DuskBotAI/duskbot/blob/eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6/docs/opencode-go.md",
+        "revision": "eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged source describes official CLI stdio ACP, existing provider auth reused, optional keys persisted in server config and injected into OpenCode child, local/cloud modes. Anonymous free fallback claimed, not live price or provider proof. Tests code/docs only."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/DuskBotAI/duskbot/blob/eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6/server/drivers/acp/opencode-release.ts",
+        "revision": "eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Tagged standalone binary pin OpenCode 1.19.4 with author hash verification policy. No downloaded/verified binary, no V2 evidence."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/DuskBotAI/duskbot/blob/eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6/LICENSE",
+        "revision": "eda369caa7fbdc6b3b5d21b187dc8517c00f7eb6",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "PolyForm Noncommercial 1.0.0; commercial use requires separate license. Public source is noncommercial, not blanket open-source label; final directory policy pending."
+      }
+    ],
+    "reopen_condition": "Retain explicit source-available noncommercial label, pin V1 host and release support, clarify local/cloud account and browser/routine permission/data/revocation boundaries, exact V2 status unknown; policy eligibility plus enhanced review."
+  },
+  {
+    "schema_version": 1,
+    "number": 1245,
+    "title": "docs: add free-kilo-gateway to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1245",
+    "head_sha": "1b581397e436b66f4cbff60e24b0e90950473431",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Source distinguishes V1/V2 provider formats but actual patcher strips JSONC comments and rewrites JSON, contradicting submission's preservation claim. Global config edits and remote model health probes require explicit scope/consent; exact host versions and release proof unknown. Traction below ordinary threshold.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1245",
+        "revision": "1b581397e436b66f4cbff60e24b0e90950473431",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/projects/free-kilo-gateway.yaml, 454 bytes, blob 2c59443d75fa78fafa5cf47944fc34e0789dbcc6; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/anxkhn/free-kilo-gateway",
+        "revision": "35525e33c371c2112c47c79bca241b9b9a479be8",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 11 stars, created 2026-02-23T09:22:53Z, pushed 2026-12-28T04:50:37Z, MIT. Latest release endpoint 404; no verified released artifact. Ordinary priority threshold not met; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/anxkhn/free-kilo-gateway/blob/35525e33c371c2112c47c79bca241b9b9a479be8/README.md",
+        "revision": "35525e33c371c2112c47c79bca241b9b9a479be8",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Documents keyless provider setup, V2 providers and --v1 legacy provider shape; default health checks contact remote gateway/model endpoint. No exact tested host matrix, no release confirmed."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/anxkhn/free-kilo-gateway/blob/35525e33c371c2112c47c79bca241b9b9a479be8/patch.js",
+        "revision": "35525e33c371c2112c47c79bca241b9b9a479be8",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Actual source stripJsonc then JSON.parse, serializes updated config via JSON.stringify/temp rename: strips comments and trailing commas instead of preserving them. Replaces provider block/stale models and drops old provider entry in V2; config changes require review/rollback and remote probe authorization."
+      }
+    ],
+    "reopen_condition": "Correct comment-preservation claim and explain atomic config edit/rollback and remote health-check authorization; pin exact tested V1/V2 versions and source, distinguish today's free model catalog from guarantee; traction exception and enhanced review."
+  },
+  {
+    "schema_version": 1,
+    "number": 1246,
+    "title": "docs: add opencode-usage to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1246",
+    "head_sha": "297f852265474b85c646597551bae104b7631707",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Local read-only usage aggregation is useful legacy candidate, but exact tested V1 floor unknown and no V2 support established. Source reads local session database and displays usage; clarify scope and package provenance. Traction and recency below ordinary threshold, hold under agreed policy rather than age rejection.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1246",
+        "revision": "297f852265474b85c646597551bae104b7631707",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/plugins/opencode-usage.yaml, 423 bytes, blob 93db023c005dc85077c4a0888d96990c5a152caa; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/anxkhn/opencode-usage",
+        "revision": "751977f0336aa86c9edacd2aded443c7042da016",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 1 stars, created 2026-06-28T04:06:36Z, pushed 2026-06-28T06:03:30Z, GPL-3.0. Latest release endpoint 404; no verified released artifact. Ordinary priority threshold not met; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/anxkhn/opencode-usage/blob/751977f0336aa86c9edacd2aded443c7042da016/README.md",
+        "revision": "751977f0336aa86c9edacd2aded443c7042da016",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Documents /usage TUI command and global config, report engine reads own local SQLite, Node 22+ fallback, mock host test described. No exact tested V1 release or V2 evidence; remote install unpinned."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/anxkhn/opencode-usage/blob/751977f0336aa86c9edacd2aded443c7042da016/usage.mjs",
+        "revision": "751977f0336aa86c9edacd2aded443c7042da016",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Source opens Bun SQLite readonly and Node SQLite readOnly, reads assistant usage/cost/token metadata, XDG/path overrides. No actual user's DB opened. Confirm exact scope and no other data egress."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/anxkhn/opencode-usage/blob/751977f0336aa86c9edacd2aded443c7042da016/usage-plugin.ts",
+        "revision": "751977f0336aa86c9edacd2aded443c7042da016",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Legacy @opencode-ai/plugin/tui import, no V2-native entrypoint established. No execution."
+      }
+    ],
+    "reopen_condition": "Provide pinned exact working legacy host version/SQLite schema and release/source installation, retain V2 unknown, clarify local read-only evidence and scope. Eligibility/maintenance policy review and reconsideration path; no automatic rejection."
+  },
+  {
+    "schema_version": 1,
+    "number": 1247,
+    "title": "docs: add opencode-vacuum to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1247",
+    "head_sha": "6aa4cb1f269a09b66f0cf252997c2be5da28fe60",
+    "reviewed_at": "2026-12-28T13:01:55Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Destructive session cleanup + SQLite write operations need enhanced review despite preview and confirmation controls. Source supports a legacy TUI surface, exact tested V1 version unknown, V2 unverified. Traction/recency hold separate from irreversible operation concern; no actual deletion.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1247",
+        "revision": "6aa4cb1f269a09b66f0cf252997c2be5da28fe60",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Open exact head/base bb95bd0c. Sole regular 100644 data/plugins/opencode-vacuum.yaml, 415 bytes, blob 09499254040721fa1ae0bd04f6ba1d3fb7ab1109; Separate actual trusted Node data-only validation passed individually (207 YAML/201 IDs) and twenty current-head candidates combined (226/220); no runtime/live merge qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/anxkhn/opencode-vacuum",
+        "revision": "fc8f711b61270b73406b12fea7367f519321ac9b",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Public unarchived, 1 stars, created 2026-06-28T17:33:02Z, pushed 2026-06-28T17:43:24Z, GPL-3.0. Latest release endpoint 404; no verified released artifact. Ordinary priority threshold not met; no automatic rejection."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/anxkhn/opencode-vacuum/blob/fc8f711b61270b73406b12fea7367f519321ac9b/README.md",
+        "revision": "fc8f711b61270b73406b12fea7367f519321ac9b",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Describes preview, age/size OR matching, keep-per-folder, shared/current protections, confirmation, deletion via host session.delete and final VACUUM. Explicit write-lock warning; no independent safety guarantee."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/anxkhn/opencode-vacuum/blob/fc8f711b61270b73406b12fea7367f519321ac9b/vacuum.mjs",
+        "revision": "fc8f711b61270b73406b12fea7367f519321ac9b",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Source reads local session/event database for planning, has writable vacuum path; env overrides selection. No actual database opened, no operation executed."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/anxkhn/opencode-vacuum/blob/fc8f711b61270b73406b12fea7367f519321ac9b/vacuum-plugin.ts",
+        "revision": "fc8f711b61270b73406b12fea7367f519321ac9b",
+        "observed_at": "2026-12-28T13:01:55Z",
+        "note": "Legacy @opencode-ai/plugin/tui; invokes host session.delete then VACUUM, preview/confirmation presented. Exact V1 floor/V2 unknown, need recovery/backup and failure-path evidence (not demonstrated)."
+      }
+    ],
+    "reopen_condition": "Clarify exact legacy host versions, database and irreversible deletion scope; document backup/restore, active/shared preservation, partial deletion/failure behavior, confirmation and vacuum lock. No live session tests; enhanced review and agreed eligibility exception."
   }
 ]
