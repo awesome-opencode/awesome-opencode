@@ -1,0 +1,4 @@
+name: opencode-vacuum
+repo: https://github.com/anxkhn/opencode-vacuum
+tagline: Adds a /vacuum slash command to interactively prune old OpenCode sessions and shrink opencode.db.
+description: OpenCode plugin that adds a /vacuum slash command with interactive prune rules (age, size, keep-per-folder) to preview matching sessions, delete old history, and run SQLite VACUUM to reclaim disk space. Supports OpenCode V1.
