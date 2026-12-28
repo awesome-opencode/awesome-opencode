@@ -1,0 +1,11 @@
+name: boxfor
+repo: https://github.com/boxforai/boxfor
+homepage: https://boxfor.ai
+tagline: 26-tool MCP server and CLI for isolated Ubuntu 24.04 Linux VMs and zero-signup HTTPS/WSS app deploys
+description: "Open-source MCP server (Streamable HTTP remote URL https://boxfor.ai/mcp?guest=1 or local stdio via npx/uvx) and CLI compatible with OpenCode V1 and V2. Gives coding agents an isolated Ubuntu 24.04 Linux VM with a persistent 5 GB /data disk, automatic Let's Encrypt HTTPS/WSS routing in ~5s, 16 one-call self-hosted open-source apps (PocketBase, n8n, Gitea, Uptime Kuma), and a built-in zero-key NVIDIA RTX GPU AI sidecar (Whisper STT, Kokoro TTS, bge-m3 embeddings, OCR, NVENC) — zero signup, zero CAPTCHA, and 72-hour non-sleeping free previews. MIT."
+tags:
+  - mcp
+  - deployment
+  - sandbox
+  - linux-vm
+  - opencode
