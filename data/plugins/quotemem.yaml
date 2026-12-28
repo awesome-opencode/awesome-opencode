@@ -1,0 +1,33 @@
+name: QuoteMem
+repo: https://github.com/QuoteMem/QuoteMem
+homepage: https://quotemem.github.io/QuoteMem/
+tagline: Long-term memory that keeps the exact quote behind every memory
+description: >-
+  OpenCode V1 and V2 plugin for a memory service that runs on your own computer.
+  It saves the conversation every few turns, adds relevant memories with their quoted
+  source lines when a message asks about the past, and carries out requests to forget.
+  An MCP server adds search, version history, provenance and a two-step forget.
+  Needs uv, Node 20.3 or later and an API key for a chat model.
+min_version: "1.18.29"
+scope:
+  - global
+  - project
+tags:
+  - memory
+  - mcp
+  - provenance
+installation: |
+  Set up the memory service once:
+
+  ```sh
+  npx quotemem setup
+  ```
+
+  Then print the block for your `opencode.jsonc` and merge it:
+
+  ```sh
+  npm install --global quotemem
+  quotemem install opencode
+  ```
+
+  Details for V1 and V2: https://github.com/QuoteMem/QuoteMem/tree/main/integrations/opencode
