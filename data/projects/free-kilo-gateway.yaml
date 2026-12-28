@@ -1,0 +1,4 @@
+name: Free Kilo Gateway
+repo: https://github.com/anxkhn/free-kilo-gateway
+tagline: Add free Kilo Gateway models to your OpenCode configuration with a single command.
+description: Configures free Kilo Gateway models in OpenCode with no API key required. Uses the native keyless OpenAI-compatible provider in OpenCode V2 and preserves opencode.jsonc comments and trailing commas, with a --v1 flag for OpenCode V1. Supports OpenCode V1 and V2. MIT license.
