@@ -1,0 +1,5 @@
+name: Droid
+repo: https://github.com/AlexanderDetkov/droid
+homepage: https://getdroid.app/
+tagline: Free, open-source Android AI agent that runs OpenCode on your phone and uses your apps on a hidden screen.
+description: Android 13+ app (GPL-3.0, no root, no PC) that installs OpenCode directly inside a small Linux environment on the phone so it can operate your apps on a separate virtual screen while you keep using your phone. Supports free OpenCode models out of the box with no account or API key, plus ChatGPT (Codex) and Claude (Claude Code), parallel tasks (a window per agent), scheduled and repeating routines, voice input in 15 languages, and interactive mini-app answers. Asks before sending messages or submitting forms. Supports OpenCode V2.
