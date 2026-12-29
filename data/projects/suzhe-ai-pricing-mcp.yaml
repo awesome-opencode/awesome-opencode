@@ -1,0 +1,5 @@
+name: SuZhe AI Pricing MCP
+repo: https://github.com/suzhe-ai/ai-pricing-mcp
+homepage: https://suzhe.ai/en/ai-cost-calculator
+tagline: Zero-auth MIT MCP server for 17-model LLM API cost math, >272K context cliffs, and AI/CLI error diagnostics.
+description: Open-source MIT Model Context Protocol (MCP) server exposing 5 read-only tools via local stdio or zero-auth Streamable HTTP (https://suzhe.ai/mcp) for comparing 17-model LLM API costs against fixed plans, modeling >272K context-cliff pricing and prompt-cache breakeven, checking live AI service status, and diagnosing API/CLI/Stripe error codes. Works with OpenCode V1 and V2 MCP configurations.
