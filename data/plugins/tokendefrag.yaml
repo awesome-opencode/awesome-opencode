@@ -1,0 +1,9 @@
+name: TokenDefrag
+repo: https://github.com/yuseferi/token-defrag
+tagline: Shortens bulky tool output before the model reads it
+description: |
+  OpenCode V2 only. A plugin backed by a local Go binary that measures repeated and oversized
+  tool output and, in opt-in live mode, shortens large plain-text results and failed shell logs
+  before the model reads them. Exit statuses are preserved and the originals are kept on disk.
+  It starts in a measure-only mode, sends no telemetry, and includes `tokendefrag estimate` to
+  check possible savings offline from your own OpenCode history.
