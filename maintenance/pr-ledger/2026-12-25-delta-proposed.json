@@ -1283,5 +1283,148 @@
       }
     ],
     "reopen_condition": "Thanks for submitting TokenDefrag. The real V2 integration and evaluation detail are helpful. Could you pin exact tested current-release hosts, clarify local conversation reads and live rewrite/original retention and cleanup, and link binary verification and opt-in/fail-open behavior?"
+  },
+  {
+    "schema_version": 1,
+    "number": 1255,
+    "title": "docs: add Loop to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1255",
+    "head_sha": "b430c666638656934a71e53bc4e6e0efde7c8bfb",
+    "reviewed_at": "2026-12-29T19:07:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Needs format update and enhanced review. Tagged source pins OpenCode 2.4.3 Windows x64; author-reported simulated provider test, not independent runtime. Tagline 138 characters exceeds catalog max 120; installer explicitly unsigned, default Windows execution unsandboxed, account/exit isolation and encrypted mobile relay change/approval authority need review. Emerging-age priority separate.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1255",
+        "revision": "b430c666638656934a71e53bc4e6e0efde7c8bfb",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 657 bytes, blob 056d680256f7d840e8c14e333e26d5aad42eb81e read and rehashed. Trusted schema rejected this candidate; tagline 138 > 120; no acceptance."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/gouzikit/loop",
+        "revision": "1f95c2da03872ff66325a019284a4c486b9090b5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "101 stars; created Dec20 06:41:26Z; pushed Dec29 16:26:10Z; Apache-2.0, public unarchived. Age below 30-day threshold; current stable release Dec29 09:40:31Z. Tag v1.2.86 resolves to pinned revision."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/gouzikit/loop/blob/1f95c2da03872ff66325a019284a4c486b9090b5/README.en.md",
+        "revision": "1f95c2da03872ff66325a019284a4c486b9090b5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Tag explains unsigned installer, no default Windows sandbox, remote pairing modes and permission differences, provider and relay data flows. Encryption and containment are upstream claims."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/gouzikit/loop/blob/1f95c2da03872ff66325a019284a4c486b9090b5/local/opencode-tool.js",
+        "revision": "1f95c2da03872ff66325a019284a4c486b9090b5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Pinned source declares OpenCode 2.4.3 and SHA-256 for official Windows ZIP and npm tarball; author describes a fake OpenAI provider test, not independently verified."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Loop. Please shorten the tagline to at most 120 characters, specify Windows/OpenCode 2.4.3 scope, and clarify installer provenance, local sandbox, account/exit boundaries and relay permissions. The unsigned installer and sensitive authority need enhanced review; age priority is a separate policy decision."
+  },
+  {
+    "schema_version": 1,
+    "number": 1256,
+    "title": "docs: add overdeck to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1256",
+    "head_sha": "0ec0f5c9bdbd4666b6006e74f4f41f35165b54ea",
+    "reviewed_at": "2026-12-29T19:07:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Enhanced review and scoped license/permission wording needed. Tagged ACP probe explicitly classifies OpenCode 1.x/2.x and checks CLI flags, not independent host runtime. Root MIT; hosted-service source FSL-1.1-MIT. Linked machines, remote agent/session access, approvals, webhooks and opt-in auto-merge/merge trains need review; data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1256",
+        "revision": "0ec0f5c9bdbd4666b6006e74f4f41f35165b54ea",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 752 bytes, blob 29827dff57e6e9da1f6e255ed9d9681cb4883fa3 read and rehashed. Trusted data-only individual and combined checks passed; no live merge/runtime."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/eltmon/overdeck",
+        "revision": "3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "38 stars, created Jan18 16:57:08Z, pushed Dec29 19:00:23Z; public unarchived MIT root. Latest release Dec28 22:26:18Z. Meets ordinary age/stars/freshness priority; mixed license. Tag v0.102.2 resolves to pinned revision."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/README.md",
+        "revision": "3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Tagged README describes issue pipeline, opt-in auto-merge, linked encrypted machines/session vault, sharing, MCP/bots/webhooks, hosted services separately FSL-1.1-MIT."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/src/lib/acp/opencode-probe.ts",
+        "revision": "3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Tagged source rejects unsupported major or ACP flag mismatch; recognizes 1.x and 2.x; does not establish full integration or all host versions."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/configuration/permissions.mdx",
+        "revision": "3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Docs specify permission modes and unattended approval behavior for Claude/Codex; OpenCode authority independently unverified."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Overdeck. Please distinguish the MIT control plane from FSL-licensed hosted services, note supported OpenCode ACP modes/versions, and clarify linked-machine/session data, approval and merge controls. We need enhanced review for those capabilities before listing."
+  },
+  {
+    "schema_version": 1,
+    "number": 1257,
+    "title": "docs: add diffler to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1257",
+    "head_sha": "240c1075e24f4fd9fbad4eac704227a78cce8183",
+    "reviewed_at": "2026-12-29T19:07:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Scoped update/enhanced review. Tagged documentation pins Diffler release and OpenCode MCP setup, but exact tested OpenCode major and Events support unverified. Local MCP spans open repositories and supports comment edit/delete, project selection, source diff/read access; review only, no host or package runtime. Data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1257",
+        "revision": "240c1075e24f4fd9fbad4eac704227a78cce8183",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 397 bytes, blob a8a1bd82a3344f64be92557e664af31a27c633c0 read and rehashed. Trusted data-only individual and combined checks passed; no live merge/runtime."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/matheusfillipe/diffler",
+        "revision": "c21decc661c9b0d9045302c0ffaf0ed445a509e5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "64 stars; created Jun11 12:45:27Z; pushed Dec28 18:21:18Z; Apache-2.0, public unarchived. Latest release Dec28 18:20:39Z; ordinary priority thresholds met. Tag v0.26.0 resolves to pinned revision."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/README.md",
+        "revision": "c21decc661c9b0d9045302c0ffaf0ed445a509e5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Tagged setup includes local npx MCP proxy, optional direct Events connection and commands; global command download tracks main, not an immutable release."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/docs/mcp.md",
+        "revision": "c21decc661c9b0d9045302c0ffaf0ed445a509e5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Loopback MCP exposes review diff and cross-repo project discovery, edits/deletes comment threads, focus and walkthrough data, and publishes review.comment events. Scope, authentication and client authority need review."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/npm/diffler-mcp/package.json",
+        "revision": "c21decc661c9b0d9045302c0ffaf0ed445a509e5",
+        "observed_at": "2026-12-29T19:07:00Z",
+        "note": "Manifest version 0.26.0, stdio to HTTP proxy; actual npm publication/provenance and runtime unverified."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Diffler. Please add exact tested OpenCode major/version (including Events vs polling/proxy), a pinned installation path, and clarify local multi-repo data and comment-write permissions. We will review those boundaries alongside compatibility."
   }
 ]

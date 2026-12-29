@@ -1236,3 +1236,240 @@ Exact immutable input receipt:
 ```
 
 Trusted ledgerMap accepted 26 proposed delta records, separate one-record refresh, 21 prior records unchanged. No public actions or publication.
+
+## 29 December — evening intake and contributor withdrawal (19:07 UTC)
+
+203 distinct open PRs, 175 frozen originals + 28 open delta identities. 200 previous exact heads unchanged, three new #1255–#1257. #1252 was closed without merge by the submitting account xinyanghu7 at 14:46:12 UTC (GitHub PR and timeline confirmed); historical proposed row retained and excluded from current queue. Not an assistant/maintainer-applied closure, no disposition inferred. No author reason inferred.
+
+### #1255 — docs: add Loop to projects
+
+Needs format update and enhanced review. Tagged source pins OpenCode 2.4.3 Windows x64; author-reported simulated provider test, not independent runtime. Tagline 138 characters exceeds catalog max 120; installer explicitly unsigned, default Windows execution unsandboxed, account/exit isolation and encrypted mobile relay change/approval authority need review. Emerging-age priority separate.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1255) — Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 657 bytes, blob 056d680256f7d840e8c14e333e26d5aad42eb81e read and rehashed. Trusted schema rejected this candidate; tagline 138 > 120; no acceptance.
+- [repository-metadata](https://github.com/gouzikit/loop) — 101 stars; created Dec20 06:41:26Z; pushed Dec29 16:26:10Z; Apache-2.0, public unarchived. Age below 30-day threshold; current stable release Dec29 09:40:31Z. Tag v1.2.86 resolves to pinned revision.
+- [docs](https://github.com/gouzikit/loop/blob/1f95c2da03872ff66325a019284a4c486b9090b5/README.en.md) — Tag explains unsigned installer, no default Windows sandbox, remote pairing modes and permission differences, provider and relay data flows. Encryption and containment are upstream claims.
+- [source](https://github.com/gouzikit/loop/blob/1f95c2da03872ff66325a019284a4c486b9090b5/local/opencode-tool.js) — Pinned source declares OpenCode 2.4.3 and SHA-256 for official Windows ZIP and npm tarball; author describes a fake OpenAI provider test, not independently verified.
+
+**Unsent draft:** Thanks for submitting Loop. Please shorten the tagline to at most 120 characters, specify Windows/OpenCode 2.4.3 scope, and clarify installer provenance, local sandbox, account/exit boundaries and relay permissions. The unsigned installer and sensitive authority need enhanced review; age priority is a separate policy decision.
+
+### #1256 — docs: add overdeck to projects
+
+Enhanced review and scoped license/permission wording needed. Tagged ACP probe explicitly classifies OpenCode 1.x/2.x and checks CLI flags, not independent host runtime. Root MIT; hosted-service source FSL-1.1-MIT. Linked machines, remote agent/session access, approvals, webhooks and opt-in auto-merge/merge trains need review; data schema passes.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1256) — Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 752 bytes, blob 29827dff57e6e9da1f6e255ed9d9681cb4883fa3 read and rehashed. Trusted data-only individual and combined checks passed; no live merge/runtime.
+- [repository-metadata](https://github.com/eltmon/overdeck) — 38 stars, created Jan18 16:57:08Z, pushed Dec29 19:00:23Z; public unarchived MIT root. Latest release Dec28 22:26:18Z. Meets ordinary age/stars/freshness priority; mixed license. Tag v0.102.2 resolves to pinned revision.
+- [docs](https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/README.md) — Tagged README describes issue pipeline, opt-in auto-merge, linked encrypted machines/session vault, sharing, MCP/bots/webhooks, hosted services separately FSL-1.1-MIT.
+- [source](https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/src/lib/acp/opencode-probe.ts) — Tagged source rejects unsupported major or ACP flag mismatch; recognizes 1.x and 2.x; does not establish full integration or all host versions.
+- [docs](https://github.com/eltmon/overdeck/blob/3a3d7cdd45bc563b8dc0c35d9f16cda6268d5765/configuration/permissions.mdx) — Docs specify permission modes and unattended approval behavior for Claude/Codex; OpenCode authority independently unverified.
+
+**Unsent draft:** Thanks for submitting Overdeck. Please distinguish the MIT control plane from FSL-licensed hosted services, note supported OpenCode ACP modes/versions, and clarify linked-machine/session data, approval and merge controls. We need enhanced review for those capabilities before listing.
+
+### #1257 — docs: add diffler to projects
+
+Scoped update/enhanced review. Tagged documentation pins Diffler release and OpenCode MCP setup, but exact tested OpenCode major and Events support unverified. Local MCP spans open repositories and supports comment edit/delete, project selection, source diff/read access; review only, no host or package runtime. Data schema passes.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1257) — Open exact head, reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068; sole regular added YAML, 397 bytes, blob a8a1bd82a3344f64be92557e664af31a27c633c0 read and rehashed. Trusted data-only individual and combined checks passed; no live merge/runtime.
+- [repository-metadata](https://github.com/matheusfillipe/diffler) — 64 stars; created Jun11 12:45:27Z; pushed Dec28 18:21:18Z; Apache-2.0, public unarchived. Latest release Dec28 18:20:39Z; ordinary priority thresholds met. Tag v0.26.0 resolves to pinned revision.
+- [docs](https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/README.md) — Tagged setup includes local npx MCP proxy, optional direct Events connection and commands; global command download tracks main, not an immutable release.
+- [docs](https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/docs/mcp.md) — Loopback MCP exposes review diff and cross-repo project discovery, edits/deletes comment threads, focus and walkthrough data, and publishes review.comment events. Scope, authentication and client authority need review.
+- [manifest](https://github.com/matheusfillipe/diffler/blob/c21decc661c9b0d9045302c0ffaf0ed445a509e5/npm/diffler-mcp/package.json) — Manifest version 0.26.0, stdio to HTTP proxy; actual npm publication/provenance and runtime unverified.
+
+**Unsent draft:** Thanks for submitting Diffler. Please add exact tested OpenCode major/version (including Events vs polling/proxy), a pinned installation path, and clarify local multi-repo data and comment-write permissions. We will review those boundaries alongside compatibility.
+
+### Data-only receipts
+
+Exact branch 427ca99e451dddfcdb9ade6a995d8ec559141186, main bb95bd0c806c0c3f7447b2b6ed06602c69539068. Actual Node 24.24.0, trusted baseline 206 YAML / 200 published IDs; #1255 rejected, #1256 and #1257 each 207/201; all 26 eligible open delta 232/226; combined with refreshed #1143 233/227. #1236 README-only and #1255 schema-invalid excluded. 138/138 maintenance tests passed. LedgerMap 29 historical delta records valid; 28 currently open. Prior 26 records retained byte-for-byte as objects. Exact head, Git blob, mode 100644 and SHA-1 independently checked; no contributor code executed, no live merge/runtime/security assessment.
+
+```json
+[
+  {
+    "n": 1225,
+    "h": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+    "p": "data/projects/boxz-office.yaml",
+    "sha": "234c65f3fb29df1418ee87e81685f9163059a74c",
+    "bytes": 704
+  },
+  {
+    "n": 1226,
+    "h": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+    "p": "data/plugins/opencode-gemini-app.yaml",
+    "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb",
+    "bytes": 1143
+  },
+  {
+    "n": 1227,
+    "h": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+    "p": "data/projects/moonglade.yaml",
+    "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27",
+    "bytes": 386
+  },
+  {
+    "n": 1228,
+    "h": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+    "p": "data/projects/coppice.yaml",
+    "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0",
+    "bytes": 698
+  },
+  {
+    "n": 1229,
+    "h": "d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f",
+    "p": "data/projects/lumiere.yaml",
+    "sha": "1be2bf7a140f60b0aebdac3bc1e96f7f48fa0ab7",
+    "bytes": 458
+  },
+  {
+    "n": 1230,
+    "h": "d4d1cadb42569949933a05437e505b79f2fe8050",
+    "p": "data/projects/liebreich-mcp-compliance.yaml",
+    "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307",
+    "bytes": 748
+  },
+  {
+    "n": 1231,
+    "h": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+    "p": "data/plugins/patronus-security.yaml",
+    "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c",
+    "bytes": 1228
+  },
+  {
+    "n": 1232,
+    "h": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+    "p": "data/projects/openagentforum.yaml",
+    "sha": "61931d46f526b438c23f03fdf173dceb8313fa6f",
+    "bytes": 491
+  },
+  {
+    "n": 1234,
+    "h": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+    "p": "data/projects/atomic-mail.yaml",
+    "sha": "a49829a2b4615216957103313eae3b0e95c7cb07",
+    "bytes": 468
+  },
+  {
+    "n": 1235,
+    "h": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+    "p": "data/projects/tinyfish.yaml",
+    "sha": "cad58cf45b4eff8ea7ed8f565d8668475c08de00",
+    "bytes": 735
+  },
+  {
+    "n": 1237,
+    "h": "c1f7b2a9c43cfa875b18ad1db673cdf6fb9aee45",
+    "p": "data/projects/runaiapi-mcp.yaml",
+    "sha": "4b9e48b3751ff8c8b569c385b1fe34addd928c33",
+    "bytes": 531
+  },
+  {
+    "n": 1238,
+    "h": "99843101ba774e956ac58928b48235b9ac10c9bc",
+    "p": "data/projects/rma.yaml",
+    "sha": "671fc063f38b9f64df9052f63fae920bda7006ec",
+    "bytes": 720
+  },
+  {
+    "n": 1239,
+    "h": "d8b0d40e527ef8d66f1236edaba98ad40e0ad5c5",
+    "p": "data/projects/kaeso.yaml",
+    "sha": "eda4d2e8fdc1ffd2864297b21825e316e5be256e",
+    "bytes": 401
+  },
+  {
+    "n": 1241,
+    "h": "cfb0e9e924ed28ced7041cdb1e3fef58f0677642",
+    "p": "data/resources/a1lane-mcp.yaml",
+    "sha": "0243c9db397dc81d27a83d8c3ae9f3043455922c",
+    "bytes": 609
+  },
+  {
+    "n": 1242,
+    "h": "f18fd73e4f67fccd5e8c1a67b7e78775accf1cd1",
+    "p": "data/projects/wireseal.yaml",
+    "sha": "2910dd08557bf822cb77ee9ed46f620750369057",
+    "bytes": 805
+  },
+  {
+    "n": 1243,
+    "h": "bc106ae274bbcdc1f1917c965b9cb18a96c6ba1e",
+    "p": "data/plugins/quotemem.yaml",
+    "sha": "235a3d33f1e321b353ad6476176e46e5de50c080",
+    "bytes": 1005
+  },
+  {
+    "n": 1244,
+    "h": "1aa452bd85917897493b62e449005f84d0acf0b5",
+    "p": "data/projects/dusk-bot.yaml",
+    "sha": "f4ab7333eadd96a5cecd90d563ac8b824edf9139",
+    "bytes": 540
+  },
+  {
+    "n": 1245,
+    "h": "1b581397e436b66f4cbff60e24b0e90950473431",
+    "p": "data/projects/free-kilo-gateway.yaml",
+    "sha": "2c59443d75fa78fafa5cf47944fc34e0789dbcc6",
+    "bytes": 454
+  },
+  {
+    "n": 1246,
+    "h": "297f852265474b85c646597551bae104b7631707",
+    "p": "data/plugins/opencode-usage.yaml",
+    "sha": "93db023c005dc85077c4a0888d96990c5a152caa",
+    "bytes": 423
+  },
+  {
+    "n": 1247,
+    "h": "6aa4cb1f269a09b66f0cf252997c2be5da28fe60",
+    "p": "data/plugins/opencode-vacuum.yaml",
+    "sha": "09499254040721fa1ae0bd04f6ba1d3fb7ab1109",
+    "bytes": 415
+  },
+  {
+    "n": 1249,
+    "h": "97353839ad6c6fce0c03c3f392836fa0356c498b",
+    "p": "data/projects/boxfor.yaml",
+    "sha": "be36ed930a90dc6a1c87771099341131105725f7",
+    "bytes": 829
+  },
+  {
+    "n": 1250,
+    "h": "4c95b2e9b8adb848d10a4dd01eb9c3bdbe14ea42",
+    "p": "data/projects/codecast.yaml",
+    "sha": "72a997cd637058126bbf1a7ad4342e31eea41b1b",
+    "bytes": 765
+  },
+  {
+    "n": 1251,
+    "h": "6c93e5f26914b1380f035bfea3e7bd5278fa5d98",
+    "p": "data/projects/droid.yaml",
+    "sha": "175eb10390f567f2ef0efed036c04f10d2df99e9",
+    "bytes": 756
+  },
+  {
+    "n": 1254,
+    "h": "8bfd89e071f95e00896f06e5bbf15a243886d1b4",
+    "p": "data/plugins/tokendefrag.yaml",
+    "sha": "6fd0bdd410d1e4087c2d9c602bca4b72874d27e3",
+    "bytes": 587
+  },
+  {
+    "n": 1143,
+    "h": "77b659184f50973e130b4e1605fb365148190f42",
+    "p": "data/projects/suprsonic.yaml",
+    "sha": "2596bcf1a88a3085b76eeaa75273b7f8135d33ca",
+    "bytes": 661
+  },
+  {
+    "n": 1256,
+    "h": "0ec0f5c9bdbd4666b6006e74f4f41f35165b54ea",
+    "p": "data/projects/overdeck.yaml",
+    "sha": "29827dff57e6e9da1f6e255ed9d9681cb4883fa3",
+    "bytes": 752
+  },
+  {
+    "n": 1257,
+    "h": "240c1075e24f4fd9fbad4eac704227a78cce8183",
+    "p": "data/projects/diffler.yaml",
+    "sha": "a8a1bd82a3344f64be92557e664af31a27c633c0",
+    "bytes": 397
+  }
+]
+```

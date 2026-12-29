@@ -73,3 +73,7 @@ Complete non-atomic paginated metadata: 196 distinct open, 175 frozen identities
 ## Subsequent checkpoint, 29 December 13:08 UTC
 
 Complete non-atomic paginated metadata: 201 distinct open, 175 frozen identities + 26 delta proposals. 195 of 196 prior current targets unchanged, #1143 changed (separate refreshed proposal), #1249/#1250/#1251/#1252/#1254 sole additions, no disappeared prior IDs. All creation timestamps present, median current open age 18.73 days, oldest #427 199.10 days, buckets <7 / 7–<30 / 30–<90 / ≥90 = 43 / 97 / 59 / 2. Twenty-six delta identities: one unknown, twenty-five needs update, proposed only; twenty-five eligible current-head YAML candidates checked, #1236 README-only hold. Not gross arrivals, actual human review or outcome throughput. [Intake evidence](pr-intake-delta-2026-12-25.md). No public action or policy activation.
+
+## Subsequent checkpoint, 29 December 19:07 UTC
+
+203 distinct open, 175 frozen + 28 open delta (29 historical). 200 prior exact heads unchanged, #1255–#1257 new, #1252 submitting account closed unmerged. Median 18.90 days, oldest #427 199.35 days; buckets 40 / 102 / 59 / 2. 26 eligible open delta passed data validation, #1236 README-only, #1255 schema-invalid. No maintainer closure/approval or gross arrival metric inferred. [Intake evidence](pr-intake-delta-2026-12-25.md#29-december--evening-intake-and-contributor-withdrawal-1907-utc).
