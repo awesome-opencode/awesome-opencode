@@ -1,0 +1,4 @@
+name: diffler
+repo: https://github.com/matheusfillipe/diffler
+tagline: Git TUI where you comment on the diff and opencode fixes the code and replies in the thread
+description: A magit-like git client for the terminal. opencode reads your diff comments over MCP, fixes the code and answers inline, and with MCP Events it reacts as you write them. Includes /df, /dfa and /dfr commands for opencode.
