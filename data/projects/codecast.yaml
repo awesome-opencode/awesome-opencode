@@ -1,0 +1,11 @@
+name: Codecast
+repo: https://github.com/codecast-sh/codecast
+tagline: Read, search and answer OpenCode sessions from the web, a Mac app or an iPhone, beside your other coding agents
+description: Open source (MIT) workspace that records OpenCode sessions from OpenCode's own session store, with no plugin to install. Each session shows its prompts, tool calls and diffs in one inbox with sessions from Claude Code, Codex, Cursor and others, from every machine you connect. You can reply to a session or start a new one from the app, and search past sessions. Checked with OpenCode V1 (1.18.31); its optional separate login profiles need V2.
+tags:
+  - session-history
+  - multi-agent
+  - remote
+  - search
+  - gui
+homepage: https://codecast.sh/documentation/opencode
