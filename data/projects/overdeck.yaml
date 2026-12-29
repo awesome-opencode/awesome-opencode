@@ -1,0 +1,17 @@
+name: Overdeck
+repo: https://github.com/eltmon/overdeck
+homepage: https://overdeck.ai
+tagline: Open-source control plane that runs OpenCode and other coding agents from issue to merged pull request
+description: >-
+  Overdeck is a free, MIT-licensed control plane for AI coding agents. It runs
+  OpenCode (1.x and 2.x) through persistent ACP sessions, alongside Claude Code,
+  Codex and other coding agents. An issue goes through planning, a work agent in
+  its own git worktree, review at the exact commit and tests, and you click
+  Merge. It has a web dashboard with up to four conversations side by side, a
+  CLI with more than 100 pan commands, and linked machines.
+tags:
+  - orchestration
+  - multi-agent
+  - worktrees
+  - code-review
+  - opencode
