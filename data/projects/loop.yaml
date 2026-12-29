@@ -1,0 +1,4 @@
+name: Loop
+repo: https://github.com/gouzikit/loop
+tagline: Local-first Windows workbench for Claude Code, Codex, Antigravity, and OpenCode with per-account exit isolation and encrypted phone relay.
+description: Open-source desktop workbench and multi-account orchestrator with zero npm runtime dependencies (~28 MB WebView2 installer). Supports Code chat with automatic folder snapshots and Flow parallel jobs with line-by-line diff review, connects OpenCode for bring-your-own-key APIs alongside Claude Code, Codex, and Antigravity, enforces Fail-Closed per-account proxy and SSH tunnel exits, and includes an end-to-end encrypted mobile relay. Apache-2.0.
