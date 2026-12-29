@@ -1033,5 +1033,255 @@
       }
     ],
     "reopen_condition": "Clarify exact legacy host versions, database and irreversible deletion scope; document backup/restore, active/shared preservation, partial deletion/failure behavior, confirmation and vacuum lock. No live session tests; enhanced review and agreed eligibility exception."
+  },
+  {
+    "schema_version": 1,
+    "number": 1249,
+    "title": "docs: add boxfor to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1249",
+    "head_sha": "97353839ad6c6fce0c03c3f392836fa0356c498b",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Generic MCP setup, exact V1/V2 host testing not established; hosted archive upload, remote VM command/reset, public routes, credentials and paid features require enhanced review. Priority threshold not demonstrated.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1249",
+        "revision": "97353839ad6c6fce0c03c3f392836fa0356c498b",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/boxfor.yaml, 829 bytes, blob be36ed930a90dc6a1c87771099341131105725f7 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/boxforai/boxfor",
+        "revision": "884fc30f9be1d8af6e103e8817eb76a639108cac",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Unarchived public repository; cached 0 stars, exact live creation/push unconfirmed; no GitHub release observed. Package manifest 1.3.2 is source only."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/README.md",
+        "revision": "884fc30f9be1d8af6e103e8817eb76a639108cac",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Generic MCP configuration and provider manifests, not tested OpenCode major/version; broader .env* exclusion described."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/package.json",
+        "revision": "884fc30f9be1d8af6e103e8817eb76a639108cac",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Version 1.3.2 source manifest, not verified published artifact."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/src/client.mjs",
+        "revision": "884fc30f9be1d8af6e103e8817eb76a639108cac",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Archive upload, local claim key, remote execution, public deploy and reset paths. Actual exclude list includes .env rather than all .env*; no service call executed."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting boxfor. Could you add the exact OpenCode V1/V2 host/configuration and release checked, what files and credentials can be uploaded or retained, and the controls around remote execution, public deployment, reset and paid operations? We would review the hosted boundary separately; no automatic age or traction rejection."
+  },
+  {
+    "schema_version": 1,
+    "number": 1250,
+    "title": "docs: add codecast to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1250",
+    "head_sha": "4c95b2e9b8adb848d10a4dd01eb9c3bdbe14ea42",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Documented V1.18.31 Mac TUI/web response, V2 profile requirement is not general V2 runtime proof. Transcript sync, team sharing, remote launch and auto-approved session authority need enhanced review.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1250",
+        "revision": "4c95b2e9b8adb848d10a4dd01eb9c3bdbe14ea42",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/codecast.yaml, 765 bytes, blob 72a997cd637058126bbf1a7ad4342e31eea41b1b independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/codecast-sh/codecast",
+        "revision": "4cc93de26ebe4ef8507ed8c85b5d94cffd031574",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Public MIT, 57 stars, created 2025-12-10T02:44:09Z, pushed 2026-12-28T20:06:10Z; v1.1.796 tag, main 4b1c7e9d81aca3fcc26e1c04c37f8349c78613a2. Ordinary priority threshold met."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/codecast-sh/codecast/blob/4cc93de26ebe4ef8507ed8c85b5d94cffd031574/README.md",
+        "revision": "4cc93de26ebe4ef8507ed8c85b5d94cffd031574",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Cross-machine session history/sync, team sharing and remote launch; OpenCode auto-approved session path, not demonstrated as a sandbox."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/codecast-sh/codecast/blob/4cc93de26ebe4ef8507ed8c85b5d94cffd031574/packages/shared/contracts/agentClients.ts",
+        "revision": "4cc93de26ebe4ef8507ed8c85b5d94cffd031574",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Agent client contract for session observation/launch/serve/fork; source only."
+      },
+      {
+        "kind": "docs",
+        "url": "https://codecast.sh/documentation/opencode",
+        "revision": "4cc93de26ebe4ef8507ed8c85b5d94cffd031574",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "November 9 guide documents V1.18.31; phone/fork/switch/handoff untested, V2 profile requirement separate. Profile retains config and credential-agent boundaries."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Codecast. The V1 test and V2 profile distinction are useful. Could you pin the tested release and host/version coverage, explain transcript sync/sharing/retention and remote execution approval boundaries, and link to the installer or binary provenance?"
+  },
+  {
+    "schema_version": 1,
+    "number": 1251,
+    "title": "docs: add droid to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1251",
+    "head_sha": "6c93e5f26914b1380f035bfea3e7bd5278fa5d98",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Explicit OpenCode CLI adapter, dynamic latest binary with checksums, no exact tested V2 major/version. Persistent ADB/root access, provider screenshots, mini-app command bridge and prose approval limitations warrant enhanced review.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1251",
+        "revision": "6c93e5f26914b1380f035bfea3e7bd5278fa5d98",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/droid.yaml, 756 bytes, blob 175eb10390f567f2ef0efed036c04f10d2df99e9 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/AlexanderDetkov/droid",
+        "revision": "2855e7f62b211b2bf66e320d231762c9f845a5fb",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Unarchived public; page showed 136 stars, exact creation/push dates not confirmed; v0.13 tag Dec25 18:04:36Z, main 5cb773d8f90b4b686fcb427b857ae815aa62b0a3. APK signature independently unverified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/docs/how-it-works.md",
+        "revision": "2855e7f62b211b2bf66e320d231762c9f845a5fb",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "OpenCode musl adapter, provider auth, persistent ADB, --auto and data sent to selected provider; prose confirmation not proven enforceable."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/app/src/main/assets/setup/bin/droid-install-engine",
+        "revision": "2855e7f62b211b2bf66e320d231762c9f845a5fb",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Downloads current upstream musl artifact and checks digest from release metadata; dynamic latest is not pinned host evidence."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/README.md",
+        "revision": "2855e7f62b211b2bf66e320d231762c9f845a5fb",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Android app distribution and APK signer claim, not independently checked."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Droid. Could you identify the exact OpenCode and Android versions tested with the release, and document the ADB/root persistence and reset controls, provider data boundary, APK provenance and which confirmations are enforced rather than prompt-level?"
+  },
+  {
+    "schema_version": 1,
+    "number": 1252,
+    "title": "docs: add suzhe-ai-pricing-mcp to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1252",
+    "head_sha": "dda5e7ebe7f785154c4b6074ba61abfd53ea2115",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Generic MCP/other client docs, no exact V1/V2 OpenCode evidence. Diagnostic strings may contain sensitive data, hosted status/catalog and commercial activation/reseller pricing claims need enhanced editorial and data-boundary review.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1252",
+        "revision": "dda5e7ebe7f785154c4b6074ba61abfd53ea2115",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/suzhe-ai-pricing-mcp.yaml, 652 bytes, blob c559662a99e9629a83c078dcd036c332351b6f89 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/suzhe-ai/ai-pricing-mcp",
+        "revision": "0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Public MIT, 0 stars, created 2026-12-17T09:01:18Z, pushed Dec29 08:07:16Z; v1.5.0 Dec22; main 397a17f42408b1b80460a7614f93961f0cb4ccba. Below ordinary priority thresholds."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/README.md",
+        "revision": "0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Generic client MCP instructions, no specific OpenCode setup or tested major; pricing/activation claims distinct from actual tool functionality."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/package.json",
+        "revision": "0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Tagged stdio/bin entry; no dependencies declared, not an independently verified artifact."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/bin/server.mjs",
+        "revision": "0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Local stdio JSON-RPC tools; verbatim error_message diagnostic input, remote status/catalog fetch paths. Hosted deployment/logging not independently verified."
+      }
+    ],
+    "reopen_condition": "Thanks for the submission. Could you show an exact V1/V2 OpenCode configuration and tested release; distinguish pricing and diagnostic tools from commercial activation/reseller claims, and specify what data is sent, retained or logged? The normal eligibility exception remains a separate maintainer decision."
+  },
+  {
+    "schema_version": 1,
+    "number": 1254,
+    "title": "docs: add tokendefrag to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1254",
+    "head_sha": "8bfd89e071f95e00896f06e5bbf15a243886d1b4",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Actual V2 context hook, prior-version 2.4.x eval reports not current tag smoke. Local subprocess consumes conversation data, rewrites live inputs and retains originals. Enhanced review of data retention, mode/timeout and binary supply chain.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1254",
+        "revision": "8bfd89e071f95e00896f06e5bbf15a243886d1b4",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/plugins/tokendefrag.yaml, 587 bytes, blob 6fd0bdd410d1e4087c2d9c602bca4b72874d27e3 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/yuseferi/token-defrag",
+        "revision": "b1658eaa680d0882e65db4885a19cd4d67e99cc4",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Public MIT, 30 stars, created Nov27 22:47:40Z, pushed Dec29 12:29:39Z; v0.14.1 Dec28 22:06:15Z platform archives and SHA256SUMS, main b1403af85d3fa477987b816012d8e1b05105df69. Meets priority threshold."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/plugins/opencode/index.ts",
+        "revision": "b1658eaa680d0882e65db4885a19cd4d67e99cc4",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "V2 context callbacks, subprocess/stdin, live/shadow modes, 250ms fail-open bound, config handling. No independent runtime proof."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/docs/privacy.md",
+        "revision": "b1658eaa680d0882e65db4885a19cd4d67e99cc4",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Documents read-only local DB selection; original content stored for live recovery with 30-day cleanup on startup. Claim not independently verified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/docs/eval.md",
+        "revision": "b1658eaa680d0882e65db4885a19cd4d67e99cc4",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Reported OpenCode 2.4.2/2.4.4, Desktop 2.4.5 with earlier version, not v0.14.1 end-to-end."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting TokenDefrag. The real V2 integration and evaluation detail are helpful. Could you pin exact tested current-release hosts, clarify local conversation reads and live rewrite/original retention and cleanup, and link binary verification and opt-in/fail-open behavior?"
   }
 ]

@@ -1,0 +1,52 @@
+[
+  {
+    "schema_version": 1,
+    "number": 1143,
+    "title": "Add Suprsonic web data, search & MCP integration",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1143",
+    "head_sha": "77b659184f50973e130b4e1605fb365148190f42",
+    "reviewed_at": "2026-12-29T13:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Current head removes only non-expiring claim from price wording, no compatibility or scope correction. Generic hosted paid MCP/skill has no exact tested OpenCode major; personal data enrichment, paid requests, wallet/permissions and retention warrant enhanced review. Earlier traction deferral remains separate.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1143",
+        "revision": "77b659184f50973e130b4e1605fb365148190f42",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Open exact head; reported base c125252fe11f2021c58545e705d4f69d5c6092f0. Sole added regular 100644 data/projects/suprsonic.yaml, 661 bytes, blob 2596bcf1a88a3085b76eeaa75273b7f8135d33ca independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/founden-bot/suprsonic-skills",
+        "revision": "7097d13685bd73d70eb6a1b480ba3beac7285607",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Public MIT, 0 stars, created Dec11 08:21:44Z, pushed Dec29 12:50:09Z; v0.2.0 Dec25 21:15:43Z, main 1dd2a2af2283e23210fce83ced23ca4cb5f69e5f. Ordinary priority thresholds not met."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/founden-bot/suprsonic-skills/blob/7097d13685bd73d70eb6a1b480ba3beac7285607/README.md",
+        "revision": "7097d13685bd73d70eb6a1b480ba3beac7285607",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Tagged pricing and expiry statements differ from current main; avoid volatile specific prices in listing. Generic MCP auth setup, no explicit tested OpenCode host."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/founden-bot/suprsonic-skills/blob/7097d13685bd73d70eb6a1b480ba3beac7285607/skills/suprsonic-web-data/SKILL.md",
+        "revision": "7097d13685bd73d70eb6a1b480ba3beac7285607",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Remote bearer-auth enrichment and paid credits, personal email/phone data, 402/wallet paths. No service use tested."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/founden-bot/suprsonic-skills/blob/1dd2a2af2283e23210fce83ced23ca4cb5f69e5f/README.md",
+        "revision": "1dd2a2af2283e23210fce83ced23ca4cb5f69e5f",
+        "observed_at": "2026-12-29T13:08:00Z",
+        "note": "Current main describes 12-month credit validity and differing starter price; no exact OpenCode test."
+      }
+    ],
+    "reopen_condition": "Thanks for updating the pricing wording. Could you avoid volatile credit prices, add exact OpenCode version/configuration evidence, and clarify data destination, consent/retention, spend controls and any wallet or account permissions? We will keep the revised head separate from the historical review while considering eligibility."
+  }
+]

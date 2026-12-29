@@ -1,6 +1,6 @@
 # 25 December 2026 — separate new-submission delta queue
 
-**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the Dec 26 evening checkpoint, eleven at the midday Dec 27 checkpoint, fourteen at the Dec 27 evening checkpoint, twenty-one at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
+**Proposals and evidence only.** [Frozen 175-row ledger](../maintenance/pr-ledger/2026-12-24-proposed.json) and [detailed review index](../maintenance/pr-ledger/2026-12-24-detailed-review-index.json) are unchanged. The [new delta ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json) is a distinct delta input (three at 13:00 UTC; four at the Dec 25 evening checkpoint, five at the early Dec 26 checkpoint, seven at the midday Dec 26 checkpoint, eight at the Dec 26 evening checkpoint, eleven at the midday Dec 27 checkpoint, fourteen at the Dec 27 evening checkpoint, twenty-one at the Dec 28 midday checkpoint, twenty-six at the latest checkpoint below); never substitute it for the historical snapshot or silently merge decision counts.
 
 At the **13:00 UTC checkpoint**, two full descending open-PR pages were read at the start and re-read before the branch checkpoint: **178 open**, all original 175 still open at exactly their frozen heads, zero head drift or disappearances; three newcomers (#1225–1227), no newer arrivals at the recheck. All new rows are exact-head single added regular 100644 YAML paths, required fields and tagline length manually checked, source and repo metadata observed, with no exact stable ID or normalized repository URL collision in the existing 200 registry entries or other proposed upstream ledger references. This is not a claim of semantic uniqueness, production mergeability or acceptance. Each fresh public upstream is unarchived, at least 25 stars, older than 30 days, and recently pushed within 90 days. All meet current public metadata thresholds; that is not proof of runtime compatibility or safety. No public PR action or contributor communication.
 
@@ -954,3 +954,285 @@ Actual Node v24.24.0, clean detached local narrow S1 snapshot `5ab140704f303200a
 ```
 
 Separate actual Node `ledgerMap` verified five matching trusted validator/schema/presentation Git blobs, accepted twenty-one distinct proposed delta records, first fourteen exactly deep-equal, no observed effects. No live merge-ref/required CI, project runtime, package/signature provenance, hosted service data/security/financial assurance, policy approval or acceptance. All seven replies and separate Tuist acknowledgement unsent. No endpoint, accounts, installs, destructive actions or public PR actions.
+
+## 29 December — five new submissions and one refreshed head
+
+Observed 201 distinct open PRs across three non-atomic pages; 175 original identities + 26 delta proposals. 195 prior targets unchanged, #1143 changed, five additions, zero disappeared. Original #1097, delta #1229 and [refreshed #1143](pr-head-refresh-2026-12-29.md) retain separate current-head proposals. All five incoming entries and changed head are mechanically valid single regular YAML additions; no accepted/rejected actions.
+
+## #1249 — docs: add boxfor to projects (enhanced review; proposed)
+
+Generic MCP setup, exact V1/V2 host testing not established; hosted archive upload, remote VM command/reset, public routes, credentials and paid features require enhanced review. Priority threshold not demonstrated.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1249) — Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/boxfor.yaml, 829 bytes, blob be36ed930a90dc6a1c87771099341131105725f7 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification.
+- [repository-metadata](https://github.com/boxforai/boxfor) — Unarchived public repository; cached 0 stars, exact live creation/push unconfirmed; no GitHub release observed. Package manifest 1.3.2 is source only.
+- [docs](https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/README.md) — Generic MCP configuration and provider manifests, not tested OpenCode major/version; broader .env* exclusion described.
+- [manifest](https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/package.json) — Version 1.3.2 source manifest, not verified published artifact.
+- [source](https://github.com/boxforai/boxfor/blob/884fc30f9be1d8af6e103e8817eb76a639108cac/src/client.mjs) — Archive upload, local claim key, remote execution, public deploy and reset paths. Actual exclude list includes .env rather than all .env*; no service call executed.
+
+**Unsent contributor draft:**
+
+> Thanks for submitting boxfor. Could you add the exact OpenCode V1/V2 host/configuration and release checked, what files and credentials can be uploaded or retained, and the controls around remote execution, public deployment, reset and paid operations? We would review the hosted boundary separately; no automatic age or traction rejection.
+
+## #1250 — docs: add codecast to projects (enhanced review; proposed)
+
+Documented V1.18.31 Mac TUI/web response, V2 profile requirement is not general V2 runtime proof. Transcript sync, team sharing, remote launch and auto-approved session authority need enhanced review.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1250) — Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/codecast.yaml, 765 bytes, blob 72a997cd637058126bbf1a7ad4342e31eea41b1b independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification.
+- [repository-metadata](https://github.com/codecast-sh/codecast) — Public MIT, 57 stars, created 2025-12-10T02:44:09Z, pushed 2026-12-28T20:06:10Z; v1.1.796 tag, main 4b1c7e9d81aca3fcc26e1c04c37f8349c78613a2. Ordinary priority threshold met.
+- [docs](https://github.com/codecast-sh/codecast/blob/4cc93de26ebe4ef8507ed8c85b5d94cffd031574/README.md) — Cross-machine session history/sync, team sharing and remote launch; OpenCode auto-approved session path, not demonstrated as a sandbox.
+- [source](https://github.com/codecast-sh/codecast/blob/4cc93de26ebe4ef8507ed8c85b5d94cffd031574/packages/shared/contracts/agentClients.ts) — Agent client contract for session observation/launch/serve/fork; source only.
+- [docs](https://codecast.sh/documentation/opencode) — November 9 guide documents V1.18.31; phone/fork/switch/handoff untested, V2 profile requirement separate. Profile retains config and credential-agent boundaries.
+
+**Unsent contributor draft:**
+
+> Thanks for submitting Codecast. The V1 test and V2 profile distinction are useful. Could you pin the tested release and host/version coverage, explain transcript sync/sharing/retention and remote execution approval boundaries, and link to the installer or binary provenance?
+
+## #1251 — docs: add droid to projects (enhanced review; proposed)
+
+Explicit OpenCode CLI adapter, dynamic latest binary with checksums, no exact tested V2 major/version. Persistent ADB/root access, provider screenshots, mini-app command bridge and prose approval limitations warrant enhanced review.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1251) — Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/droid.yaml, 756 bytes, blob 175eb10390f567f2ef0efed036c04f10d2df99e9 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification.
+- [repository-metadata](https://github.com/AlexanderDetkov/droid) — Unarchived public; page showed 136 stars, exact creation/push dates not confirmed; v0.13 tag Dec25 18:04:36Z, main 5cb773d8f90b4b686fcb427b857ae815aa62b0a3. APK signature independently unverified.
+- [docs](https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/docs/how-it-works.md) — OpenCode musl adapter, provider auth, persistent ADB, --auto and data sent to selected provider; prose confirmation not proven enforceable.
+- [source](https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/app/src/main/assets/setup/bin/droid-install-engine) — Downloads current upstream musl artifact and checks digest from release metadata; dynamic latest is not pinned host evidence.
+- [docs](https://github.com/AlexanderDetkov/droid/blob/2855e7f62b211b2bf66e320d231762c9f845a5fb/README.md) — Android app distribution and APK signer claim, not independently checked.
+
+**Unsent contributor draft:**
+
+> Thanks for submitting Droid. Could you identify the exact OpenCode and Android versions tested with the release, and document the ADB/root persistence and reset controls, provider data boundary, APK provenance and which confirmations are enforced rather than prompt-level?
+
+## #1252 — docs: add suzhe-ai-pricing-mcp to projects (enhanced review; proposed)
+
+Generic MCP/other client docs, no exact V1/V2 OpenCode evidence. Diagnostic strings may contain sensitive data, hosted status/catalog and commercial activation/reseller pricing claims need enhanced editorial and data-boundary review.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1252) — Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/projects/suzhe-ai-pricing-mcp.yaml, 652 bytes, blob c559662a99e9629a83c078dcd036c332351b6f89 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification.
+- [repository-metadata](https://github.com/suzhe-ai/ai-pricing-mcp) — Public MIT, 0 stars, created 2026-12-17T09:01:18Z, pushed Dec29 08:07:16Z; v1.5.0 Dec22; main 397a17f42408b1b80460a7614f93961f0cb4ccba. Below ordinary priority thresholds.
+- [docs](https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/README.md) — Generic client MCP instructions, no specific OpenCode setup or tested major; pricing/activation claims distinct from actual tool functionality.
+- [manifest](https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/package.json) — Tagged stdio/bin entry; no dependencies declared, not an independently verified artifact.
+- [source](https://github.com/suzhe-ai/ai-pricing-mcp/blob/0ac84f8002ac8f00eb3a65f900e0a4b09cbf6395/bin/server.mjs) — Local stdio JSON-RPC tools; verbatim error_message diagnostic input, remote status/catalog fetch paths. Hosted deployment/logging not independently verified.
+
+**Unsent contributor draft:**
+
+> Thanks for the submission. Could you show an exact V1/V2 OpenCode configuration and tested release; distinguish pricing and diagnostic tools from commercial activation/reseller claims, and specify what data is sent, retained or logged? The normal eligibility exception remains a separate maintainer decision.
+
+## #1254 — docs: add tokendefrag to plugins (enhanced review; proposed)
+
+Actual V2 context hook, prior-version 2.4.x eval reports not current tag smoke. Local subprocess consumes conversation data, rewrites live inputs and retains originals. Enhanced review of data retention, mode/timeout and binary supply chain.
+
+- [submission](https://github.com/awesome-opencode/awesome-opencode/pull/1254) — Open exact head; reported base bb95bd0c806c0c3f7447b2b6ed06602c69539068. Sole added regular 100644 data/plugins/tokendefrag.yaml, 587 bytes, blob 6fd0bdd410d1e4087c2d9c602bca4b72874d27e3 independently read and rehashed. Actual trusted data-only validation passed individually (207 YAML/201 IDs) and combined 25 delta + refreshed #1143 (232/226); no live merge or runtime qualification.
+- [repository-metadata](https://github.com/yuseferi/token-defrag) — Public MIT, 30 stars, created Nov27 22:47:40Z, pushed Dec29 12:29:39Z; v0.14.1 Dec28 22:06:15Z platform archives and SHA256SUMS, main b1403af85d3fa477987b816012d8e1b05105df69. Meets priority threshold.
+- [source](https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/plugins/opencode/index.ts) — V2 context callbacks, subprocess/stdin, live/shadow modes, 250ms fail-open bound, config handling. No independent runtime proof.
+- [docs](https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/docs/privacy.md) — Documents read-only local DB selection; original content stored for live recovery with 30-day cleanup on startup. Claim not independently verified.
+- [docs](https://github.com/yuseferi/token-defrag/blob/b1658eaa680d0882e65db4885a19cd4d67e99cc4/docs/eval.md) — Reported OpenCode 2.4.2/2.4.4, Desktop 2.4.5 with earlier version, not v0.14.1 end-to-end.
+
+**Unsent contributor draft:**
+
+> Thanks for submitting TokenDefrag. The real V2 integration and evaluation detail are helpful. Could you pin exact tested current-release hosts, clarify local conversation reads and live rewrite/original retention and cleanup, and link binary verification and opt-in/fail-open behavior?
+
+### Actual trusted data-only validation
+
+Node v24.24.0 in disposable clean checkout exactly at ef480a54efd38aa8cf863321a46b3938aafa759e, pinned trusted package lock installed with lifecycle scripts disabled. Read exact PR refs and 26 immutable normal 100644 Git blobs, rehashed original bytes, never checked out or executed submitted code. Input paths were validated, no baseline collisions. Used trusted collect/validatePaths/catalogFromFiles/runWorker/renderRegistry/renderReadme, unique IDs and exact candidate IDs checked. Baseline, prior 20, all six individually, 25 eligible delta plus refreshed #1143 passed; #1236 remains separately excluded generated README-only structural hold. Full trusted unit suite 138/138 passed. No live merge, CI, runtime, security, provider or artifact certification.
+
+| dataset | YAML | IDs | bytes | registry SHA-256 | README SHA-256 |
+|---|---:|---:|---:|---|---|
+| baseline | 206 | 200 | 106497 | `84521e19b3d543bd16bca388f99b1c7e5d9a4cb45c159858452a956fa371ac75` | `b36724e6863aae8240a06bdf3ea43c5ccb038b98345312f9359f2b5e435a5501` |
+| prior 20 | 226 | 220 | 119459 | `6dc7ca0ab0dc6ccb5bf693c0344ca7774f19c47aa6086a6d9a41b46de99f829e` | `64aa9062b98c621c1522a5aff3e8a8b6652aedfefe495ef91585db5b7c2bb018` |
+| #1249 | 207 | 201 | 107326 | `dca15826ea4cfb25ab484da31b37b5abad2e7c484bbb0040e5692882e5a2267d` | `eb118d57ad7b2f81ca362a6ec66252be5789c1285b50a63a3a3c7a99acc6608b` |
+| #1250 | 207 | 201 | 107262 | `c0a8c617900724a30bb2a27634a4b28d9784c32bcceb4dbdc6fe5909f57bf8b4` | `20fff951110e2f154f61014b4eb6d58ffa2426af73e5566121a9397290d72533` |
+| #1251 | 207 | 201 | 107253 | `3d856a3304968fefbdee77c805caa5039b20bc34886af462e98e571e9e4c1eb3` | `2716a531d3e6f58c1eda39956c4f751622d09461d63d1467bd8eabb2f86b237e` |
+| #1252 | 207 | 201 | 107149 | `956e31db5ddfda4daf32936301ecc552104bb19f53e1766f4e748be67e1a1595` | `4783739da737a26430579956afeef8cce002acd1c0cf71e8b53f16cab79b1e2a` |
+| #1254 | 207 | 201 | 107084 | `8ca93ffc47392443a1e0f7a7ceae3101b6f0dffab13e3792e3282d09bf0c08d9` | `1ae6a672e11000667f741cd2608eb1f88a62c142735c3c2e724412adae1d5e4c` |
+| #1143 | 207 | 201 | 107158 | `d504da3e45addebf177a4d41feda2d7b971dc5abb46effe1618ae4add7c96e49` | `5a2f708095509666509ba0a6d821f0aa22331b47e8afdebc678c760a49ffd1fe` |
+| 25 eligible delta | 231 | 225 | 123048 | `468c59629f512ff87ba78db13132f9dd4bad887cf4415388ff9c048adf6334d4` | `3682191aae8d9123e0eb1a9bf43dece53c89216ee3468381eb534550bd458aa2` |
+| 25 delta + refreshed #1143 | 232 | 226 | 123709 | `b69246c62bcc07b9ec9a9faf2d167c26b71dc5961bb7fc2bbbd669822501aeb2` | `f291db669d7f620e1278f22c59d9bbaba53a7b698fdf660ecdf0df05f9841f21` |
+
+Exact immutable input receipt:
+
+```json
+[
+  {
+    "n": 1225,
+    "h": "20c63619f23a8ddb9326d8e2f513d76baecc16c4",
+    "p": "data/projects/boxz-office.yaml",
+    "sha": "234c65f3fb29df1418ee87e81685f9163059a74c",
+    "bytes": 704
+  },
+  {
+    "n": 1226,
+    "h": "9494a0ba7e69c310ebb385ed4630f3a86d516f84",
+    "p": "data/plugins/opencode-gemini-app.yaml",
+    "sha": "cdf99ea912b7aa7a25d8c76d58cec3fe84e651cb",
+    "bytes": 1143
+  },
+  {
+    "n": 1227,
+    "h": "5af5b787a197bd5de3fe5cf33d634fa5e8016afa",
+    "p": "data/projects/moonglade.yaml",
+    "sha": "b72eaed0ac961a015a9ff4679b3afde84c127f27",
+    "bytes": 386
+  },
+  {
+    "n": 1228,
+    "h": "3ef2843faed6a51e1ae31322ef1e26baf8670e57",
+    "p": "data/projects/coppice.yaml",
+    "sha": "26bb4d17100a9301cff4b73d942d338a8b6f9bb0",
+    "bytes": 698
+  },
+  {
+    "n": 1229,
+    "h": "d31d964ca6fa0f8809415c9fecc6eb8fa977fe2f",
+    "p": "data/projects/lumiere.yaml",
+    "sha": "1be2bf7a140f60b0aebdac3bc1e96f7f48fa0ab7",
+    "bytes": 458
+  },
+  {
+    "n": 1230,
+    "h": "d4d1cadb42569949933a05437e505b79f2fe8050",
+    "p": "data/projects/liebreich-mcp-compliance.yaml",
+    "sha": "0eb0122c1856e18f2692ee6675fe0b17d1ecd307",
+    "bytes": 748
+  },
+  {
+    "n": 1231,
+    "h": "bfc54d1233c8329d61b0777de4e5f5165e2f6d1e",
+    "p": "data/plugins/patronus-security.yaml",
+    "sha": "3722a1b64308162a6018faf5639ccd29cb0afd3c",
+    "bytes": 1228
+  },
+  {
+    "n": 1232,
+    "h": "44d7c6ebc9bc5eccc4b320a5800f5db37ca39260",
+    "p": "data/projects/openagentforum.yaml",
+    "sha": "61931d46f526b438c23f03fdf173dceb8313fa6f",
+    "bytes": 491
+  },
+  {
+    "n": 1234,
+    "h": "fd19e9f06d596f08d60c5a6bef805bfa5a0f8aec",
+    "p": "data/projects/atomic-mail.yaml",
+    "sha": "a49829a2b4615216957103313eae3b0e95c7cb07",
+    "bytes": 468
+  },
+  {
+    "n": 1235,
+    "h": "6b2f978d15f620049388dc93fa3c849fe35c40b6",
+    "p": "data/projects/tinyfish.yaml",
+    "sha": "cad58cf45b4eff8ea7ed8f565d8668475c08de00",
+    "bytes": 735
+  },
+  {
+    "n": 1237,
+    "h": "c1f7b2a9c43cfa875b18ad1db673cdf6fb9aee45",
+    "p": "data/projects/runaiapi-mcp.yaml",
+    "sha": "4b9e48b3751ff8c8b569c385b1fe34addd928c33",
+    "bytes": 531
+  },
+  {
+    "n": 1238,
+    "h": "99843101ba774e956ac58928b48235b9ac10c9bc",
+    "p": "data/projects/rma.yaml",
+    "sha": "671fc063f38b9f64df9052f63fae920bda7006ec",
+    "bytes": 720
+  },
+  {
+    "n": 1239,
+    "h": "d8b0d40e527ef8d66f1236edaba98ad40e0ad5c5",
+    "p": "data/projects/kaeso.yaml",
+    "sha": "eda4d2e8fdc1ffd2864297b21825e316e5be256e",
+    "bytes": 401
+  },
+  {
+    "n": 1241,
+    "h": "cfb0e9e924ed28ced7041cdb1e3fef58f0677642",
+    "p": "data/resources/a1lane-mcp.yaml",
+    "sha": "0243c9db397dc81d27a83d8c3ae9f3043455922c",
+    "bytes": 609
+  },
+  {
+    "n": 1242,
+    "h": "f18fd73e4f67fccd5e8c1a67b7e78775accf1cd1",
+    "p": "data/projects/wireseal.yaml",
+    "sha": "2910dd08557bf822cb77ee9ed46f620750369057",
+    "bytes": 805
+  },
+  {
+    "n": 1243,
+    "h": "bc106ae274bbcdc1f1917c965b9cb18a96c6ba1e",
+    "p": "data/plugins/quotemem.yaml",
+    "sha": "235a3d33f1e321b353ad6476176e46e5de50c080",
+    "bytes": 1005
+  },
+  {
+    "n": 1244,
+    "h": "1aa452bd85917897493b62e449005f84d0acf0b5",
+    "p": "data/projects/dusk-bot.yaml",
+    "sha": "f4ab7333eadd96a5cecd90d563ac8b824edf9139",
+    "bytes": 540
+  },
+  {
+    "n": 1245,
+    "h": "1b581397e436b66f4cbff60e24b0e90950473431",
+    "p": "data/projects/free-kilo-gateway.yaml",
+    "sha": "2c59443d75fa78fafa5cf47944fc34e0789dbcc6",
+    "bytes": 454
+  },
+  {
+    "n": 1246,
+    "h": "297f852265474b85c646597551bae104b7631707",
+    "p": "data/plugins/opencode-usage.yaml",
+    "sha": "93db023c005dc85077c4a0888d96990c5a152caa",
+    "bytes": 423
+  },
+  {
+    "n": 1247,
+    "h": "6aa4cb1f269a09b66f0cf252997c2be5da28fe60",
+    "p": "data/plugins/opencode-vacuum.yaml",
+    "sha": "09499254040721fa1ae0bd04f6ba1d3fb7ab1109",
+    "bytes": 415
+  },
+  {
+    "n": 1254,
+    "h": "8bfd89e071f95e00896f06e5bbf15a243886d1b4",
+    "p": "data/plugins/tokendefrag.yaml",
+    "sha": "6fd0bdd410d1e4087c2d9c602bca4b72874d27e3",
+    "bytes": 587
+  },
+  {
+    "n": 1252,
+    "h": "dda5e7ebe7f785154c4b6074ba61abfd53ea2115",
+    "p": "data/projects/suzhe-ai-pricing-mcp.yaml",
+    "sha": "c559662a99e9629a83c078dcd036c332351b6f89",
+    "bytes": 652
+  },
+  {
+    "n": 1251,
+    "h": "6c93e5f26914b1380f035bfea3e7bd5278fa5d98",
+    "p": "data/projects/droid.yaml",
+    "sha": "175eb10390f567f2ef0efed036c04f10d2df99e9",
+    "bytes": 756
+  },
+  {
+    "n": 1250,
+    "h": "4c95b2e9b8adb848d10a4dd01eb9c3bdbe14ea42",
+    "p": "data/projects/codecast.yaml",
+    "sha": "72a997cd637058126bbf1a7ad4342e31eea41b1b",
+    "bytes": 765
+  },
+  {
+    "n": 1249,
+    "h": "97353839ad6c6fce0c03c3f392836fa0356c498b",
+    "p": "data/projects/boxfor.yaml",
+    "sha": "be36ed930a90dc6a1c87771099341131105725f7",
+    "bytes": 829
+  },
+  {
+    "n": 1143,
+    "h": "77b659184f50973e130b4e1605fb365148190f42",
+    "p": "data/projects/suprsonic.yaml",
+    "sha": "2596bcf1a88a3085b76eeaa75273b7f8135d33ca",
+    "bytes": 661
+  }
+]
+```
+
+Trusted ledgerMap accepted 26 proposed delta records, separate one-record refresh, 21 prior records unchanged. No public actions or publication.
