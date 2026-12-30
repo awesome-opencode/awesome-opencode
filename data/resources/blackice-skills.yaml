@@ -1,0 +1,4 @@
+name: BLACKICE Agent Skills
+repo: https://github.com/MoonlightClarity/blackice-skills
+tagline: 156 Apache-2.0 reasoning, verification, debugging & first-principles SKILL.md modules
+description: 156 portable, model- and harness-agnostic Agent Skills (SKILL.md) exported from BLACKICE (v3.0.28, Apache-2.0) with full version provenance (PROVENANCE.json + index.json) — covering execution discipline, root-cause verification, structured research, software debugging, and 81 composable first-principles analytical modules (fp-*). Install via npx skills add MoonlightClarity/blackice-skills.
