@@ -1,0 +1,4 @@
+name: EverMe
+repo: https://github.com/EverMind-AI/EverMe
+tagline: Shared agent memory for OpenCode and other coding agents, via CLI and plugins
+description: EverMe is an open-source CLI and plugin suite that gives coding agents memory that follows you across devices and agents. Install the OpenCode integration with `evercli plugin install opencode`, and the same memory is available to other supported agents such as Claude Code, Codex and Cursor. It connects to the managed EverMe service, or to a self-hosted EverOS by setting EVERME_API_BASE. Licensed under Apache-2.0.
