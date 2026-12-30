@@ -1,0 +1,6 @@
+name: Orunbase
+repo: https://github.com/sourceplane/orun/tree/main/plugins/opencode
+tagline: Ask OpenCode about your Orunbase services, runs, logs and tasks
+description: Connects OpenCode to your Orunbase workspace through a hosted, read-only MCP server with browser sign-in, so you can ask why a run failed or what is deployed. OpenCode V2 only. Install with opencode plugin add orunbase.
+min_version: "2.4.5"
+homepage: https://docs.orunbase.com/getting-started/opencode
