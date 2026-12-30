@@ -1490,3 +1490,16 @@ Exact pinned source findings and individual unsent re-review wording are saved i
 The existing public catalog, original review records, workflow and PR states remain unchanged. The separate patch was tested against trusted code and incorporated only on the maintenance branch; no new merge authorization.
 
 Actual Node 24.24.0, patched js-yaml 4.3.3: trusted baseline 206 YAML / 200 IDs; previous 27 overlays (including refreshed #1143) 233/227; #1261 and #1262 individually 207/201; both new eligible combined with previous 27 = 235/229. All overlay blobs rehashed from public Git PR heads with regular mode; invalid root #1258 rejected by path rule. All 32 delta proposals validate via `ledgerMap`, historical 29 objects unchanged. No candidate scripts or external package code from submissions executed. Full maintenance suite 138/138 on patched dependency. These are data-only results, not runtime/security certification or live required-check evidence.
+
+
+## 30 December — evening intake
+
+Complete three-page public open-PR observation: **207 unique open**, one new #1263 and one previously open frozen #1155 absent. All other 206 prior exact heads unchanged (including #1192 and #1093, which show updated timestamps). Direct PR #1155 lookup returned HTTP 404 through both public API and connector; no closure, merge, attribution or cause asserted. Preserve its historical proposal; do not record an applied outcome. #1259 remains open at the previously reviewed exact head, pending separate approval.
+
+| PR | exact head | sole path / blob | proposed outcome |
+|---|---|---|---|
+| [#1263 Swarmi](https://github.com/awesome-opencode/awesome-opencode/pull/1263) | `8408c9dd0c22278ff2b17f45b3d2adf28228af25` | `data/plugins/swarmi.yaml` / `90d8f2e7404b402c49088a7eef0b0e14184ecbc1` (1343 B) | Data passes; enhanced review for V2 exact host evidence, configurable model data destinations, approval threshold and command-driven commit scope. New repo/1 star/no tags; ordinary priority thresholds not met, no automatic rejection. |
+
+See the appended [proposed ledger](../maintenance/pr-ledger/2026-12-25-delta-proposed.json). Pinned source `d8ca8792a0ad3bde91b4171c41ac4181f57ce55b` declares `@opencode/plugin ^2.7.0`; reviewer sessions receive change-set text, model selection is configurable, and the command workflow includes a commit step after configured review requirements. Missing verdicts may count as missing rather than an unconditional failure. Permission and cleanup claims are source observations, not proof of isolation. Exact host(s), model data handling and scope of commit authorization not runtime-tested.
+
+Actual Node 24.24.0, trusted branch with js-yaml 4.3.3, baseline intake 206 YAML / 200 IDs, individual overlay 207/201; 138/138 maintenance tests passed. New 33-record delta ledger validates, prior 32 objects unchanged. Combined historical overlays were not repeated this session. No submitted code run, no public catalog or workflows changed, no PR state/action, all replies unsent.

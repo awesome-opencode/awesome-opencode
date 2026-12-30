@@ -387,3 +387,8 @@ Primary evidence: Rhighs-authored [#1020](https://github.com/awesome-opencode/aw
 ### 30 December — midday intake and new dependency advisory
 
 [Separate security review #1259](security-dependency-review-2026-12-30.md) confirms new vendor advisory affects exact main lock, independently matches 4.3.3 package integrity, validates trusted main 206/206 YAML and unchanged output, and passes 138/138 maintenance tests. Maintenance lock updated only; approval for public main merge requested, not granted. [Intake packet](pr-intake-delta-2026-12-25.md) reconciles 207 open including 3 new listing proposals and 1 security PR; all previous 203 heads unchanged. EverMe wrong path; Orunbase V2 source/hosted data; Verre ACP source, architectural wording and remote scope. Proposed only; main/public catalog/workflow/PR states unchanged.
+
+
+### 30 December — evening intake
+
+[Expanded intake packet](pr-intake-delta-2026-12-25.md): 207 distinct open, #1263 sole addition, #1155 absent from enumeration and direct lookup HTTP 404 (not an applied closure). Other 206 exact prior heads unchanged. Swarmi V2 SDK/source evidence, unverified exact host version, configurable model data destinations, gate threshold and commit authority; proposed needs-update/enhanced review, ordinary priority thresholds not met. Node 24.24.0 trusted baseline 206/200 and individual overlay 207/201; 138/138 maintenance tests passed, 33-record delta ledger validates. Prior 32 objects unchanged; combined prior overlays not repeated. #1259 still awaits explicit approval; main, public catalog, active workflows and PR states untouched.

@@ -1555,5 +1555,55 @@
       }
     ],
     "reopen_condition": "Thanks for submitting Verre. Please correct GPUI versus Tauri/WebView wording for the tagged release, provide exact tested OpenCode ACP version(s), and clarify remote approval and management scopes, log retention and release signing. We will review these boundaries separately."
+  },
+  {
+    "schema_version": 1,
+    "number": 1263,
+    "title": "docs: add swarmi to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1263",
+    "head_sha": "8408c9dd0c22278ff2b17f45b3d2adf28228af25",
+    "reviewed_at": "2026-12-30T19:08:00Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "V2-specific source/SDK evidence supports the stated 2.7 floor as a claim, not an exact host qualification. New repository with one star and no tags; ordinary priority thresholds not met. Clarify reviewer model data destinations, retention, approval threshold and command-driven commit scope; data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1263",
+        "revision": "8408c9dd0c22278ff2b17f45b3d2adf28228af25",
+        "observed_at": "2026-12-30T19:08:00Z",
+        "note": "Single regular 100644 data/plugins/swarmi.yaml, 1343 bytes, blob 90d8f2e7404b402c49088a7eef0b0e14184ecbc1, exact PR head independently fetched. Actual trusted baseline 206 YAML/200 IDs; candidate 207/201."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/mxnr/opencode-swarmi",
+        "revision": "d8ca8792a0ad3bde91b4171c41ac4181f57ce55b",
+        "observed_at": "2026-12-30T19:08:00Z",
+        "note": "Public unarchived MIT, 1 star, created 30 Dec 10:51:43Z, pushed 16:08:08Z, no tags returned. No installed or tested release."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/mxnr/opencode-swarmi/blob/d8ca8792a0ad3bde91b4171c41ac4181f57ce55b/package.json",
+        "revision": "d8ca8792a0ad3bde91b4171c41ac4181f57ce55b",
+        "observed_at": "2026-12-30T19:08:00Z",
+        "note": "Package 0.1.0 uses @opencode/plugin ^2.7.0, server/TUI/RPC/experimental GUI exports. SDK range is not proof of tested host floor."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/mxnr/opencode-swarmi/blob/d8ca8792a0ad3bde91b4171c41ac4181f57ce55b/src/engine.ts",
+        "revision": "d8ca8792a0ad3bde91b4171c41ac4181f57ce55b",
+        "observed_at": "2026-12-30T19:08:00Z",
+        "note": "Reviewer sessions use configurable models and receive change-set text; permission controls and session cleanup documented. Gate permits missing reviewers if approval threshold met and no block; not unconditional approval or proven isolation."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/mxnr/opencode-swarmi/blob/d8ca8792a0ad3bde91b4171c41ac4181f57ce55b/src/workflow.ts",
+        "revision": "d8ca8792a0ad3bde91b4171c41ac4181f57ce55b",
+        "observed_at": "2026-12-30T19:08:00Z",
+        "note": "Command constructs an agent workflow including a commit step after the configured review threshold; no enforcement or runtime test established."
+      }
+    ],
+    "reopen_condition": "Thanks for the Swarmi submission. Please supply an exact tested OpenCode version and immutable release/source reference, and clarify which configured model providers receive diffs, retention, how missing reviewer verdicts affect the gate, and the explicit scope of the commit step. We will review compatibility and runtime boundaries separately from eligibility."
   }
 ]
