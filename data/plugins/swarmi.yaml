@@ -1,0 +1,25 @@
+name: Swarmi
+repo: https://github.com/mxnr/opencode-swarmi
+tagline: Reviewer robot fleet of 10 specialists that gates changes before git commit
+description: |
+  OpenCode V2 plugin (2.7+): a tiny reviewer fleet between your agent and git commit. Ten built-in read-only reviewer robots (correctness, security, adversary, concurrency, errors, API compatibility, tests, performance, simplicity, integration) review the diff in fresh sessions with fail-closed verdicts, plus your own custom reviewers.
+
+  `/swarmi <task>` runs the agent's work through core → fix → full → fix → commit, and the `swarmi_review` tool reviews the current uncommitted diff on demand. Every reviewer is configurable (instructions, name, title, model, on/off), with four presets (full, lean, security, frontend), per-reviewer model selection, and live robot status in the TUI footer/sidebar plus a Desktop side panel and Settings page.
+scope:
+  - global
+tags:
+  - code-review
+  - reviewers
+  - multi-agent
+  - git
+  - quality-gate
+  - tui
+  - desktop
+min_version: "2.7.0"
+homepage: https://github.com/mxnr/opencode-swarmi#readme
+installation: |
+  ```bash
+  opencode plugin add github:mxnr/opencode-swarmi
+  ```
+
+  OpenCode 2.7+ is required; no build step. One entry loads the server, TUI, and Desktop GUI parts. Restart OpenCode if it does not appear right away.
