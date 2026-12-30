@@ -1,0 +1,11 @@
+name: Verre
+repo: https://github.com/EveningStudy/verre
+tagline: Native Rust (GPUI) desktop and web client for OpenCode (opencode acp) and 23 other coding CLIs, zero prompt injection.
+description: Lightweight native Rust (GPUI) desktop and web client (Windows, macOS, Linux, MIT) with a built-in OpenCode preset that launches your local `opencode acp` binary directly alongside Claude Code, Codex, and 20+ other ACP agents. Prompts go straight to the official binary with zero injected system prompts or MCP servers, every thread includes a raw JSON wire log, and you can inspect read-only local history or approve tool calls from your phone over LAN, Tailscale, or an HTTPS proxy.
+tags:
+  - client
+  - desktop
+  - gpui
+  - acp
+  - rust
+  - remote
