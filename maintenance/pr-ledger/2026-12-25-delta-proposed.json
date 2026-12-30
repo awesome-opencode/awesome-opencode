@@ -1426,5 +1426,134 @@
       }
     ],
     "reopen_condition": "Thanks for submitting Diffler. Please add exact tested OpenCode major/version (including Events vs polling/proxy), a pinned installation path, and clarify local multi-repo data and comment-write permissions. We will review those boundaries alongside compatibility."
+  },
+  {
+    "schema_version": 1,
+    "number": 1258,
+    "title": "Add EverMe to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1258",
+    "head_sha": "d109a0e50a600916a573bfc42de6c845040a2a2d",
+    "reviewed_at": "2026-12-30T13:07:45Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Wrong path: root everme.yaml, not data/projects/everme.yaml. Tagged source documents the OpenCode MCP configuration, shared user-wide memory and managed/self-hosted boundary; exact tested OpenCode major, binary provenance, read/write scope and cross-agent retention require enhanced review. Candidate excluded from data overlay.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1258",
+        "revision": "d109a0e50a600916a573bfc42de6c845040a2a2d",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Single regular root YAML, 575 bytes, blob 27beccf4d39806c32a82505fdd1e8a854b5cda8a; path fails intake.isEntryPath; no valid catalog entry. Main base bb95bd0c."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/EverMind-AI/EverMe",
+        "revision": "1f07d14dde8a9a82f9bec1138c65421e780d97c6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "90 stars, created May 27 08:37:05Z, pushed Dec 30 10:31:14Z, Apache-2.0 public unarchived; latest v0.33.29 published Dec 30 10:27:47Z."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/EverMind-AI/EverMe/blob/1f07d14dde8a9a82f9bec1138c65421e780d97c6/README.md",
+        "revision": "1f07d14dde8a9a82f9bec1138c65421e780d97c6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Tag documents OpenCode MCP config edit, global per-user pool rather than per workspace, read/write memory tools, credential storage claims, managed gateway vs self-hosted EverOS, npm binary wrapper; no exact tested host version."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting EverMe. Please move the YAML to data/projects/everme.yaml, document the exact tested OpenCode major/version and pinned CLI/plugin release, and clarify opt-in write, global memory isolation, retention/export/delete, credentials and hosted versus self-hosted data boundaries."
+  },
+  {
+    "schema_version": 1,
+    "number": 1261,
+    "title": "docs: add orunbase to plugins",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1261",
+    "head_sha": "da5d6c148ea191d94194f84f6ef052a30daee0cb",
+    "reviewed_at": "2026-12-30T13:07:45Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Current source supports V2 Plugin.define/mcp.transform; submitted 2.4.5 minimum not established by independent runtime, source is newer than latest upstream v2.97.1. Hosted read-only claim is not a server-side audit; workspace logs/tasks and OAuth/account data need enhanced review. Data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1261",
+        "revision": "da5d6c148ea191d94194f84f6ef052a30daee0cb",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Single added regular data/plugins/orunbase.yaml 472 bytes, blob 52df5376acef9599ac931a64afcbffb3b3d53e34; trusted candidate-data check 207 YAML/201 IDs. Codex code review completed for exact head, no security review; not an upstream implementation audit."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/sourceplane/orun",
+        "revision": "cfd74ee8b272df3a2fc7a660ab94efcdc21168f6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "47 stars, created Feb 7 13:40:52Z, pushed Dec 30 11:54:38Z, MIT public unarchived; latest repository tag v2.97.1 Dec25 predates plugin path (not present at b392166cf875bc007646fbee4129a250bddb5fb1)."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/sourceplane/orun/blob/cfd74ee8b272df3a2fc7a660ab94efcdc21168f6/plugins/opencode/package.json",
+        "revision": "cfd74ee8b272df3a2fc7a660ab94efcdc21168f6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Plugin 0.1.0, SDK ^2.0.27, exports index.js; npm publication not independently verified; SDK version not host floor."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/sourceplane/orun/blob/cfd74ee8b272df3a2fc7a660ab94efcdc21168f6/plugins/opencode/index.js",
+        "revision": "cfd74ee8b272df3a2fc7a660ab94efcdc21168f6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Plugin.define with ctx.mcp.transform inserts https://mcp.orunbase.com/mcp only if name is absent; existing config preserved by source. Remote endpoint authority not established."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/sourceplane/orun/blob/cfd74ee8b272df3a2fc7a660ab94efcdc21168f6/plugins/opencode/README.md",
+        "revision": "cfd74ee8b272df3a2fc7a660ab94efcdc21168f6",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "OpenCode 2 install/auth; calls checked against role, logged to workspace audit, counted in usage as author claims; account required."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Orunbase. Please pin the published package and source revision, supply evidence for the stated OpenCode 2.4.5 floor, and document OAuth scope, logs and usage/retention, plus how the hosted read-only restriction is enforced."
+  },
+  {
+    "schema_version": 1,
+    "number": 1262,
+    "title": "docs: add Verre to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1262",
+    "head_sha": "0bb32c5f540374d07fdd0af6f79783cae73de274",
+    "reviewed_at": "2026-12-30T13:07:45Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Tagged README confirms OpenCode ACP option but describes Rust core + OS WebView/Tauri, not GPUI; correct the architecture claim. Exact tested OpenCode major unverified; remote approvals, raw transcript logs, host management, unsigned OS installs and read/write boundaries need enhanced review. Data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1262",
+        "revision": "0bb32c5f540374d07fdd0af6f79783cae73de274",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Single added regular data/projects/verre.yaml 748 bytes blob 4fce8d51134c4329be5e4c21eb890567c975c2f5, trusted data-only individual check 207 YAML/201 IDs."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/EveningStudy/verre",
+        "revision": "f1978c881932fe6020a00b4fed27be26cece339c",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "246 stars, created Nov 23 10:05:16Z, pushed Dec 30 09:25:27Z, MIT public unarchived. Latest tag v0.8.10 released Dec 28 17:30:33Z."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/EveningStudy/verre/blob/f1978c881932fe6020a00b4fed27be26cece339c/README.md",
+        "revision": "f1978c881932fe6020a00b4fed27be26cece339c",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Tagged README describes Rust/OS WebView, Tauri desktop build, OpenCode ACP preset among supported agents, raw wire logs, updater-signed but no commercial OS signing, transcript/history and remote approvals. No exact OpenCode version."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/EveningStudy/verre/blob/f1978c881932fe6020a00b4fed27be26cece339c/docs/remote.md",
+        "revision": "f1978c881932fe6020a00b4fed27be26cece339c",
+        "observed_at": "2026-12-30T13:07:45Z",
+        "note": "Regular pairing permits chat/steer/approve and reading scoped project files; management pairing can browse host directories/add projects/change agents/settings/update host; LAN HTTP not encrypted by Verre. Source docs not runtime assurance."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Verre. Please correct GPUI versus Tauri/WebView wording for the tagged release, provide exact tested OpenCode ACP version(s), and clarify remote approval and management scopes, log retention and release signing. We will review these boundaries separately."
   }
 ]

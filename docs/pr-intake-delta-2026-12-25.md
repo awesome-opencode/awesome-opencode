@@ -1473,3 +1473,20 @@ Exact branch 427ca99e451dddfcdb9ade6a995d8ec559141186, main bb95bd0c806c0c3f7447
   }
 ]
 ```
+
+## 30 December — midday intake and separate security review
+
+Complete three-page open observation: **207 unique open**, 175 frozen + 31 open listing delta (32 historical; #1252 contributor closure remains) + 1 separate security PR #1259. All 203 previous open heads unchanged; four new IDs. No duplicate or missing prior open identity. Source-only proposals; no PR actions. [Dependency review #1259](security-dependency-review-2026-12-30.md) is a separate priority gate, not an ordinary directory submission.
+
+| PR | exact head | sole path / blob | outcome |
+|---|---|---|---|
+| [#1258 EverMe](https://github.com/awesome-opencode/awesome-opencode/pull/1258) | `d109a0e50a600916a573bfc42de6c845040a2a2d` | root `everme.yaml` / `27beccf4d39806c32a82505fdd1e8a854b5cda8a` (575 B) | Wrong path, excluded; enhanced memory/credential review |
+| [#1259 js-yaml](https://github.com/awesome-opencode/awesome-opencode/pull/1259) | `7f9f87c882d5a4297abe53028cd497a742eb9e71` | `package-lock.json` | Independently verified, separate merge decision |
+| [#1261 Orunbase](https://github.com/awesome-opencode/awesome-opencode/pull/1261) | `da5d6c148ea191d94194f84f6ef052a30daee0cb` | `data/plugins/orunbase.yaml` / `52df5376acef9599ac931a64afcbffb3b3d53e34` (472 B) | Data passes; V2 source, exact floor and hosted data/usage review |
+| [#1262 Verre](https://github.com/awesome-opencode/awesome-opencode/pull/1262) | `0bb32c5f540374d07fdd0af6f79783cae73de274` | `data/projects/verre.yaml` / `4fce8d51134c4329be5e4c21eb890567c975c2f5` (748 B) | Data passes; GPUI claim contradicted by tagged Tauri/WebView docs; remote authority/log/signing review |
+
+Exact pinned source findings and individual unsent re-review wording are saved in the three new [ledger records](../maintenance/pr-ledger/2026-12-25-delta-proposed.json). EverMe v0.33.29 documents global per-user shared memory and OpenCode MCP config; no exact host version. Orunbase source added after its last repository release, uses V2 SDK and MCP transform to insert the hosted endpoint while preserving same-name existing config; npm publication, submitted host floor, server read-only/role boundaries not verified. Verre v0.8.10 documents OS WebView/Tauri despite GPUI in submission, plus regular and management remote pairings, raw transcript wire logs and updater signing without commercial OS signing. Metadata thresholds met for all three; none automatically accepted.
+
+The existing public catalog, original review records, workflow and PR states remain unchanged. The separate patch was tested against trusted code and incorporated only on the maintenance branch; no new merge authorization.
+
+Actual Node 24.24.0, patched js-yaml 4.3.3: trusted baseline 206 YAML / 200 IDs; previous 27 overlays (including refreshed #1143) 233/227; #1261 and #1262 individually 207/201; both new eligible combined with previous 27 = 235/229. All overlay blobs rehashed from public Git PR heads with regular mode; invalid root #1258 rejected by path rule. All 32 delta proposals validate via `ledgerMap`, historical 29 objects unchanged. No candidate scripts or external package code from submissions executed. Full maintenance suite 138/138 on patched dependency. These are data-only results, not runtime/security certification or live required-check evidence.

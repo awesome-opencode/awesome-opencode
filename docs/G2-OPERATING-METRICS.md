@@ -77,3 +77,7 @@ Complete non-atomic paginated metadata: 201 distinct open, 175 frozen identities
 ## Subsequent checkpoint, 29 December 19:07 UTC
 
 203 distinct open, 175 frozen + 28 open delta (29 historical). 200 prior exact heads unchanged, #1255–#1257 new, #1252 submitting account closed unmerged. Median 18.90 days, oldest #427 199.35 days; buckets 40 / 102 / 59 / 2. 26 eligible open delta passed data validation, #1236 README-only, #1255 schema-invalid. No maintainer closure/approval or gross arrival metric inferred. [Intake evidence](pr-intake-delta-2026-12-25.md#29-december--evening-intake-and-contributor-withdrawal-1907-utc).
+
+## Subsequent checkpoint, 30 December 13:04 UTC
+
+207 distinct open; 175 frozen + 31 open listing delta (32 historical) + separate #1259 security maintenance. All previous 203 current heads unchanged, four new #1258/#1259/#1261/#1262. Median open age 19.34 days; oldest #427 200.10 days, buckets 42 / 99 / 64 / 2. New listing dispositions proposed only; #1258 invalid path, #1261 and #1262 data pass. #1259 is not a listing or closure. No maintainer closures/approval or gross intake inference. [Intake evidence](pr-intake-delta-2026-12-25.md#30-december--midday-intake-and-separate-security-review).
