@@ -1,0 +1,21 @@
+name: ATILLAYALCIN_AI_OS
+repo: https://github.com/yalcinatilla-dev/atillayalcin-ai-os
+homepage: https://www.atillayalcin.ai/aios-lab.html
+tagline: Zero-dep 10-agent OpenCode V2 OS with OWASP ASI01-05, Drift-Guard, VRAM routing & local Governance Dashboard
+description: Local-first Enterprise Multi-Agent Operating System for OpenCode V2 only (10 live specialists across DOM-A..DOM-H + read-only Cross-Model Critic, 31 core slash commands, 10 domain skills, and 0 npm runtime dependencies). Includes 12/16/24/32 GB VRAM Ollama num_ctx profiles (`init-ollama --vram 12 --pin-critic`), OWASP Agentic ASI01-ASI05 & SHA-256 tool-descriptor rug-pull auditor (`/mcp-audit`), runtime goal-drift HITL watchdog (`/drift-guard`), working-memory context packer (`memory-compact --pack`), DOM-F 5-axis `/harness-eval`, 13-tool stateless MCP 2026-07-28 server (`mcp-serve`), external A2A v1.0 EdDSA JWS verification, and a 127.0.0.1 Governance Control Tower (`npx atillayalcin-ai-os dashboard`).
+scope:
+  - global
+min_version: "2.0.0"
+tags:
+  - multi-agent
+  - security
+  - owasp
+  - mcp
+  - ollama
+  - governance
+installation: |
+  ```bash
+  npx atillayalcin-ai-os install
+  npx atillayalcin-ai-os init-ollama --vram 12 --pin-critic
+  npx atillayalcin-ai-os dashboard
+  ```
