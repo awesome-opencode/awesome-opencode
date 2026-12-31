@@ -27,3 +27,22 @@ Actual Node v24.24.0 independently checked 27 exact existing Git blob identities
 ## Subsequent exact compact desktop render (26 December)
 
 Independent read-only GitHub actual desktop DOM check of immutable [compact commit 2ec563c0f5084f27b84142d8c716992a97675ab6](https://github.com/awesome-opencode/awesome-opencode/blob/2ec563c0f5084f27b84142d8c716992a97675ab6/docs/preview/browse.md) confirms all 200 generated href fragments match actual named row anchors across the four detail pages, 23 heading IDs, zero tables in the compact index, and compact container clientWidth/scrollWidth 929/929 CSS pixels at desktop. Home links navigate both directions. This is actual rendered DOM target presence, width and page navigation evidence, not 200 separate fragment scrolls or a phone layout test. The prior full detail table at 955/929 remains intentionally available; the compact alternative does not alter canonical records. Phone-width viewport (375/390/768), fragment scroll/focus, keyboard and screen-reader actual behavior and live downstream import remain untested; maintainers' approval before publication remains separate.
+
+
+## 31 December — actual desktop keyboard activation and fragment scroll
+
+On the exact [review snapshot 25059a24](https://github.com/awesome-opencode/awesome-opencode/blob/25059a24ab95463e8dcefb6f21f48acf78637bff/docs/preview/browse.md) in logged-out GitHub Chrome at 1363 × 936 CSS pixels, the compact article still has 200 catalog links, no tables, and client/scroll widths 929/929. The browser accessibility tree exposes the group headings, bullet lists and named links. Starting at the first catalog link, a Tab press moved focus to the next catalog link (Agent Memory).
+
+Five representative links were activated with Enter from their named link locators, covering every collection and both legacy subgroups. Each exact fragment appeared in the URL, and after GitHub's asynchronous scroll settled the actual named anchor and part of the canonical row were in the 936-pixel viewport:
+
+| Collection | Row | Settled anchor top (CSS px) | Row top–bottom (CSS px) |
+| --- | --- | ---: | ---: |
+| Current V2 | @aerovato/operator-memory | 440 | 338–639 |
+| Legacy V1, V2 incompatible | Agent Skills (JDT) | 125 | −61–384 |
+| Legacy V1, V2 unverified | OrgX OpenCode Plugin | 125 | −14–359 |
+| Unverified | Ditto | 125 | −26–323 |
+| Historical | bx | 125 | −2–299 |
+
+Browser Back returned to the compact index between samples. The target anchor is named rather than a focusable control: on landing, activeElement was BODY, and in the Current V2 sample the next Tab focused the section-heading permalink (not the target row, moving the scroll). This is a partial keyboard/fragment success, not a full focus-continuation or screen-reader acceptance. No browser extension or submitted project code was used.
+
+The available cloud browser has no documented viewport emulation. A separate fresh local Playwright Chromium launch failed before opening a page (the installed wrapper points to a missing binary). Thus the 375/390/768 CSS px phone-width and actual assistive-technology tests remain explicit publication gates. No simulated mobile pass or downstream import is claimed.
