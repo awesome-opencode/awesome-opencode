@@ -1605,5 +1605,155 @@
       }
     ],
     "reopen_condition": "Thanks for the Swarmi submission. Please supply an exact tested OpenCode version and immutable release/source reference, and clarify which configured model providers receive diffs, retention, how missing reviewer verdicts affect the gate, and the explicit scope of the commit step. We will review compatibility and runtime boundaries separately from eligibility."
+  },
+  {
+    "schema_version": 1,
+    "number": 1264,
+    "title": "Add BLACKICE Agent Skills (156 Apache-2.0 SKILL.md modules)",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1264",
+    "head_sha": "0d32189f6bf46d96f22f937d5f1bc5e6aeb2882b",
+    "reviewed_at": "2026-12-31T13:03:41Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Tag v3.0.28 records 156 skills, but current default README says 159/v3.0.29; unpinned installation drifts. New repository, zero stars, ordinary intake priority not met. Review portable-instruction provenance and permission-sensitive behavior, exact host compatibility not tested. Data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1264",
+        "revision": "0d32189f6bf46d96f22f937d5f1bc5e6aeb2882b",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Single added regular 100644 data/resources/blackice-skills.yaml, 589 bytes, blob 303d2748f439957bb2a0ebaee4bfd007b058a98b; exact head rehashed; trusted data-only individual check 207 YAML/201 IDs."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/MoonlightClarity/blackice-skills",
+        "revision": "8bb99a176fbdeadc5708eb17c7c672fc6055aa20",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Public unarchived Apache-2.0, 0 stars, created Dec 30 15:32:34Z, pushed Dec 30 20:27:52Z; tag v3.0.28 at 43867afd434294fd91b6e6f8f6bc9232f298b3e2."
+      },
+      {
+        "kind": "manifest",
+        "url": "https://github.com/MoonlightClarity/blackice-skills/blob/43867afd434294fd91b6e6f8f6bc9232f298b3e2/PROVENANCE.json",
+        "revision": "43867afd434294fd91b6e6f8f6bc9232f298b3e2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Tagged manifest states v3.0.28, 156 skills, upstream c60a27feb4d1058a04bd9f6910d5212311bd233f, per-skill SHA-256 and excluded runtime skills; all hashes not independently verified."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/MoonlightClarity/blackice-skills/blob/8bb99a176fbdeadc5708eb17c7c672fc6055aa20/README.md",
+        "revision": "8bb99a176fbdeadc5708eb17c7c672fc6055aa20",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Current README v3.0.29 / 159 skills, lists generic CLI or clone and shared skill directory, including OpenCode; no exact tested host generation."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/MoonlightClarity/blackice-skills/blob/43867afd434294fd91b6e6f8f6bc9232f298b3e2/skills/anti-overalignment/SKILL.md",
+        "revision": "43867afd434294fd91b6e6f8f6bc9232f298b3e2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Sample portable instruction concerns consent, permission and response to external gates; evaluate explicitly under host tool permission hierarchy before recommending broad installation. Not executed; no malicious-intent or bypass claim."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting BLACKICE Skills. Please align the listing and install command to an immutable version (or make the counts version-specific), document exact OpenCode generation(s) and project/user-wide scope, and clarify that the portable guidance cannot override host permission, consent or security boundaries. We will review selected skill contents and provenance separately."
+  },
+  {
+    "schema_version": 1,
+    "number": 1267,
+    "title": "docs: add GoModel to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1267",
+    "head_sha": "e0591fa38076a1980e9bfcdfb5832c6ce02e9e29",
+    "reviewed_at": "2026-12-31T13:03:41Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Tagged OpenCode guide documents provider configuration and author-reported testing on OpenCode 2.5.1; exact V1 and gateway version in those historic tests are not established. Sensitive provider keys/prompts, body logging enabled by default, retention, routing and soft budget semantics require enhanced review. Data schema passes; ordinary priority metadata met.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1267",
+        "revision": "e0591fa38076a1980e9bfcdfb5832c6ce02e9e29",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Single added regular 100644 data/projects/gomodel.yaml, 579 bytes, blob 8ed4055fceb503b639399038bbec02b9fb44e724; exact head rehashed; trusted data-only individual check 207 YAML/201 IDs."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/ENTERPILOT/GoModel",
+        "revision": "5ec2f65842f53fc176e0e2b6f2d529f62d3491a2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Public unarchived MIT, 1,510 stars, created Dec 5 2025 21:26:31Z, pushed Dec 31 12:12:01Z; current v0.2.16 tag resolves at same revision."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ENTERPILOT/GoModel/blob/5ec2f65842f53fc176e0e2b6f2d529f62d3491a2/docs/guides/opencode.mdx",
+        "revision": "5ec2f65842f53fc176e0e2b6f2d529f62d3491a2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Built-in OpenAI/Anthropic provider baseURL and gateway key, custom provider for others; author reports OpenCode 2.5.1 test December 10 for effort levels and tool calls, not independent smoke; exact gateway test version unclear."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/ENTERPILOT/GoModel/blob/5ec2f65842f53fc176e0e2b6f2d529f62d3491a2/config/config.go",
+        "revision": "5ec2f65842f53fc176e0e2b6f2d529f62d3491a2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Default LogBodies true, request log retention 30 days; config/logging.go documents full request/response sensitive content and selective audio/images/embedding/revision settings."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/ENTERPILOT/GoModel/blob/5ec2f65842f53fc176e0e2b6f2d529f62d3491a2/README.md",
+        "revision": "5ec2f65842f53fc176e0e2b6f2d529f62d3491a2",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Docs describe API keys, request logs, automatic rerouting, caching, and soft budgets that concurrent/in-flight requests can overshoot; no security or financial guarantee."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting GoModel. The V2.5.1 author test is helpful. Please specify the exact gateway release used, supported OpenCode generations, and summarize request/response logging defaults, retention/redaction, key storage, failover data destinations and soft-budget behavior. We will review these boundaries before acceptance."
+  },
+  {
+    "schema_version": 1,
+    "number": 1268,
+    "title": "docs: add Lean Spec Kit to resources",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1268",
+    "head_sha": "1e608e84f2da60eee7fa3a85cff504257c586551",
+    "reviewed_at": "2026-12-31T13:03:41Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Portable skill documents OpenCode integration; tagged v1.3.1 CI template pins 2.4.3 but independent host smoke absent. Scope says project yet installation is user-wide; clarify. Opt-in unattended privileged CI orchestrator, model secret, repo-write token, sandbox/verification and human merge boundaries need enhanced review. Zero stars and 15-day age below ordinary priority thresholds. Data schema passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1268",
+        "revision": "1e608e84f2da60eee7fa3a85cff504257c586551",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Single added regular 100644 data/resources/lean-spec-kit.yaml, 942 bytes, blob 9f1d8ddf46003520fe8a9658a5f1647373083b7e; exact head rehashed; trusted data-only individual check 207 YAML/201 IDs."
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/marianif/lean-spec-kit",
+        "revision": "29a7e9bd543f30cb02023014594d876b3c51ca63",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Public unarchived MIT, 0 stars, created Dec 16 13:18:54Z, pushed Dec 31 10:54:18Z; latest tag v1.3.1 at 69f0251216c35596a57421c138f05bf087056271."
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/marianif/lean-spec-kit/blob/69f0251216c35596a57421c138f05bf087056271/skills/lean-spec-kit/references/auto-queue.md",
+        "revision": "69f0251216c35596a57421c138f05bf087056271",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Opt-in queue requires approved agent specs, verification command blocks, guards, WIP branches and human main merge; author documents prerequisites, not independent isolation proof."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/marianif/lean-spec-kit/blob/69f0251216c35596a57421c138f05bf087056271/skills/lean-spec-kit/templates/auto-queue/ci/auto-queue.yml",
+        "revision": "69f0251216c35596a57421c138f05bf087056271",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Template pins OpenCode 2.4.3 binary checksum, scheduled/manual triggers, job contents/write and pull-requests/write, model key and GitHub token passed to trusted root orchestrator; no workflow activated."
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/marianif/lean-spec-kit/blob/69f0251216c35596a57421c138f05bf087056271/skills/lean-spec-kit/scripts/auto-queue.mjs",
+        "revision": "69f0251216c35596a57421c138f05bf087056271",
+        "observed_at": "2026-12-31T13:03:41Z",
+        "note": "Orchestrator intended to drop privileges for agent and verification, run approved commands and guard candidate diff before trusted push. Config has broad allow with named denies; no empirical isolation, secret or data egress guarantee."
+      }
+    ],
+    "reopen_condition": "Thanks for submitting Lean Spec Kit. Please clarify project versus user-wide installation, publish exact tested host versions and pinned release instructions, and document opt-in trust boundary, model key/repository-write token custody, provider data and spend, unprivileged verification and approval requirements. We will review ordinary skills separately from the unattended CI mode."
   }
 ]
