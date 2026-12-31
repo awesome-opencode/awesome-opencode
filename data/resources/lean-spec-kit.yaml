@@ -1,0 +1,22 @@
+name: Lean Spec Kit
+repo: https://github.com/marianif/lean-spec-kit
+tagline: Lean spec-driven development for coding agents — docs are truth, specs are work
+description: >-
+  An OpenCode-compatible Agent Skill for lean spec-driven development. Keeps
+  one-fact-one-file truth docs (PRODUCT.md, docs/) and one active vertical spec
+  for the current increment; durable facts are folded back into the owning doc
+  before the spec closes and becomes frozen history. Includes a zero-dependency
+  spec audit for index/files, one active spec, coverage and links, plus an
+  opt-in Auto queue mode that runs approved agent specs unattended in a trusted
+  CI orchestrator. Works with OpenCode, Claude Code, Codex, Cursor and 75+
+  agents via the skills CLI. MIT.
+scope:
+  - project
+tags:
+  - agent-skill
+  - spec-driven-development
+  - documentation
+  - workflow
+  - audit
+installation: >-
+  npx skills add marianif/lean-spec-kit -g --agent opencode
