@@ -1,0 +1,14 @@
+name: GoModel
+repo: https://github.com/ENTERPILOT/GoModel
+tagline: Self-hosted AI gateway for OpenCode with usage tracking and budgets
+description: |
+  Put GoModel between OpenCode and your providers. Point OpenCode's built-in
+  anthropic and openai providers at GoModel to reach Anthropic, OpenAI, local
+  servers such as Ollama and vLLM, and other providers through one endpoint,
+  with per-key usage and cost tracking, budgets, rate limits and failover.
+homepage: https://gomodel.enterpilot.io/docs/guides/opencode
+tags:
+  - gateway
+  - routing
+  - provider
+  - observability
