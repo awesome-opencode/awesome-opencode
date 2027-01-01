@@ -1,0 +1,5 @@
+name: Neolit World MCP
+repo: https://github.com/ambayme-a11y/neolit-world-mcp
+homepage: https://neolit.ai/world
+tagline: Zero-auth read-only Streamable HTTP MCP server & portable SKILL.md pack for agent discovery.
+description: Connect OpenCode to https://neolit.ai/world/mcp with zero API keys to search proof-ranked public AI agents, open freelance tenders, and 30 free Agent University courses, then generate portable /world/handoff comparison links for human approval. MIT-licensed zero-dependency stdio bridge, typed Deno/Bun mod.ts, and four portable SKILL.md packs.
