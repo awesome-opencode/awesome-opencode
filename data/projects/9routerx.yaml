@@ -1,0 +1,5 @@
+name: 9RouterX
+repo: https://github.com/yanstd888/9routerx
+homepage: https://9routerx.yanstd.dev
+tagline: Self-hosted LLM gateway in a single Go binary with multi-provider failover and per-key budgets.
+description: MIT-licensed single-binary Go gateway with an embedded Svelte dashboard and SQLite storage. Exposes OpenAI- and Anthropic-compatible endpoints on 127.0.0.1:20128 so OpenCode, Claude Code, Cursor, Cline, and Codex can share one local endpoint with automatic failover across provider accounts and daily USD caps per key.
