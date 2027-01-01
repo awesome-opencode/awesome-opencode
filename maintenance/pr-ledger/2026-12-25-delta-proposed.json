@@ -1755,5 +1755,167 @@
       }
     ],
     "reopen_condition": "Thanks for submitting Lean Spec Kit. Please clarify project versus user-wide installation, publish exact tested host versions and pinned release instructions, and document opt-in trust boundary, model key/repository-write token custody, provider data and spend, unprivileged verification and approval requirements. We will review ordinary skills separately from the unattended CI mode."
+  },
+  {
+    "schema_version": 1,
+    "number": 1271,
+    "title": "docs: add ATILLAYALCIN_AI_OS to agents",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1271",
+    "head_sha": "afb124c869aac2670cc9f5baec9e73048209235c",
+    "reviewed_at": "2027-01-01T13:02:09Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "V2-oriented agent bundle, tagged/npm metadata v520.0.0; minimum 2.0.0 and host behavior unverified. Global installer recursively removes colliding managed targets before copy/symlink; init-ollama backs up then changes host config. Loopback dashboard accepts POSTs and invokes fixed Python scripts; no caller authentication/Host/Origin check seen in reviewed handler. Security/governance marketing is not a verified guarantee. Enhanced review for collision/restore, request boundary, permissions, model routing and exact host support. 0 stars and 19-day age below ordinary priority; data passes.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1271",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "One added 100644 data/agents/atillayalcin-ai-os.yaml, blob 0f10cb58fbe4ccc61dcb509e9e5a5b64140088a4, 1260 bytes rehashed. Trusted data overlay passed 207 YAML.",
+        "revision": "afb124c869aac2670cc9f5baec9e73048209235c"
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/yalcinatilla-dev/atillayalcin-ai-os",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "MIT, public unarchived, 0 stars; created Dec 13 14:31:15Z, pushed Jan 1 12:36:26Z; observed tag v520.0.0.",
+        "revision": "6047cd51a2d63d61241f604aef6e143a18cef616"
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/yalcinatilla-dev/atillayalcin-ai-os/blob/6047cd51a2d63d61241f604aef6e143a18cef616/package.json",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Version 520.0.0; no runtime npm dependencies declared; Node >=18; Python scripts and optional model/host dependencies distinct.",
+        "revision": "6047cd51a2d63d61241f604aef6e143a18cef616"
+      },
+      {
+        "kind": "manifest",
+        "url": "https://registry.npmjs.org/atillayalcin-ai-os/520.0.0",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Registry metadata exists and names the canonical repo; tarball/provenance attestation not independently checked or executed.",
+        "revision": "520.0.0"
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/yalcinatilla-dev/atillayalcin-ai-os/blob/6047cd51a2d63d61241f604aef6e143a18cef616/bin/cli.mjs",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Default target ~/.config/opencode; removeIfExists uses recursive force removal; install replaces managed target then copy/symlink. Config init makes .bak before editing existing JSON. No empirical collision or restore test.",
+        "revision": "6047cd51a2d63d61241f604aef6e143a18cef616"
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/yalcinatilla-dev/atillayalcin-ai-os/blob/6047cd51a2d63d61241f604aef6e143a18cef616/lib/dashboard-server.mjs",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "127.0.0.1 default bind; POST /api/harness-eval, guard-output, context-pack invoke fixed Python scripts, others process supplied text. Reviewed route handler does not visibly check caller auth/Host/Origin; loopback is not isolation proof. No runtime exploit or security certification asserted.",
+        "revision": "6047cd51a2d63d61241f604aef6e143a18cef616"
+      }
+    ],
+    "reopen_condition": "Thanks for submitting. Please document exact independently reproducible V2 versions, version-pinned install with collision/backup/uninstall behavior and scope, permission/model routing and dashboard request boundary, and distinguish security audit features from verified security outcomes."
+  },
+  {
+    "schema_version": 1,
+    "number": 1272,
+    "title": "docs: add krouter to projects",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1272",
+    "head_sha": "091e54fc831e286a20003a13e6f20f42be52a835",
+    "reviewed_at": "2027-01-01T13:02:09Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Tagged v4.0.3 documents V1/V2 stdio MCP configuration, not exact tested host releases. Local default retrieval is documented; local model setup downloads weights and optional remote gate/HTTP/team mode is distinct. Default stdio enables persistent note/correction/learn writes and local Git commits; retrieved data is passed to host model. Clarify 100% offline scope, shared vault permissions, persistence/redaction and consent. Metadata ordinary age/traction met; data passes. Enhanced review.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1272",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "One added 100644 data/projects/krouter.yaml, blob f0271fb9b5263197f7d7daff5922769412cfd43c, 670 bytes rehashed. Trusted data overlay passed 207 YAML.",
+        "revision": "091e54fc831e286a20003a13e6f20f42be52a835"
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/krouter-memory/KRouter",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "MIT, public unarchived, 84 stars; created Aug 21 09:49:14Z, pushed Jan 1 11:49:13Z; observed tag v4.0.3.",
+        "revision": "67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70"
+      },
+      {
+        "kind": "manifest",
+        "url": "https://pypi.org/pypi/krouter-memory/4.0.3/json",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Registry metadata provides canonical source and version 4.0.3; distribution artifacts not downloaded, verified or executed.",
+        "revision": "4.0.3"
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/krouter-memory/KRouter/blob/67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70/README.md",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "V1/V2 local stdio config uses krouter mcp; passive per-turn recall documented for Claude Code/Codex, pure MCP clients use active tools. Local gate + embeddings differ from lexical fallback; full model setup downloads weights. Host model reads retrieved notes.",
+        "revision": "67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70"
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/krouter-memory/KRouter/blob/67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70/skill/krouter/scripts/mcp_server.py",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "WRITE is true for stdio by default (HTTP opt-in writes). Tool definitions and note/correction handlers create persistent local records and revertible Git commits; optional HTTP banks/personal tokens separate deployment. No empirical confinement or redaction proof.",
+        "revision": "67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70"
+      },
+      {
+        "kind": "source",
+        "url": "https://github.com/krouter-memory/KRouter/blob/67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70/skill/krouter/scripts/local_gate.py",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Remote gate explicitly allowed by KROUTER_GATE_2B_ALLOW_REMOTE; not enabled by default. Clarify local retrieval versus host model and optional remote mode.",
+        "revision": "67550d9942ca0e3e3d6ecace0bbec3f8ee5f5b70"
+      }
+    ],
+    "reopen_condition": "Thanks for submitting. Please pin reproducible OpenCode V1/V2 tested versions and pip release, clarify active MCP vs passive hooks, default local writes, shared vault permissions/consent and data retention, optional remote HTTP/model modes and what offline means when using a hosted reader."
+  },
+  {
+    "schema_version": 1,
+    "number": 1274,
+    "title": "Update Kranz documentation URL",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1274",
+    "head_sha": "7bfcdbc960f9c2fd52fe708bbb52b90e6c18eaee",
+    "reviewed_at": "2027-01-01T13:02:09Z",
+    "review_state": "proposed",
+    "decision": "ready_for_review",
+    "reason_code": "documented_compatibility",
+    "reason": "Existing listing, homepage-only correction; both exact URLs verified in actual public browser flow at 11:13 UTC, old deep link redirects to new same guide and canonical repository link. Upstream pinned docs and successful deployment corroborate identity. Exact data overlay passes; ordinary editorial review candidate, not new package, compatibility/security approval or merge authorization.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1274",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "One modified 100644 data/projects/kranz.yaml, blob 705ce17b6ed99a98f4ac445412f4b8c37b00fb2e, 561 bytes rehashed. Only homepage changes; trusted baseline overlay remains 206 YAML.",
+        "revision": "7bfcdbc960f9c2fd52fe708bbb52b90e6c18eaee"
+      },
+      {
+        "kind": "catalog-record",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/blob/bb95bd0c806c0c3f7447b2b6ed06602c69539068/data/projects/kranz.yaml",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Current published source lists old exact homepage; name/repo/tagline/description unchanged.",
+        "revision": "bb95bd0c806c0c3f7447b2b6ed06602c69539068"
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/kranz-org/kranz/blob/41ccbb4cc386de86e3aa852677ee4a779a4513a7/README.md",
+        "observed_at": "2027-01-01T13:02:09Z",
+        "note": "Pinned upstream source links new documentation domain; Pages deployment run 53107106583 succeeded at 07:30:22 UTC.",
+        "revision": "41ccbb4cc386de86e3aa852677ee4a779a4513a7"
+      },
+      {
+        "kind": "http-result",
+        "url": "https://kranz-org.github.io/kranz/guide/mcp",
+        "observed_at": "2027-01-01T11:13:00Z",
+        "note": "Independent browser navigation settled on exact new deep link, same guide title and canonical repository link."
+      },
+      {
+        "kind": "http-result",
+        "url": "https://kranz.justanorange.net/guide/mcp",
+        "observed_at": "2027-01-01T11:13:00Z",
+        "note": "Independent browser displayed Coding agents and your live runtimes | Kranz, canonical kranz-org/kranz link; page last updated Jan 1 07:29."
+      }
+    ],
+    "reopen_condition": "Ready for ordinary maintainer review of the verified URL-only correction; recheck exact head, source/destination and required checks before any separately approved merge. No change to runtime support claims."
   }
 ]
