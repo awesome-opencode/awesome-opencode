@@ -1917,5 +1917,62 @@
       }
     ],
     "reopen_condition": "Ready for ordinary maintainer review of the verified URL-only correction; recheck exact head, source/destination and required checks before any separately approved merge. No change to runtime support claims."
+  },
+  {
+    "schema_version": 1,
+    "number": 1275,
+    "title": "Add analyst.ai MCP",
+    "pr_url": "https://github.com/awesome-opencode/awesome-opencode/pull/1275",
+    "head_sha": "408223abacdef144b10122a6f41364371420c08b",
+    "reviewed_at": "2027-01-01T18:57:45Z",
+    "review_state": "proposed",
+    "decision": "needs_update",
+    "reason_code": "fix_submission",
+    "reason": "Hosted commercial QA integration; public repo explicitly metadata/docs only, MIT scope is that metadata, CLI licensing not established. Published CLI 0.5.6 tarball integrity checked and statically inspected, not installed/run. No exact tested OpenCode V1/V2 setup found. Local bridge forwards named localhost/private addresses over remote WebSocket, uploads Android builds before scan start (pre-upload estimate can return null and proceed), optionally sends scoped session state; clarify data/consent/retention, spend and explicit upload authorization separately from price quote. Ordinary age/traction priority not met; enhanced review, not rejection or safety verdict.",
+    "evidence": [
+      {
+        "kind": "submission",
+        "url": "https://github.com/awesome-opencode/awesome-opencode/pull/1275",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "Sole added regular 100644 data/projects/analyst-ai-mcp.yaml, blob d302dadc9f9dcba817e22b04fa3f15b6e5c3cc72, 443 bytes independently rehashed. Trusted individual overlay 207 YAML/201 published IDs passed. No submitted code execution.",
+        "revision": "408223abacdef144b10122a6f41364371420c08b"
+      },
+      {
+        "kind": "repository-metadata",
+        "url": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "Public metadata/docs repository, MIT metadata license, 0 stars; created Dec 31 19:15:09Z, pushed Jan 1 17:28:45Z. Below ordinary age/traction priority; hosted server implementation not here.",
+        "revision": "f7db854de0dae9fdcace13cedf35c809e716279e"
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/AnalystAIlab/analyst-ai-mcp/blob/f7db854de0dae9fdcace13cedf35c809e716279e/README.md",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "README explicitly metadata and setup docs only. Generic remote HTTP MCP and local stdio bridge; guides for other agents, no exact OpenCode V1/V2 test found. Vendor benchmark claims not independently verified.",
+        "revision": "f7db854de0dae9fdcace13cedf35c809e716279e"
+      },
+      {
+        "kind": "docs",
+        "url": "https://github.com/AnalystAIlab/analyst-ai-mcp/blob/f7db854de0dae9fdcace13cedf35c809e716279e/SECURITY.md",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "Vendor describes hosted testing of live URLs/APK, scoped cookies and OAuth/API keys. No server source, independent retention or confinement proof.",
+        "revision": "f7db854de0dae9fdcace13cedf35c809e716279e"
+      },
+      {
+        "kind": "manifest",
+        "url": "https://registry.npmjs.org/@analyst-ai%2fcli/0.5.6",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "Registry 0.5.6 Node >=22, no dependencies or license field. Downloaded exact published tarball and verified SHA512 against registry integrity agBI/4xr13zQjbZzoO3WAmZNktxnk9GqWOSzg1PYMduHyETES5L77o9n+kaub5LhuJpJjcbOvNfY5IQc2YipUw==; static text inspection only, npm signature provenance not verified.",
+        "revision": "0.5.6"
+      },
+      {
+        "kind": "source",
+        "url": "https://registry.npmjs.org/@analyst-ai/cli/-/cli-0.5.6.tgz",
+        "observed_at": "2027-01-01T18:57:45Z",
+        "note": "Package lib/line.mjs lines 1–43 documents named host/port raw WebSocket bridge; lib/mcp.mjs 441–468 filters app cookies and opens line; 750–774 estimates then uploads to storage then starts scan, lib/apk.mjs 146–177 can return null on unavailable/unknown estimate or certain refusals. Authorization for upload is separate from paying for scan. Code documents OAuth tokens stored locally; no runtime proof of isolation, remote handling or billing.",
+        "revision": "0.5.6"
+      }
+    ],
+    "reopen_condition": "Thanks for submitting. Please pin the CLI release, document reproducible exact OpenCode V1/V2 configurations, clarify license/source scope of metadata vs CLI/hosted server, named local/private reach, explicit consent before APK or session-state transfer, retention/deletion and quote/start credit controls. Provide reviewer-safe test instructions without real accounts, private builds or spend."
   }
 ]
