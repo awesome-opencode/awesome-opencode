@@ -1,0 +1,4 @@
+name: analyst.ai MCP
+repo: https://github.com/AnalystAIlab/analyst-ai-mcp
+tagline: Live user-perspective web, Android .apk, and localhost QA over MCP
+description: Outside-the-repo live QA agent over Streamable HTTP MCP (OAuth 2.1 or API key) and local stdio bridge (@analyst-ai/cli). Walks web apps, Android .apk builds, and local dev servers like a first-time user, returns ranked bugs with screenshots and fix briefs, and re-verifies fixes.
