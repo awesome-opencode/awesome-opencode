@@ -6,4 +6,4 @@ description: >
   Claude Code, Codex, and Cursor stored as plain Markdown + Git (Obsidian-compatible).
   Zero LLM tokens on write, explicit supersession chains so outdated decisions stay hidden,
   and an optional local 2B gate (KRouter-Gate-2B) that abstains when the vault has no evidence.
-  Install via pip install krouter-memory and configure krouter mcp in opencode.json. MIT licensed.
+  Install via `pip install krouter-memory` and configure `krouter mcp` in `opencode.json`. MIT licensed.
