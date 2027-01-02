@@ -1,0 +1,26 @@
+name: Sumlator MCP
+repo: https://github.com/sumlator/sumlator-mcp
+homepage: https://sumlator.com/developers
+tagline: Zero-auth 3-pillar MCP server (28 tools, 7 resources, 6 prompts) for web stack search, DNS/SSL & CVE checks
+description: Official free, zero-auth Streamable HTTP and STDIO Model Context Protocol server (v2.1.0) from Sumlator (sumlator.com). Gives OpenCode agents 28 read-only tools, 7 live resources, and 6 practitioner prompts covering raw HTML/header/tech search across 8.4M+ crawled sites, 19.5M+ multi-source domain rankings, 126.1M Common Crawl backlinks, reverse IP/stack/ownership graphs, and live TLS/header/SPF/DMARC/CVE checks.
+tags:
+  - mcp
+  - web-intelligence
+  - security
+  - domains
+  - osint
+installation: |
+  Connect directly over zero-auth Streamable HTTP (`https://sumlator.com/mcp`) or via the zero-dependency STDIO bridge:
+
+  ```json
+  {
+    "mcp": {
+      "sumlator": {
+        "type": "remote",
+        "url": "https://sumlator.com/mcp"
+      }
+    }
+  }
+  ```
+
+  Or run locally via STDIO: `npx -y sumlator-mcp`
