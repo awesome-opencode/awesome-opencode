@@ -1,0 +1,4 @@
+name: Artificial Persona Local
+repo: https://github.com/Artificial-Persona/artificial-persona-local
+tagline: Local-first MIT MCP server sharing AGENTS.md, skills, files, and memory across coding agents
+description: Free, open-source (MIT), local-first MCP persona server for solo developers. Stores isolated personas (AGENTS.md instructions, SKILL.md playbooks, workspace files, and private notes) on disk so OpenCode, Claude Code, Cursor, VS Code, and Codex share the same context without an account or API key. Connects over stdio or Streamable HTTP (Node.js 22+). Hosted team edition at https://artificialpersona.org.
