@@ -1,0 +1,15 @@
+name: Synter MCP Server
+repo: https://github.com/Synter-Media-AI/mcp-server
+homepage: https://synterai.com/mcp
+tagline: Universal Ads MCP across 30+ ad platforms with $0 own-account reads, 15 zero-key audit tools, and gated writes
+description: MIT-licensed MCP server and CLI for OpenCode that runs 15 zero-account marketing, AEO/SEO, conversion pixel, UTM, and ad-copy audits locally over stdio, or connects via hosted Streamable HTTP (https://mcp.synterai.com) with OAuth 2.1 for $0 own-account reporting, Google Ads GAQL diagnostics, and approval-gated campaign operations across 30+ ad networks. Supports OpenCode V1 and V2, --demo sandbox mode, and --read-only local enforcement.
+tags:
+  - mcp
+  - advertising
+  - marketing
+  - analytics
+  - seo
+installation: |
+  Add to `opencode.json` (OpenCode V2 under `mcp.servers`, or V1 directly under `mcp`):
+  Hosted Streamable HTTP (OAuth 2.1): `"synter-ads": { "type": "remote", "url": "https://mcp.synterai.com" }`
+  Local zero-account demo: `"synter-ads": { "type": "local", "command": ["npx", "-y", "@synterai/mcp-server", "--demo"] }`
