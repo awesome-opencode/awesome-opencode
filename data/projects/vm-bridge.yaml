@@ -1,0 +1,11 @@
+name: VM Bridge
+repo: https://github.com/vkpdeveloper/vmbridge
+homepage: https://vmbridge.ordinity.com/agents/opencode
+tagline: Self-hosted gateway that runs OpenCode on cloud VMs that sleep when idle
+description: Run `vb opencode` in a Git repository to use OpenCode in your terminal while the agent works on a cloud VM, in its own Git worktree. VMs come from your own accounts across 18 providers, repositories share them, and idle VMs sleep and wake on your next message. The agent keeps working when your laptop closes, and dev servers on the VM open on localhost. Also runs Claude Code, Codex and T3 Code. OpenCode V2 only. MIT.
+tags:
+  - self-hosted
+  - cloud
+  - remote
+  - sandbox
+  - multi-agent
